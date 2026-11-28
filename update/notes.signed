@@ -1,7 +1,33 @@
-trvrxA1xMY7aXv8YFz9zKC+Rl5et9eC7W84JxcklwEwyNWC8B6ZaJwNNz2rrxWXd8OSrNq3QXpsc/EewdeCbsKcltelF3sMF/HZ0vv80ngHE8ig5ok6rPmWneUpWKk2ldb9x1NMpkM2+Uzzn2bZHWnKQEsNjCJ/PGQsu4+9fTuprtycPgsq2vshuaDQe4YpWcEazRwkO+xBI+wULxxe2xPU8NdUUTO/fe5ZLD6eDqflo6i1qQdQmSUZiiUxCyzYEm7UZHOyjAu7LUekjSuSmZlI1UJPgbKH70JbUYQpp/6BNgORZp1S52nXuamWhscWvjog4JvF2LZn0+P4nglsn+C1dbHCEp55SL8qMjO9qdx478p2tp20lUl8k1dZGJYmlfQkWuaEFH7pVLtdPA4qL27KFvApnbIp8Ul4KxuM/cs8iRyKxhO1p7yoVQv2RFaGawNpGqzdovrQcwP+uO2Y3PTbwAqhJClV9yH3AM2DclI6IONMwlV4gkYclNsdWs0DU
+0Aoy1hEz6D8C5LaGiFz/i/ZLDJJnpqpo8NoD1X3TcOMy+G1s2hfD9iUc05cykfiMUcA2TmYsybf43D2eqDB3av1xbTT39sQU3Oqo64KiUGJmQzY7ZKqnlYuxfx+ClOqrthejD+7gfmmZevo5S247swW9A29TjZMqAGc/3xOiP5p6YK05A9hJtENUsyl4CwekRF3fuSmpIDhPwdF09Pi6oe6/3snW6F4w7zjA2+OcQHm4/hFKRbeZe1tOz43AJ7Lhh+nM1IQ7sia/Bgw9Gsr0r1DANB6e6RXuBwgj/aoIO9S2lPtYz3+zWo8dOGxcO+2f4OC5oOSmzZ/+ippHeYssfbPC3B5zWdX51iN3Gdao4AW4IPt5gsWB+vVJW20xDnJiI6sJ/8+BehUb0hMwh1yd5j72cq9NIPPlvxFksejmoOYrX2KaAawC8U/VkbUejtuUjv2GIKDXAgcJRcTGvx14MRnseK/+SUSCHz3eveVVzt77skF6KilzQtmdo1mfkbsh
 {
- "built": "2026-11-28T14:16:14Z",
+ "built": "2026-11-28T19:04:03Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-ambient-sound": {
+     "md": "- 업데이트해도 자동 시작 등 설정이 그대로 유지됩니다. 지우고 다시 설치할 때만 처음 설정으로 돌아갑니다.\n- 카플레이 음악에 불빛이 반응할 수 없는 차에서도 설치가 막히지 않습니다. 설치된 뒤 한 번 확인해서, 반응할 수 없으면 음악 탭에 \"이 차에서는 CarPlay 음악에 반응하지 않습니다\"라고 알려 줍니다. 다른 소리에는 전과 같이 반응합니다.\n- 이 버전은 NEMESIS 1.17.1 이상에서 설치됩니다.\n",
+     "version": "2.7.3"
+    },
+    "jmk-autoplay": {
+     "md": "- Wireless AutoPlay 화면의 **설정** 탭에서 고를 수 있습니다. (런처 메뉴 2.5 이상)\n  - **자동 실행**: 폰이 무선으로 연결되면 프로젝션 화면을 자동으로 엽니다. 후진 카메라가 끝난 뒤 프로젝션 화면으로 돌아오는 기능은 따로 켤 수 있습니다.\n  - **폰 연결 관리**: 차 핫스팟이 다시 켜졌을 때 폰을 자동으로 다시 불러 줍니다.\n  - **무선 종류**: 카플레이와 안드로이드 오토 모두, 안드로이드 오토만, 카플레이만 중에서 고릅니다.\n  - **안드로이드 오토**: 화면 밀도와 무선 음악 끊김 줄이기를 고릅니다. (HUD · 계기판 0.3.5 이상)\n- 이전 방식(0.3·0.4)에서 새 방식으로 옮기다가 멈추던 차를 고쳤습니다.\n- 새 아이콘이 적용됩니다.\n- NEMESIS 1.17.1 이상이 필요합니다.\n",
+     "version": "0.6.2"
+    },
+    "jmk-autoplay-hud": {
+     "md": "- 설치 직후 다시 시작하기 전에 \"설치 실패\"로 잘못 알리던 문제를 고쳤습니다. 이제 다시 시작할 때까지는 \"다시 시작 필요\"로 보입니다.\n- 안드로이드 오토 **화면 밀도**와 **무선 음악 끊김 줄이기**를 AutoPlay 설정에서 고를 수 있습니다. 고르지 않으면 순정 그대로입니다.\n- 카플레이 길안내에서 AR 거리 막대와 갈림길 방향 그림이 더 알맞게 나오고, 무선 카플레이를 다시 연결한 뒤에도 길안내가 이어집니다.\n- NEMESIS 1.17.1 이상이 필요합니다. 1.17.0이면 설치하지 않고 업데이트가 필요하다고 안내합니다.\n",
+     "version": "0.3.5"
+    },
+    "jmk-map-menu": {
+     "md": "- 설정 → 업데이트의 프로그램 버전 옆에 **업데이트 노트** 버튼이 생겼습니다. 글자 크기를 가 가 가 세 단계로 고를 수 있습니다.\n- Wireless AutoPlay 화면에 **설정** 탭이 생겼습니다 (자동 실행 · 폰 연결 관리 · 안드로이드 오토). AutoPlay 0.6.1 이상에서 보이고, 안드로이드 오토 화면 설정은 HUD · 계기판 0.3.5 이상에서 바꿀 수 있습니다.\n- **다시 연결**을 누르면 진행 상황(핫스팟 다시 켜는 중 → 폰 연결 요청 중 → 결과)이 한 줄로 보입니다.\n- 전체 설치하기 중에는 프로그램 버전의 각 줄에 받는 중 · 설치 중 · 실패 이유 같은 상태가 보이고, 설치가 끝날 때까지 화면이 눌리지 않습니다.\n- 새 설치 방식으로 들어간 프로그램은 지우지 않고 그 자리에서 업데이트합니다.\n- 런처 메뉴 · Wireless AutoPlay · HUD · 계기판 아이콘이 새로 바뀌었습니다.\n- HUD 미리보기에서 안드로이드 오토는 차선 줄이 나오지 않습니다. (안드로이드 오토는 차선 정보를 보내지 않습니다)\n- 기록 보내기에 **USB 상태**(USB 모드, 연결된 장치 종류)가 함께 갑니다. 일련번호와 장치 이름은 보내지 않습니다.\n- 포팅용 파일 보내기에 차의 **커널 정보**가 더해집니다. 개인 정보는 없습니다.\n",
+     "version": "2.5.0"
+    },
+    "jmk-wifi": {
+     "md": "- NEMESIS 1.17.1 이상이 필요합니다.\n- 전체 설치하기로 옮겨 설치할 때 순정 파일의 상태를 잘못 읽어 설치가 중간에 멈추던 문제를 고쳤습니다.\n- 파일 상태를 확인할 수 없으면 아무것도 바꾸지 않고 멈춥니다. 재부팅 후 다시 시도해 주세요.\n- AutoPlay와 함께 쓸 때 핫스팟을 다시 켠 일을 AutoPlay가 알 수 있습니다.\n",
+     "version": "1.6.3"
+    }
+   },
+   "published": "2026-11-29",
+   "seq": 2026112901
+  },
   {
    "packages": {
     "jmk-map-menu": {
@@ -39,6 +65,6 @@ trvrxA1xMY7aXv8YFz9zKC+Rl5et9eC7W84JxcklwEwyNWC8B6ZaJwNNz2rrxWXd8OSrNq3QXpsc/Eew
    "seq": 2026112811
   }
  ],
- "rev": 1,
+ "rev": 2,
  "v": 1
 }
