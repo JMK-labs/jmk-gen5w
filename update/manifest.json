@@ -289,6 +289,11 @@
    "camp",
    "consent"
   ],
+  "DN822.KOR.0000.V037.001.260319": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "DN822.KOR.0000.V038.001.260604": [
    "ambient",
    "camp",
@@ -1174,7 +1179,7 @@
   }
  },
  "published": "2026-11-29",
- "seq": 2026112902,
+ "seq": 2026112903,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
