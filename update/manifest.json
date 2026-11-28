@@ -55,6 +55,11 @@
    "camp",
    "consent"
   ],
+  "CEEV.CAN.0000.V016.010.260903": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "CEEV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
@@ -1169,7 +1174,7 @@
   }
  },
  "published": "2026-11-29",
- "seq": 2026112901,
+ "seq": 2026112902,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
