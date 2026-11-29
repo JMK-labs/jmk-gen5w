@@ -1,7 +1,21 @@
-RMYdnhozUGO18DatlHApVFFgxML1z65tUkfEtb/TeEruXbnBiraF+2TaxzVUG+xPEk7dIwTyaGOFyfXznP9nNMYAjNjVlu7kPV59ZJnq8/gJDb3AZmcMRcUeTH8OVAsn8lHb7KwxzW7SVpNZB0mt0rlvxJ5WN7zMJ0Saxcum4aN/OkpWf6aA10PS3palWo4gcG5rMwseA4JLRcF2/4sVNnfiBOgSzVKJKdUfn1VkPodnnofAgJN/AE4lNQSwpkxwZWcp+b+apGA6/Q32J2/CC9m7pLNAjMZnHadQp11B0qVRecCK7K7jDZ9fE5MZDUt6nRtiuWIpQEcqtRHEMt1wfibyLiLoXlyFPVyEWwp6XHmk/KC3CgcfM14lrJ2tp070ZzsbLCIyjhqeMZtcauneGACtN6nmsq7/OZ7ugI6Hn4Da5PwAouTsZw0+sJdV2TYZs4jR+4qgP1EXpwSgBkl935Z/+YBRbju6XKNCiBwH8xOjAUae6wuYiR8V08EwyNQU
+B5iL7qq2NjmvFnLvVbV5h4lZnREo09lnA6VsiuW9A9xH5hXlNCGMIIglhUWDDCrPclTQ+WkQD8i3p+MY2dnmmahJmdUDXkZZFuRDKntj9i696kaXk4Gls9ZbpQE1HKNkm42Vwmn/CK1zgaNo9xzb1PWOs8uSpVmpHrOoKf+vaN2UFExfTzhsAcwE2mhbE/UE4b0uJLgoxsIrSEHY/7ST6KJzylv36xqaAbbRd4FS4PqKJ0rjmLzkHOCyXHG1u0SF/FOcL6JT9W64rcddYTLywPtLFuE/Bw7hJdY6M5QVMHWUi9Pbicuur1Ffo83gACjl9Try7+OgidrLQ4spwda9+2lS8Iu+Hg7hfgVoSKi0fgVkni78W+ghiXy/c5FXEg6kP6UUrB9JpF2JXEkYgHOiqI02LZKk5ZpsBGKmHmJv/6T1DjROiswJpnstMxXVka8iRW+L7PjEybbD5xfqQM9d4iB8xINtcANPYNkFZIG9/aLk62JhBnM76QUjyH8DKt80
 {
- "built": "2026-11-29T09:08:01Z",
+ "built": "2026-11-29T14:44:11Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-autoplay": {
+     "md": "- 설정 → AutoPlay → **사용할 무선 연결**을 바꾸면 재부팅 뒤 확실히 적용되도록 고쳤습니다. 전에는 바꿔도 적용되지 않거나, 다른 프로그램을 설치한 뒤 예전 값으로 돌아갈 수 있었습니다.\n- 오류 보고가 켜져 있으면 하루 한 번 이 설정의 적용 상태를 함께 보냅니다.\n",
+     "version": "0.6.3"
+    },
+    "jmk-map-menu": {
+     "md": "# JMK 런처 메뉴 3.0.0\n- **화면 왼쪽에 아이콘 메뉴**가 생겼습니다. ✕ · 메뉴 · Wi‑Fi · AutoPlay · HUD · 앰비언트 · 업데이트 · 설정을 어느 화면에서든 한 번에 누릅니다. 받을 업데이트가 있으면 업데이트 아이콘에 빨간 숫자가 붙습니다.\n- **메인 화면 배치가 바뀌었습니다.** 설치되지 않은 프로그램은 자리를 그대로 두고 회색으로 \"설치 안 됨\"이 나옵니다.\n- 메인 화면 위쪽에 **메뉴를 여는 버튼**(예: MAP 1.5초 · 콘솔 ☆ 즉시), **기어**(P가 아니면 \"N초 뒤 닫힘\"), **날짜와 시계**가 보입니다. 메뉴를 여는 버튼을 누르면 다른 버튼으로 바꿀 수 있습니다.\n- **Wi‑Fi · AutoPlay 카드에 상태 불빛**이 생겼습니다. 연결되면 초록, 연결하는 동안은 주황으로 숨 쉬듯 깜박이고, 연결되는 순간 한 번 반짝입니다. 앰비언트 카드는 지금 모드의 색으로 빛납니다.\n- **설정이 한 곳으로 모였습니다.** 메뉴 · AutoPlay · HUD · 앰비언트 · 시스템 · 업데이트 · 실험실 · 정보를 설정에서 고릅니다. 각 화면 오른쪽 위 ⚙ 설정을 누르면 그 칸으로 바로 갑니다.\n- 설정 › 정보에서 **라이선스 정보**와 후원을 봅니다.\n- 800 화면에서 앰비언트의 상황(음악 재생 중 · 음악 멈춤 · 통화 중)이 위쪽 탭으로 나옵니다. HUD · 계기판과 실험실 화면도 좁은 화면에 맞게 다시 짰습니다.\n- **전체 설치하기**를 누르면, 함께 쓸 수 없는 패키지 때문에 설치할 수 없는 프로그램이 있을 때 **받기 전에** 알려 주고 [취소] 또는 [나머지만 설치]를 고르게 합니다.\n- HUD · 계기판 **0.3.6 이상**이면 HUD 카드에 **\"300 m 앞 우회전\"** 같은 한 줄이 나옵니다. 길안내 중일 때만 나옵니다.\n- 길던 안내 문구를 한 줄로 줄이고, 바로가기 안내에서 \"왼쪽 · 오른쪽\" 표현을 뺐습니다.\n- 기록 보내기에 **메뉴 여는 버튼 설정과 ☆ 버튼 설정값**이 함께 갑니다. 다른 개인 정보는 보내지 않습니다.\n",
+     "version": "3.0.0"
+    }
+   },
+   "published": "2026-11-29",
+   "seq": 2026112910
+  },
   {
    "packages": {
     "jmk-autoplay-hud": {
@@ -75,6 +89,6 @@ RMYdnhozUGO18DatlHApVFFgxML1z65tUkfEtb/TeEruXbnBiraF+2TaxzVUG+xPEk7dIwTyaGOFyfXz
    "seq": 2026112811
   }
  ],
- "rev": 3,
+ "rev": 4,
  "v": 1
 }
