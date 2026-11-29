@@ -896,7 +896,7 @@
    "jmk-ambient-sound": "2.5.13",
    "jmk-autoplay": "0.3.17",
    "jmk-autoplay-hud": "0.1.22",
-   "jmk-map-menu": "3.0.0",
+   "jmk-map-menu": "2.3.66",
    "jmk-wifi": "1.4.32"
   },
   "pull": {
@@ -1264,12 +1264,12 @@
   },
   "jmk-map-menu": {
    "built": "2026-11-29",
-   "file": "update/files/jmk-map-menu-3.0.0.zip",
+   "file": "update/files/jmk-map-menu-2.5.0.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
-   "sha256": "6143c2fe49fd1a6a2bb49bf949d70a14f5b336d8f19e939c8210186022ca89d2",
-   "size": 565664,
-   "version": "3.0.0"
+   "sha256": "0a4919564a8cb666489638409094601cef39974539209d778526079591685569",
+   "size": 530813,
+   "version": "2.5.0"
   },
   "jmk-wifi": {
    "built": "2026-11-28",
@@ -1282,7 +1282,7 @@
   }
  },
  "published": "2026-11-30",
- "seq": 2026113001,
+ "seq": 2026113002,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
