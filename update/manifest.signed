@@ -1,4 +1,4 @@
-g6BGQU+yxRdUM43X4GyFyRtWN73pRxrEZk1TpNqQ7w5AKz7ANwHCo8koYJzETL10zom1UnuNA+u2YBOL9kuKMdxZ0Cs2zTVQUpJ6GuuJAj/p5mMvr+nQvq3xIBfPPD8Bn/Lcw1mByI/Bh7V94NA99YoHEcEIXWrPH5Yvrtp45ERLCYunNPzh1piLk/nNSpKCe99hrKkoxjy+PnL5wJP/1czkJW3VqmXGGsb9RhAmxW1cJ/YvanVQC8HKsFqCYidSwOEWdrq2SUVXHjlS5yJAQfUg3RbZoA1QFGOFUeNVyjjvPWb6t8cKMhHGAgCdcdQMpUpuMw7MQ2/EdceuaTzLcg3CMyevgavCc7eVEtTobwIE6f6WVmbssFqAyBRYRCAu6a7F9I9puNNKTfK2wqa2NMXWuzC2iGyWfdKvdT1KabG2QRqNJWh+ESMpFz72HLgKNXr2hRiBkPEI9OLspkhSCtMyjzSjsPjTbLm5K0UL1Le+X2x4bx3R+AS9zVlHcAtA
+JfX7byvjjXmVf+Qhqt2dZjO7IKElkpjZxaJ4eFR4DgXLsOhzdzX1+6IV+6tG4uk3Li0S8btIjDeHSVlhWdTT+zKRIpW3LdHBjdvQqAKVHhiuxgcDawQ/XOxHL+hQ75BiC88uCq4XNRrjaGxqME3i5yYUhtEK4zkh7d4bBCHq8oytMmP3P1OprAO/LozsH5nO8XMUSEnWG2heeEVAf012OLqeVcFCh7VKrE53ZdQ8rG9BnEA85+nvdt2v71qGRkZfSuCXx+jMKs/kxt5iCYbbOaa+Y46EavOgqBbH4y5icY33U4CvzUsyKZprP9n8E3jctwIsLHBm+yuoXq22lqKgZ9G7iHzQVg2bO6bW4cBjIFERHo61/QzUR2dlpPYrazVVlmGeFhW+mnqIsUZwNZ5LBiXmT8QiX8R6wjPH0lDjDRuFpgSOEXwgyH5KAkvxs+VBIfVm70ZppTeWBMc9qhnshtsALb9pa3r6BJB8l7nizV5Fx99tfkEFDmepX9wVNYLy
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -1070,7 +1070,7 @@ g6BGQU+yxRdUM43X4GyFyRtWN73pRxrEZk1TpNqQ7w5AKz7ANwHCo8koYJzETL10zom1UnuNA+u2YBOL
    "livepatch": true,
    "min_nemesis": "1.17.1",
    "name": "Active Ambient",
-   "pct": 50,
+   "pct": 100,
    "sha256": "5d1113e013c5d6454c7b906a52ff135f3967e0564f4dd6d5bb1e2fe33a2fcbd4",
    "size": 174295,
    "version": "2.7.3"
@@ -1097,7 +1097,7 @@ g6BGQU+yxRdUM43X4GyFyRtWN73pRxrEZk1TpNqQ7w5AKz7ANwHCo8koYJzETL10zom1UnuNA+u2YBOL
    "livepatch": true,
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
-   "pct": 50,
+   "pct": 100,
    "sha256": "671fe311edf7cd56058019039f3b431f5a23dd90f4473eb2ba782736c1cceea7",
    "size": 124535,
    "version": "0.6.2"
@@ -1115,7 +1115,7 @@ g6BGQU+yxRdUM43X4GyFyRtWN73pRxrEZk1TpNqQ7w5AKz7ANwHCo8koYJzETL10zom1UnuNA+u2YBOL
    "livepatch": true,
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
-   "pct": 50,
+   "pct": 100,
    "sha256": "1284ae7475f0d83fd196e561801ddca0adbeefc1f8085b3c6c10cc1114c044c4",
    "size": 8108439,
    "version": "0.3.5"
@@ -1141,7 +1141,7 @@ g6BGQU+yxRdUM43X4GyFyRtWN73pRxrEZk1TpNqQ7w5AKz7ANwHCo8koYJzETL10zom1UnuNA+u2YBOL
    "livepatch": true,
    "min_nemesis": "1.17.1",
    "name": "Wi-Fi Driver",
-   "pct": 50,
+   "pct": 100,
    "sha256": "1365ec6abdeb1864b0a73c3134bdac5c086c290c93bc8491ae88abe2e9501575",
    "size": 3052729,
    "version": "1.6.3"
@@ -1195,7 +1195,7 @@ g6BGQU+yxRdUM43X4GyFyRtWN73pRxrEZk1TpNqQ7w5AKz7ANwHCo8koYJzETL10zom1UnuNA+u2YBOL
   }
  },
  "published": "2026-11-29",
- "seq": 2026112906,
+ "seq": 2026112907,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
@@ -3206,6 +3206,7 @@ g6BGQU+yxRdUM43X4GyFyRtWN73pRxrEZk1TpNqQ7w5AKz7ANwHCo8koYJzETL10zom1UnuNA+u2YBOL
   "820c69a0793b398ac9178c76e8ec72fd",
   "822ee16bf3d39b410621181ec7673689",
   "887f7cae282e28643699aac1c7f566f3",
+  "89530ea14c9e76ecb38c36bfb228253e",
   "8ae2a0186e1e4f2a3d7bbaceadd76a18",
   "8d86bfd7cdb90848abd8959a8b3e7278",
   "94125a8131cf12714efc850796cc6559",

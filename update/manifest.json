@@ -1069,7 +1069,7 @@
    "livepatch": true,
    "min_nemesis": "1.17.1",
    "name": "Active Ambient",
-   "pct": 50,
+   "pct": 100,
    "sha256": "5d1113e013c5d6454c7b906a52ff135f3967e0564f4dd6d5bb1e2fe33a2fcbd4",
    "size": 174295,
    "version": "2.7.3"
@@ -1096,7 +1096,7 @@
    "livepatch": true,
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
-   "pct": 50,
+   "pct": 100,
    "sha256": "671fe311edf7cd56058019039f3b431f5a23dd90f4473eb2ba782736c1cceea7",
    "size": 124535,
    "version": "0.6.2"
@@ -1114,7 +1114,7 @@
    "livepatch": true,
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
-   "pct": 50,
+   "pct": 100,
    "sha256": "1284ae7475f0d83fd196e561801ddca0adbeefc1f8085b3c6c10cc1114c044c4",
    "size": 8108439,
    "version": "0.3.5"
@@ -1140,7 +1140,7 @@
    "livepatch": true,
    "min_nemesis": "1.17.1",
    "name": "Wi-Fi Driver",
-   "pct": 50,
+   "pct": 100,
    "sha256": "1365ec6abdeb1864b0a73c3134bdac5c086c290c93bc8491ae88abe2e9501575",
    "size": 3052729,
    "version": "1.6.3"
@@ -1194,7 +1194,7 @@
   }
  },
  "published": "2026-11-29",
- "seq": 2026112906,
+ "seq": 2026112907,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
@@ -3205,6 +3205,7 @@
   "820c69a0793b398ac9178c76e8ec72fd",
   "822ee16bf3d39b410621181ec7673689",
   "887f7cae282e28643699aac1c7f566f3",
+  "89530ea14c9e76ecb38c36bfb228253e",
   "8ae2a0186e1e4f2a3d7bbaceadd76a18",
   "8d86bfd7cdb90848abd8959a8b3e7278",
   "94125a8131cf12714efc850796cc6559",
