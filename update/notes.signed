@@ -1,7 +1,25 @@
-B5iL7qq2NjmvFnLvVbV5h4lZnREo09lnA6VsiuW9A9xH5hXlNCGMIIglhUWDDCrPclTQ+WkQD8i3p+MY2dnmmahJmdUDXkZZFuRDKntj9i696kaXk4Gls9ZbpQE1HKNkm42Vwmn/CK1zgaNo9xzb1PWOs8uSpVmpHrOoKf+vaN2UFExfTzhsAcwE2mhbE/UE4b0uJLgoxsIrSEHY/7ST6KJzylv36xqaAbbRd4FS4PqKJ0rjmLzkHOCyXHG1u0SF/FOcL6JT9W64rcddYTLywPtLFuE/Bw7hJdY6M5QVMHWUi9Pbicuur1Ffo83gACjl9Try7+OgidrLQ4spwda9+2lS8Iu+Hg7hfgVoSKi0fgVkni78W+ghiXy/c5FXEg6kP6UUrB9JpF2JXEkYgHOiqI02LZKk5ZpsBGKmHmJv/6T1DjROiswJpnstMxXVka8iRW+L7PjEybbD5xfqQM9d4iB8xINtcANPYNkFZIG9/aLk62JhBnM76QUjyH8DKt80
+tV56sisCHyaRvOlcH37CG8Yh/6YT4P/SlBflOjd++lzVRJomRNaLT0rgQfMJLMioAT/NFIhuJWr8IWbzl6vqK4E1NYQRHKnBswtkBdZ2K1Fk5pcw457qxwX4OA/J/VcrXxDVEAFsrmi2GAhTCQtl19RUtEDt3fGhlvnYz8zMCq4PRNDaoOu1t/k9h1R663B//YQh5tZH1L5urmVYrOVAv5nYVIk582kjkiSLjHVw4nSNmBuXu12anH8jdA7jqLA6+DdywTFeOVeBaKPvjAvc5UQyqmLt9x4Tvtv95plkj03J2fG+6zTp1VQE+Y8GAGnt/B3ZB1i6pAS0O806wpPt3s06U4K3eOXyqQxIZFsX06qKrIUsJl2lwVfM6ds4KqpYrad9Pg7M0xjyplIbHwuYS+lG80xYqn3OMvfTee1W3IyWWzAO8yIek6QuJphDrcXvHS8/ztEy6X4zXu3IAA2N2I5UN2VrYsUn1EOLY1nqgfn70QPRcPoKPsemaFZffh2R
 {
- "built": "2026-11-29T14:44:11Z",
+ "built": "2026-11-29T16:46:12Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-autoplay": {
+     "md": "- 안드로이드 오토 화면 밀도 200을 195로 바꿨습니다. 200을 쓰던 차는 195로 바뀝니다.\n",
+     "version": "0.6.4"
+    },
+    "jmk-autoplay-hud": {
+     "md": "- 설치 중 순정 파일을 읽지 못하면, HUD가 빠진 채로 설치를 마치지 않고 설치 실패로 알립니다. 잠시 뒤 다시 설치하면 됩니다.\n- 부팅했을 때 HUD가 적용되지 않은 상태이면 상태 화면에 알립니다.\n- 안드로이드 오토 화면 밀도 195를 지원합니다.\n",
+     "version": "0.3.7"
+    },
+    "jmk-map-menu": {
+     "md": "# JMK 런처 메뉴 3.0.1\n3.0.0의 변경 사항을 함께 담았습니다.\n- **화면 왼쪽에 아이콘 메뉴**가 생겼습니다. ✕ · 메뉴 · Wi‑Fi · AutoPlay · HUD · 앰비언트 · 업데이트 · 설정을 어느 화면에서든 한 번에 누릅니다. 받을 업데이트가 있으면 업데이트 아이콘에 빨간 숫자가 붙습니다.\n- **메인 화면 배치가 바뀌었습니다.** 설치되지 않은 프로그램은 자리를 그대로 두고 회색으로 \"설치 안 됨\"이 나옵니다.\n- 메인 화면 위쪽에 **메뉴를 여는 버튼**(예: MAP 1.5초 · 콘솔 ☆ 즉시), **기어**(P가 아니면 \"N초 뒤 닫힘\"), **날짜와 시계**가 보입니다. 메뉴를 여는 버튼을 누르면 다른 버튼으로 바꿀 수 있습니다.\n- **Wi‑Fi · AutoPlay 카드에 상태 불빛**이 생겼습니다. 연결되면 초록, 연결하는 동안은 주황으로 숨 쉬듯 깜박이고, 연결되는 순간 한 번 반짝입니다. 앰비언트 카드는 지금 모드의 색으로 빛납니다.\n- **설정이 한 곳으로 모였습니다.** 메뉴 · AutoPlay · HUD · 앰비언트 · 시스템 · 업데이트 · 실험실 · 정보를 설정에서 고릅니다. 각 화면 오른쪽 위 ⚙ 설정을 누르면 그 칸으로 바로 갑니다.\n- 설정 › 정보에서 **라이선스 정보**와 후원을 봅니다.\n- 800 화면에서 앰비언트의 상황(음악 재생 중 · 음악 멈춤 · 통화 중)이 위쪽 탭으로 나옵니다. HUD · 계기판과 실험실 화면도 좁은 화면에 맞게 다시 짰습니다.\n- **전체 설치하기**를 누르면, 함께 쓸 수 없는 패키지 때문에 설치할 수 없는 프로그램이 있을 때 **받기 전에** 알려 주고 [취소] 또는 [나머지만 설치]를 고르게 합니다.\n- HUD · 계기판 **0.3.6 이상**이면 HUD 카드에 **\"300 m 앞 우회전\"** 같은 한 줄이 나옵니다. 길안내 중일 때만 나옵니다.\n- **차박 모드**를 모든 차종에서 쓸 수 있습니다. 차박 + 는 지금처럼 확인된 차종에서만 쓸 수 있습니다.\n- 메뉴가 열려 있을 때 **NAV · MAP · 미디어 버튼**을 누르면 메뉴가 닫히고 그 화면으로 넘어갑니다.\n- 바로가기의 **카플레이 · 안드로이드 오토**는 연결되면 초록 테두리와 ON이 보이고, 연결되지 않으면 회색으로 눌리지 않습니다.\n- 알림 창들이 한 가지 모양으로 통일됐습니다.\n- 안드로이드 오토 **화면 밀도 200이 195로** 바뀌었습니다 (Wireless AutoPlay 0.6.4 · HUD 0.3.7).\n- 길던 안내 문구를 한 줄로 줄이고, 바로가기 안내에서 \"왼쪽 · 오른쪽\" 표현을 뺐습니다.\n- 기록 보내기에 **메뉴 여는 버튼 설정과 ☆ 버튼 설정값**이 함께 갑니다. 다른 개인 정보는 보내지 않습니다.\n- 3.0.0을 받은 차에서 카드 안쪽 여백이 사라지고 메뉴가 찌그러지던 문제, 잘못 뜨던 \"이 차에 맞게 만들 수 있게 도와주세요\" 창을 고쳤습니다.\n",
+     "version": "3.0.1"
+    }
+   },
+   "published": "2026-11-30",
+   "seq": 2026113003
+  },
   {
    "packages": {
     "jmk-autoplay": {
@@ -89,6 +107,6 @@ B5iL7qq2NjmvFnLvVbV5h4lZnREo09lnA6VsiuW9A9xH5hXlNCGMIIglhUWDDCrPclTQ+WkQD8i3p+MY
    "seq": 2026112811
   }
  ],
- "rev": 4,
+ "rev": 5,
  "v": 1
 }
