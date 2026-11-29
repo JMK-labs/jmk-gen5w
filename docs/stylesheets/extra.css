@@ -27,3 +27,17 @@
 .md-typeset li > a {
   white-space: nowrap;
 }
+
+/* 전체 화면 (the browser's fullscreen on the frame box): the frame fills the screen;
+   a portrait phone that would not lock landscape gets the head-unit screen turned sideways */
+.map30-box:fullscreen { margin: 0; background: #0b0c0e; }
+.map30-box:fullscreen iframe { width: 100% !important; height: 100% !important; border-radius: 0; }
+.map30-box:-webkit-full-screen { margin: 0; background: #0b0c0e; width: 100%; height: 100%; }
+.map30-box:-webkit-full-screen iframe { width: 100% !important; height: 100% !important; border-radius: 0; }
+@media (orientation: portrait) {
+  .map30-box:fullscreen iframe {
+    position: absolute; left: 0; top: 0;
+    width: 100vh !important; height: 100vw !important; max-width: none;
+    transform-origin: 0 0; transform: translateX(100vw) rotate(90deg);
+  }
+}

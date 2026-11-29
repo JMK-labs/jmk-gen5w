@@ -18,8 +18,26 @@ JMK 런처 메뉴 3.0 화면을 눌러 볼 수 있는 시연입니다. 실제 �
   }
   window.addEventListener("message", function (e) {
     var d = e.data;
-    if (e.source !== f.contentWindow || !d || d.type !== "map30-size") return;
-    last = d; size();
+    if (e.source !== f.contentWindow || !d) return;
+    if (d.type === "map30-size") { last = d; size(); }
+    else if (d.type === "map30-close" && fsEl()) leaveFs();
+  });
+  // 전체 화면: the browser's own fullscreen (like F11) on the frame, landscape where the phone allows it; a new tab where there is no fullscreen (iPhone)
+  var box = f.parentNode, reqFs = box.requestFullscreen || box.webkitRequestFullscreen;
+  function fsEl() { return document.fullscreenElement || document.webkitFullscreenElement; }
+  function leaveFs() { var x = document.exitFullscreen || document.webkitExitFullscreen; if (x) x.call(document); }
+  function onFs() {
+    if (!fsEl()) { try { screen.orientation.unlock(); } catch (x) {} }
+  }
+  document.addEventListener("fullscreenchange", onFs);
+  document.addEventListener("webkitfullscreenchange", onFs);
+  a.addEventListener("click", function (e) {
+    if (!reqFs) return;
+    e.preventDefault();
+    var lock = function () { try { var o = screen.orientation; if (o && o.lock) o.lock("landscape").catch(function () {}); } catch (x) {} };
+    var p;
+    try { p = reqFs.call(box); } catch (x) { window.open(a.href, "_blank", "noopener"); return; }
+    if (p && p.then) p.then(lock, function () { window.open(a.href, "_blank", "noopener"); }); else lock();
   });
 })();
 </script>
