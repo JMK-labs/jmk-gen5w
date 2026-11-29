@@ -726,6 +726,11 @@
    "camp",
    "consent"
   ],
+  "PUEV22.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "QX23.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
@@ -1184,7 +1189,7 @@
   }
  },
  "published": "2026-11-29",
- "seq": 2026112904,
+ "seq": 2026112905,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
