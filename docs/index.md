@@ -6,6 +6,13 @@
 
 ![JMK 런처 메뉴 메인 화면](img/index-1.png)
 
+<div class="quick" markdown>
+[설치](start.md){ .md-button }
+[사용법](first-use.md){ .md-button }
+[도움말](faq.md){ .md-button }
+[시연](demo.md){ .md-button .md-button--primary }
+</div>
+
 ## 들어 있는 것
 
 ### JMK 런처 메뉴

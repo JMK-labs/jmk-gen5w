@@ -41,3 +41,9 @@
     transform-origin: 0 0; transform: translateX(100vw) rotate(90deg);
   }
 }
+
+/* home: quick links under the first picture, 4 across (2×2 on a phone) */
+.md-typeset .quick{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;margin:1rem 0}
+.md-typeset .quick p{display:contents}
+.md-typeset .quick .md-button{margin:0;text-align:center;white-space:nowrap;padding:.55em .5em}
+@media (max-width:600px){.md-typeset .quick{grid-template-columns:repeat(2,1fr)}}
