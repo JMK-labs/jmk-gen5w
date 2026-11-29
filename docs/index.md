@@ -1,4 +1,4 @@
-# ![](assets/jmk-logo.png){ .home-logo width="40" height="40" } JMK Gen5W
+# ![](assets/jmk-logo.png){ .home-logo width="60" height="60" } JMK Gen5W
 
 국내형 현대·기아 **Gen5W 헤드유닛**에 기능을 더하는 NEMESIS 패키지입니다.
 

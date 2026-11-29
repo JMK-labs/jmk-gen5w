@@ -50,4 +50,4 @@
 /* JMK 메뉴 로고: 둥근 모서리 그대로, 머리줄 높이에 맞춤 */
 .md-header__button.md-logo img{height:1.8rem;width:auto;border-radius:.35rem}
 /* 홈 제목 왼쪽 로고 */
-.md-typeset h1 .home-logo{height:.95em;width:auto;vertical-align:-.12em;margin-right:.32em;border-radius:.16em}
+.md-typeset h1 .home-logo{width:60px;height:60px;vertical-align:middle;margin-right:.32em;border-radius:10px}
