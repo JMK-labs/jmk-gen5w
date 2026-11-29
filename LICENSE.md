@@ -2,7 +2,7 @@
 
 Copyright (c) 2026 JMK-labs (JMK). All rights reserved.
 
-jmk-wifi(드라이버 제외), jmk-map-menu, jmk-ambient-sound의 배포 파일에 적용됩니다.
+jmk-wifi(드라이버 제외), jmk-map-menu, jmk-autoplay, jmk-ambient-sound의 배포 파일에 적용됩니다. HUD · 계기판 길안내(jmk-autoplay-hud)는 AGPL-3.0을 따릅니다.
 
 **허용**
 - 본인 차량에 설치해 무료로 사용하기

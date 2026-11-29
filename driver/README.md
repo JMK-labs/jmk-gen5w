@@ -1,6 +1,6 @@
 # jmk-wifi 드라이버 소스 (GPL-2.0)
 
-jmk-wifi 패키지에 들어 있는 `88x2bu.ko`(Realtek RTL88x2BU USB Wi-Fi 드라이버)와 `8851bu.ko`(RTL8851BU / RTL8831BU, AX900급 동글, 1.4.0부터 시험 지원)를 다시 빌드하는 데 필요한 파일입니다.
+jmk-wifi 패키지에 들어 있는 `88x2bu.ko`(Realtek RTL88x2BU USB Wi-Fi 드라이버)와 `8851bu.ko`(RTL8851BU / RTL8831BU, AX900급 동글, 1.4.0부터)를 다시 빌드하는 데 필요한 파일입니다.
 
 | 파일 | 내용 |
 |---|---|
