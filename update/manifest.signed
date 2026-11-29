@@ -1,4 +1,4 @@
-JfX7byvjjXmVf+Qhqt2dZjO7IKElkpjZxaJ4eFR4DgXLsOhzdzX1+6IV+6tG4uk3Li0S8btIjDeHSVlhWdTT+zKRIpW3LdHBjdvQqAKVHhiuxgcDawQ/XOxHL+hQ75BiC88uCq4XNRrjaGxqME3i5yYUhtEK4zkh7d4bBCHq8oytMmP3P1OprAO/LozsH5nO8XMUSEnWG2heeEVAf012OLqeVcFCh7VKrE53ZdQ8rG9BnEA85+nvdt2v71qGRkZfSuCXx+jMKs/kxt5iCYbbOaa+Y46EavOgqBbH4y5icY33U4CvzUsyKZprP9n8E3jctwIsLHBm+yuoXq22lqKgZ9G7iHzQVg2bO6bW4cBjIFERHo61/QzUR2dlpPYrazVVlmGeFhW+mnqIsUZwNZ5LBiXmT8QiX8R6wjPH0lDjDRuFpgSOEXwgyH5KAkvxs+VBIfVm70ZppTeWBMc9qhnshtsALb9pa3r6BJB8l7nizV5Fx99tfkEFDmepX9wVNYLy
+Ijnw50eeA2giDm81wfUuuYcBeXmvMm3vHUztwkICAFJrJXuII4kJ0AihjyzZrT63CvOuwrky4WI/bczGNzedUodgVLs2pfBRjPlbVNf3ONxHuiOsozD6Ij7lJNAlMRoDff+Bk6eCn36wpfg5HrXDrVdtrLft3bwURPrwm0PMf4ZloBSmXs1AzTgCrZn6VMJk1Pq9C6V7PS46qAoVIN0YJTNbPZlZINgWgEwQRlWhQAFaNjlKcyvq1pzwEQPsI+wGzwZPSYohXWieuKCpJ9VJuSXudZW6fO0sa4O9I82zqBRpLa9kEZ5HBIP8o0CY6fbteAa4KWN3YTmLQAn1o7/DQqdg6gSMdi0wu37I/eAL6RIY+S17rrpW88GWJzLb684jvARMAfPS/t/9PHBGSwBpTv8/iV1GqyvAYa8Po3sKdHvgJbv9g82H2tW82v1YdG+ShuA03Oq6qfU81M5pStFCMKsuH7LYyRIT79G1OH9tSiPgfFsQ6UheG8r3dbQIlblm
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -1103,8 +1103,8 @@ JfX7byvjjXmVf+Qhqt2dZjO7IKElkpjZxaJ4eFR4DgXLsOhzdzX1+6IV+6tG4uk3Li0S8btIjDeHSVlh
    "version": "0.6.2"
   },
   "jmk-autoplay-hud": {
-   "built": "2026-11-28",
-   "file": "update/files/jmk-autoplay-hud-0.3.5.zip",
+   "built": "2026-11-29",
+   "file": "update/files/jmk-autoplay-hud-0.3.6.zip",
    "groups": [
     "CEEV.KOR.0000.V039.*",
     "CVEV.KOR.0000.V039.*",
@@ -1116,9 +1116,9 @@ JfX7byvjjXmVf+Qhqt2dZjO7IKElkpjZxaJ4eFR4DgXLsOhzdzX1+6IV+6tG4uk3Li0S8btIjDeHSVlh
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
    "pct": 100,
-   "sha256": "1284ae7475f0d83fd196e561801ddca0adbeefc1f8085b3c6c10cc1114c044c4",
-   "size": 8108439,
-   "version": "0.3.5"
+   "sha256": "96d29aea81b18c27295fe08fe05b11f522e0ec241f892dbfe48571515f9027c8",
+   "size": 8171673,
+   "version": "0.3.6"
   },
   "jmk-wifi": {
    "built": "2026-11-28",
@@ -1195,7 +1195,7 @@ JfX7byvjjXmVf+Qhqt2dZjO7IKElkpjZxaJ4eFR4DgXLsOhzdzX1+6IV+6tG4uk3Li0S8btIjDeHSVlh
   }
  },
  "published": "2026-11-29",
- "seq": 2026112907,
+ "seq": 2026112908,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
@@ -3145,6 +3145,7 @@ JfX7byvjjXmVf+Qhqt2dZjO7IKElkpjZxaJ4eFR4DgXLsOhzdzX1+6IV+6tG4uk3Li0S8btIjDeHSVlh
  },
  "supporter_hashes": [
   "02107e6ea36b2bee49974a8501ac8f98",
+  "031b1a1f1aed58ac5255768ad3fe4374",
   "0396b46ea6da01381beb6905f3918d1f",
   "0414743770b9e25a2f2fff3e0fda4ced",
   "0ac3ab34527ba6c1232005f525253ffa",
@@ -3221,6 +3222,7 @@ JfX7byvjjXmVf+Qhqt2dZjO7IKElkpjZxaJ4eFR4DgXLsOhzdzX1+6IV+6tG4uk3Li0S8btIjDeHSVlh
   "b6b6c0ded11b57be46ff8c63b0988a8c",
   "b92ac940bc0373ee96939b3fa0c9867e",
   "b9df31671564f811304586445e90d1a1",
+  "ba6740c296a87f1c996f0c0599da8cc9",
   "bc1f66418c69822d0a7a63f5e20d5dde",
   "bcf9ba98b9e87622a9a59b02a7b73dd6",
   "bff439af2248e5409239d0d23e7f6365",

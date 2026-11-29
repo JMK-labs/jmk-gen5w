@@ -1102,8 +1102,8 @@
    "version": "0.6.2"
   },
   "jmk-autoplay-hud": {
-   "built": "2026-11-28",
-   "file": "update/files/jmk-autoplay-hud-0.3.5.zip",
+   "built": "2026-11-29",
+   "file": "update/files/jmk-autoplay-hud-0.3.6.zip",
    "groups": [
     "CEEV.KOR.0000.V039.*",
     "CVEV.KOR.0000.V039.*",
@@ -1115,9 +1115,9 @@
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
    "pct": 100,
-   "sha256": "1284ae7475f0d83fd196e561801ddca0adbeefc1f8085b3c6c10cc1114c044c4",
-   "size": 8108439,
-   "version": "0.3.5"
+   "sha256": "96d29aea81b18c27295fe08fe05b11f522e0ec241f892dbfe48571515f9027c8",
+   "size": 8171673,
+   "version": "0.3.6"
   },
   "jmk-wifi": {
    "built": "2026-11-28",
@@ -1194,7 +1194,7 @@
   }
  },
  "published": "2026-11-29",
- "seq": 2026112907,
+ "seq": 2026112908,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
@@ -3144,6 +3144,7 @@
  },
  "supporter_hashes": [
   "02107e6ea36b2bee49974a8501ac8f98",
+  "031b1a1f1aed58ac5255768ad3fe4374",
   "0396b46ea6da01381beb6905f3918d1f",
   "0414743770b9e25a2f2fff3e0fda4ced",
   "0ac3ab34527ba6c1232005f525253ffa",
@@ -3220,6 +3221,7 @@
   "b6b6c0ded11b57be46ff8c63b0988a8c",
   "b92ac940bc0373ee96939b3fa0c9867e",
   "b9df31671564f811304586445e90d1a1",
+  "ba6740c296a87f1c996f0c0599da8cc9",
   "bc1f66418c69822d0a7a63f5e20d5dde",
   "bcf9ba98b9e87622a9a59b02a7b73dd6",
   "bff439af2248e5409239d0d23e7f6365",

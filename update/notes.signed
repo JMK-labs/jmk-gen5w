@@ -1,7 +1,17 @@
-0Aoy1hEz6D8C5LaGiFz/i/ZLDJJnpqpo8NoD1X3TcOMy+G1s2hfD9iUc05cykfiMUcA2TmYsybf43D2eqDB3av1xbTT39sQU3Oqo64KiUGJmQzY7ZKqnlYuxfx+ClOqrthejD+7gfmmZevo5S247swW9A29TjZMqAGc/3xOiP5p6YK05A9hJtENUsyl4CwekRF3fuSmpIDhPwdF09Pi6oe6/3snW6F4w7zjA2+OcQHm4/hFKRbeZe1tOz43AJ7Lhh+nM1IQ7sia/Bgw9Gsr0r1DANB6e6RXuBwgj/aoIO9S2lPtYz3+zWo8dOGxcO+2f4OC5oOSmzZ/+ippHeYssfbPC3B5zWdX51iN3Gdao4AW4IPt5gsWB+vVJW20xDnJiI6sJ/8+BehUb0hMwh1yd5j72cq9NIPPlvxFksejmoOYrX2KaAawC8U/VkbUejtuUjv2GIKDXAgcJRcTGvx14MRnseK/+SUSCHz3eveVVzt77skF6KilzQtmdo1mfkbsh
+RMYdnhozUGO18DatlHApVFFgxML1z65tUkfEtb/TeEruXbnBiraF+2TaxzVUG+xPEk7dIwTyaGOFyfXznP9nNMYAjNjVlu7kPV59ZJnq8/gJDb3AZmcMRcUeTH8OVAsn8lHb7KwxzW7SVpNZB0mt0rlvxJ5WN7zMJ0Saxcum4aN/OkpWf6aA10PS3palWo4gcG5rMwseA4JLRcF2/4sVNnfiBOgSzVKJKdUfn1VkPodnnofAgJN/AE4lNQSwpkxwZWcp+b+apGA6/Q32J2/CC9m7pLNAjMZnHadQp11B0qVRecCK7K7jDZ9fE5MZDUt6nRtiuWIpQEcqtRHEMt1wfibyLiLoXlyFPVyEWwp6XHmk/KC3CgcfM14lrJ2tp070ZzsbLCIyjhqeMZtcauneGACtN6nmsq7/OZ7ugI6Hn4Da5PwAouTsZw0+sJdV2TYZs4jR+4qgP1EXpwSgBkl935Z/+YBRbju6XKNCiBwH8xOjAUae6wuYiR8V08EwyNQU
 {
- "built": "2026-11-28T19:04:03Z",
+ "built": "2026-11-29T09:08:01Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-autoplay-hud": {
+     "md": "- 길안내 중 다음 안내(예: 300 m 앞 우회전)를 런처 메뉴 3.0 메인 화면에 보여 줄 수 있게 합니다.\n- HUD · 계기판 아이콘이 새로 바뀌었습니다.\n",
+     "version": "0.3.6"
+    }
+   },
+   "published": "2026-11-29",
+   "seq": 2026112908
+  },
   {
    "packages": {
     "jmk-ambient-sound": {
@@ -65,6 +75,6 @@
    "seq": 2026112811
   }
  ],
- "rev": 2,
+ "rev": 3,
  "v": 1
 }
