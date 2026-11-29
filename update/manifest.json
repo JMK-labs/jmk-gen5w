@@ -516,6 +516,11 @@
    "camp",
    "consent"
   ],
+  "LX2PE.USA.0000.V014.011.251120": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "MQ4.KOR.0000.V035.001.250507": [
    "ambient",
    "camp",
@@ -1282,7 +1287,7 @@
   }
  },
  "published": "2026-11-30",
- "seq": 2026113003,
+ "seq": 2026113004,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
