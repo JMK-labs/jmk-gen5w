@@ -11,8 +11,9 @@ theme:
   font:
     text: Noto Sans KR
     code: Roboto Mono
+  logo: assets/jmk-logo.png
+  favicon: assets/favicon.png
   icon:
-    logo: material/car-info
     repo: fontawesome/brands/github
   palette:
     - scheme: slate

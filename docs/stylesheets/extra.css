@@ -47,3 +47,5 @@
 .md-typeset .quick p{display:contents}
 .md-typeset .quick .md-button{margin:0;text-align:center;white-space:nowrap;padding:.55em .5em}
 @media (max-width:600px){.md-typeset .quick{grid-template-columns:repeat(2,1fr)}}
+/* JMK 메뉴 로고: 둥근 모서리 그대로, 머리줄 높이에 맞춤 */
+.md-header__button.md-logo img{height:1.8rem;width:auto;border-radius:.35rem}
