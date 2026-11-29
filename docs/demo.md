@@ -11,9 +11,9 @@ JMK 런처 메뉴 3.0 화면을 눌러 볼 수 있는 시연입니다. 실제 �
   var a = document.querySelector("a.map30-full"), f = document.getElementById("map30");
   if (!a || !f) return;
   f.src = a.getAttribute("href") + "?embed=1";
-  var mq = window.matchMedia("(orientation: portrait) and (max-width: 699px)"), last = null;
+  var last = null;
   function size() {
-    if (mq.matches || !last) { f.style.height = ""; return; }
+    if (!last) { f.style.height = ""; return; }
     f.style.height = Math.ceil(last.top + last.ratio * last.w + last.pad) + "px";
   }
   window.addEventListener("message", function (e) {
@@ -21,6 +21,5 @@ JMK 런처 메뉴 3.0 화면을 눌러 볼 수 있는 시연입니다. 실제 �
     if (e.source !== f.contentWindow || !d || d.type !== "map30-size") return;
     last = d; size();
   });
-  if (mq.addEventListener) mq.addEventListener("change", size); else if (mq.addListener) mq.addListener(size);
 })();
 </script>

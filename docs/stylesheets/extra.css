@@ -13,29 +13,8 @@
   background: #0b0c0e;
 }
 
-/* Portrait phone: the page stays upright, the head-unit screen turns sideways
-   and fills the phone (frame width = screen height, frame height = screen width). */
-@media (orientation: portrait) and (max-width: 699px) {
-  .map30-box {
-    width: 100vw;
-    margin-left: calc(50% - 50vw);
-    height: calc(100vh - 3rem);
-    height: calc(100dvh - 3rem);
-    overflow: hidden;
-  }
-  .map30-box iframe {
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: calc(100vh - 3rem);
-    width: calc(100dvh - 3rem);
-    height: 100vw;
-    max-width: none;
-    border-radius: 0;
-    transform-origin: 0 0;
-    transform: translateX(100vw) rotate(90deg);
-  }
-}
+/* Phones see the frame in landscape like everyone else (owner 2026-11-29);
+   전체 화면 turns the head-unit screen sideways to fill a portrait phone. */
 
 /* Korean: wrap between words, not inside them */
 .md-typeset {
