@@ -1,0 +1,75 @@
+site_name: JMK Gen5W 안내
+site_description: 국내형 현대·기아 Gen5W 헤드유닛용 JMK 패키지 설치 안내와 사용법
+site_url: https://jmk-labs.github.io/jmk-gen5w/
+repo_url: https://github.com/JMK-labs/jmk-gen5w
+repo_name: JMK-labs/jmk-gen5w
+edit_uri: ""
+
+theme:
+  name: material
+  language: ko
+  font:
+    text: Noto Sans KR
+    code: Roboto Mono
+  icon:
+    logo: material/car-info
+    repo: fontawesome/brands/github
+  palette:
+    - scheme: slate
+      primary: black
+      accent: light blue
+      toggle:
+        icon: material/weather-sunny
+        name: 밝은 화면으로
+    - scheme: default
+      primary: blue
+      accent: light blue
+      toggle:
+        icon: material/weather-night
+        name: 어두운 화면으로
+  features:
+    - navigation.tabs
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search:
+      lang: ko
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - attr_list
+  - tables
+  - md_in_html
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+
+nav:
+  - 홈: index.md
+  - 설치:
+      - 시작 전에: start.md
+      - 내 차가 되나요?: cars.md
+      - 설치하기: install.md
+  - 사용법:
+      - 처음 써 보기: first-use.md
+      - 기능별 안내: features.md
+      - 업데이트: update.md
+  - 도움말:
+      - 문제가 생겼어요: faq.md
+      - 보내는 정보: privacy.md
+      - 후원 · 라이선스: about.md
+  - 시연: demo.md

@@ -1,5 +1,7 @@
 # JMK Gen5W — 국내형 Gen5W 헤드유닛 패키지
 
+**처음이신가요? 설치와 사용법은 [JMK Gen5W 안내](https://jmk-labs.github.io/jmk-gen5w/)에 쉽게 정리해 두었습니다.**
+
 국내형 **현대·기아 Gen5W AVNT 헤드유닛**(NEMESIS 루팅)에 설치하는 NEMESIS 패키지입니다. 아이오닉 5를 기준으로 만들었고, 다른 차종은 확인되는 대로 기능을 엽니다([지원 차종](#지원-차종)).
 
 | 패키지 | 버전 | 하는 일 |
@@ -10,7 +12,7 @@
 | **jmk-autoplay** | 0.4.4 | **Wireless AutoPlay**: 무선 카플레이 · 안드로이드 오토 |
 | **jmk-autoplay-hud** | 0.2.6 | **HUD · 계기판 길안내** (Wireless AutoPlay의 확장, 공개 소스 AGPL-3.0): 폰 지도 길안내를 계기판·HUD에. 소스: [jmk-autoplay-hud](https://gen5w.jmkim.dev/download/jmk-autoplay-hud/) |
 
-**설치 파일(USB 메모리용, 항상 최신판): [JMK-Gen5W-USB.zip 받기](https://gen5w.jmkim.dev/download/JMK-Gen5W-USB.zip)**
+**설치 파일(USB 메모리용, 항상 최신판): [JMK-Gen5W-USB.zip 받기](https://github.com/JMK-labs/jmk-gen5w/releases/latest/download/JMK-Gen5W-USB.zip)**
 
 ## 필요 조건
 
@@ -52,7 +54,7 @@ MAP 버튼을 1.5초 누르면 화면 위에 메뉴가 뜹니다. 다시 1.5초 
 - **NEMESIS** 매니저 열기, **재부팅**
 - **⚙ 설정**: 업데이트(설치된 버전, 업데이트 받기, 설치·제거, 차량 코드)와 실험실
 
-**실험실** (⚙ 설정 → 실험실, 입장이 허가된 분만 이용할 수 있습니다): 차박 +(차박 때 앞좌석을 앞으로), 조수석 이지억세스, 커스텀 워머창 +(조수석 시트 버튼·버튼 순서·위치·크기), Active Ambient +(여러 조명 모드), HUD · 계기판 +, 미디어 팝업(재생 중인 곡을 작은 팝업으로), 바로가기. 시트가 움직이는 기능은 차가 멈춰 있을 때만 동작합니다. 조수석 이지억세스와 차박 +는 아직 확인되지 않은 차종에서 켜면 먼저 P단에서 시험하고(차박 +는 항목마다), 정상이라고 답한 것만 그 차에서 켜집니다. 이런 차종에서는 운전석 메모리 불러오기를 쓰지 않습니다.
+**실험실** (⚙ 설정 → 실험실, 입장이 허가된 분만 이용할 수 있습니다): 차박 +(차박 때 앞좌석을 앞으로), 조수석 이지억세스, 커스텀 워머창 +(조수석 시트 버튼·버튼 순서·위치·크기), Active Ambient +(여러 조명 모드), HUD · 계기판 +, 미디어 팝업(재생 중인 곡을 작은 팝업으로), 바로가기. 커스텀 워머창 +의 조수석 시트 버튼은 주행 중에도 순정 시트 스위치처럼 움직입니다. 조수석 이지억세스와 차박 +는 아직 확인되지 않은 차종에서 켜면 먼저 P단에서 시험하고(차박 +는 항목마다), 정상이라고 답한 것만 그 차에서 켜집니다. 이런 차종에서는 운전석 메모리 불러오기를 쓰지 않습니다.
 
 ## Active Ambient (jmk-ambient-sound)
 
@@ -129,7 +131,7 @@ MAP 버튼을 1.5초 누르면 화면 위에 메뉴가 뜹니다. 다시 1.5초 
 ## 설치·제거
 
 **USB 메모리로 한 번에 설치 (권장)**
-1. [JMK-Gen5W-USB.zip](https://gen5w.jmkim.dev/download/JMK-Gen5W-USB.zip)을 받아 USB 메모리 맨 위에 압축을 풉니다(`NEMESIS.sh`와 `packages` 폴더가 맨 위).
+1. [JMK-Gen5W-USB.zip](https://github.com/JMK-labs/jmk-gen5w/releases/latest/download/JMK-Gen5W-USB.zip)을 받아 USB 메모리 맨 위에 압축을 풉니다(`NEMESIS.sh`와 `packages` 폴더가 맨 위).
 2. 시동을 켜고 USB를 꽂은 뒤 NEMESIS 창에서 `NEMESIS.sh`를 실행합니다.
 3. 런처 메뉴 → 앰비언트 → Wi-Fi Driver → Wireless AutoPlay(+ HUD · 계기판 길안내) 순서로 설치(이미 있으면 업데이트)되고 헤드유닛이 다시 시작합니다. 결과는 USB의 `JMK-INSTALL-LOG.txt`에 남습니다.
 4. USB를 빼고 동글을 꽂습니다.

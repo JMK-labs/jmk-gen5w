@@ -1,0 +1,50 @@
+/* 시연: the prototype frame */
+.map30-box {
+  position: relative;
+  margin: 1em 0;
+}
+.map30-box iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 420px;
+  border: 0;
+  border-radius: 14px;
+  background: #0b0c0e;
+}
+
+/* Portrait phone: the page stays upright, the head-unit screen turns sideways
+   and fills the phone (frame width = screen height, frame height = screen width). */
+@media (orientation: portrait) and (max-width: 699px) {
+  .map30-box {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    height: calc(100vh - 3rem);
+    height: calc(100dvh - 3rem);
+    overflow: hidden;
+  }
+  .map30-box iframe {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: calc(100vh - 3rem);
+    width: calc(100dvh - 3rem);
+    height: 100vw;
+    max-width: none;
+    border-radius: 0;
+    transform-origin: 0 0;
+    transform: translateX(100vw) rotate(90deg);
+  }
+}
+
+/* Korean: wrap between words, not inside them */
+.md-typeset {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+/* keep a short link on one line */
+.md-typeset p > a,
+.md-typeset li > a {
+  white-space: nowrap;
+}
