@@ -1,7 +1,29 @@
-tV56sisCHyaRvOlcH37CG8Yh/6YT4P/SlBflOjd++lzVRJomRNaLT0rgQfMJLMioAT/NFIhuJWr8IWbzl6vqK4E1NYQRHKnBswtkBdZ2K1Fk5pcw457qxwX4OA/J/VcrXxDVEAFsrmi2GAhTCQtl19RUtEDt3fGhlvnYz8zMCq4PRNDaoOu1t/k9h1R663B//YQh5tZH1L5urmVYrOVAv5nYVIk582kjkiSLjHVw4nSNmBuXu12anH8jdA7jqLA6+DdywTFeOVeBaKPvjAvc5UQyqmLt9x4Tvtv95plkj03J2fG+6zTp1VQE+Y8GAGnt/B3ZB1i6pAS0O806wpPt3s06U4K3eOXyqQxIZFsX06qKrIUsJl2lwVfM6ds4KqpYrad9Pg7M0xjyplIbHwuYS+lG80xYqn3OMvfTee1W3IyWWzAO8yIek6QuJphDrcXvHS8/ztEy6X4zXu3IAA2N2I5UN2VrYsUn1EOLY1nqgfn70QPRcPoKPsemaFZffh2R
+cmqJHkLkUr/Qj4jIUQkiNXPdGzuM0Gh2D/LZCDVHTfvcl9+4N9hK1BPEWGsdpnMzMZLZDlHEzGDi/bqQVMDr71Xm8Hy5WAFAjgKKe43cIeGLemutac7u9HeNN4hy4lFBdZWHZoMMhtNjPHyyi7j7wmx7y4yeLsqzEW3rSgfGbZb5zZ6er2v0090U9IYsTMBHkO1P0Dlf7GVdb8Ja/4ZPjGbpbDZt/nGsdmXZYpn7Xrh8W0hL/eWkHTQboqBCjMJuLhpu99IRO65NIxGXrWXGNhBmgimm9WblFk9uxG+Vdbn3ax29erdQjL9MmiVa2AdEJ9lNvrZOOauJsXHfMd9Mgv8tHnijSCTLZq6ARONtpxJS/eKNbwd6rl3L4mW900TWAwydAZYPsTWT9EAJOdxjyI0pIWMidbBXgX6nhUAAiLAzu0Rs1E6Rr0xzuLJk+qOUEF20TSvZ9Yg4SlgCXsFm4vJHX27h8yIaT92c5ofqHQWjVTb2aTYJ9UTpZlc64yyj
 {
- "built": "2026-11-29T16:46:12Z",
+ "built": "2026-11-30T02:41:03Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-ambient-sound": {
+     "md": "- 앰비언트가 잠긴 차종에서는 CarPlay 소리 받기 장치를 켜지 않습니다.\n",
+     "version": "2.7.4"
+    },
+    "jmk-autoplay": {
+     "md": "- 사용할 무선 연결을 고른 차에서 잘못 뜨던 오류 알림을 고쳤습니다.\n",
+     "version": "0.6.5"
+    },
+    "jmk-autoplay-hud": {
+     "md": "- 길안내가 멈추거나 차선이 다른 지점 것으로 보이는 문제를 찾기 위해, 오류 보고가 켜져 있으면 이상이 감지된 순간의 앞뒤 기록을 자동으로 보냅니다. 길 이름 · 주소는 보내지 않습니다.\n",
+     "version": "0.3.8"
+    },
+    "jmk-map-menu": {
+     "md": "# JMK 런처 메뉴 3.0.2\n- ☆로 메뉴를 연 뒤 MAP · NAV를 두 번 눌러야 넘어가던 문제를 고쳤습니다. 이제 한 번에 넘어갑니다.\n- 기어를 읽을 수 없는 차에서 주차 중에 D로 잘못 표시되던 것을 \"–\"로 고쳤습니다.\n- 실험실에서 미디어 팝업이 맨 위에 옵니다.\n- 오류 보고: 보내는 정보를 줄였고, 문제 원인을 더 잘 알 수 있게 했습니다.\n",
+     "version": "3.0.2"
+    }
+   },
+   "published": "2026-11-30",
+   "seq": 2026113005
+  },
   {
    "packages": {
     "jmk-autoplay": {
@@ -107,6 +129,6 @@ tV56sisCHyaRvOlcH37CG8Yh/6YT4P/SlBflOjd++lzVRJomRNaLT0rgQfMJLMioAT/NFIhuJWr8IWbz
    "seq": 2026112811
   }
  ],
- "rev": 5,
+ "rev": 6,
  "v": 1
 }
