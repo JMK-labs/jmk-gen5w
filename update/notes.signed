@@ -1,7 +1,17 @@
-cmqJHkLkUr/Qj4jIUQkiNXPdGzuM0Gh2D/LZCDVHTfvcl9+4N9hK1BPEWGsdpnMzMZLZDlHEzGDi/bqQVMDr71Xm8Hy5WAFAjgKKe43cIeGLemutac7u9HeNN4hy4lFBdZWHZoMMhtNjPHyyi7j7wmx7y4yeLsqzEW3rSgfGbZb5zZ6er2v0090U9IYsTMBHkO1P0Dlf7GVdb8Ja/4ZPjGbpbDZt/nGsdmXZYpn7Xrh8W0hL/eWkHTQboqBCjMJuLhpu99IRO65NIxGXrWXGNhBmgimm9WblFk9uxG+Vdbn3ax29erdQjL9MmiVa2AdEJ9lNvrZOOauJsXHfMd9Mgv8tHnijSCTLZq6ARONtpxJS/eKNbwd6rl3L4mW900TWAwydAZYPsTWT9EAJOdxjyI0pIWMidbBXgX6nhUAAiLAzu0Rs1E6Rr0xzuLJk+qOUEF20TSvZ9Yg4SlgCXsFm4vJHX27h8yIaT92c5ofqHQWjVTb2aTYJ9UTpZlc64yyj
+kSn4W7Expk+7CZP17f/MG/kHR2VCMmXGmsvcFZd/HJpHc7OBOdk8qj71cbMvAc1OS7erLelWXkU2LQs45alb8yiGNT4LnYjNP2pEj8bacVp954EXkoWebiZ5CrpYypWQP4TA2oYlGY06zQuEK9WQh4JuRHadE/1Um7keeza1XwqJAnaWM8wsYEBmZDvj9jXcLf2FtylqbwFE3JjhqWqyRhy3zTbuplwpcwdROtc9z8231njMC21+RXp2ls4XuodXY9FmxwLBMbgPwKItuFFabS8x2LQQyCNQpksaXj9Iii4j5kKvTTxZjXRQ2fGjgZvqEr1OSpSWC7Znb527M9/DDVpo9vJPb/xCEaiMbfl0QjvHT/qzF7ZNfv5Gx6WZvE974KNbsuD6Em/2nsaNpjYzpSoCa/X8qQGre2Uv1mg16seE2xc1JNMHP5nGXCxZCVZ6M9h+gDLJD5npX5Ef6LhsU9C7X+3iSeZGp5YQn6aKtA6//tVK3dtI5M+qs20cDTPZ
 {
- "built": "2026-11-30T02:41:03Z",
+ "built": "2026-11-30T04:18:32Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-autoplay-hud": {
+     "md": "- 계기판 길안내의 도로명 앞에 '좌측 방향' · '좌회전' 같은 말을 붙일 수 있습니다. 런처 메뉴 › 설정 › HUD의 **회전 안내 단어**로 켭니다(런처 메뉴 3.0.3부터, 기본 꺼짐).\n- 예전 HUD가 깔려 있어 새 버전을 받지 못하던 일부 차종(셀토스 부분변경 등)도 옮길 수 있게 했습니다.\n- 길안내 문구에 지하차도 · 고가 · 터널이 나오는지 종류만 집계해 보냅니다. 문구 자체는 보내지 않습니다.\n",
+     "version": "0.3.9"
+    }
+   },
+   "published": "2026-11-30",
+   "seq": 2026113006
+  },
   {
    "packages": {
     "jmk-ambient-sound": {
@@ -129,6 +139,6 @@ cmqJHkLkUr/Qj4jIUQkiNXPdGzuM0Gh2D/LZCDVHTfvcl9+4N9hK1BPEWGsdpnMzMZLZDlHEzGDi/bqQ
    "seq": 2026112811
   }
  ],
- "rev": 6,
+ "rev": 7,
  "v": 1
 }
