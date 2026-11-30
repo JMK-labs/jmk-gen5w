@@ -1,7 +1,25 @@
-kSn4W7Expk+7CZP17f/MG/kHR2VCMmXGmsvcFZd/HJpHc7OBOdk8qj71cbMvAc1OS7erLelWXkU2LQs45alb8yiGNT4LnYjNP2pEj8bacVp954EXkoWebiZ5CrpYypWQP4TA2oYlGY06zQuEK9WQh4JuRHadE/1Um7keeza1XwqJAnaWM8wsYEBmZDvj9jXcLf2FtylqbwFE3JjhqWqyRhy3zTbuplwpcwdROtc9z8231njMC21+RXp2ls4XuodXY9FmxwLBMbgPwKItuFFabS8x2LQQyCNQpksaXj9Iii4j5kKvTTxZjXRQ2fGjgZvqEr1OSpSWC7Znb527M9/DDVpo9vJPb/xCEaiMbfl0QjvHT/qzF7ZNfv5Gx6WZvE974KNbsuD6Em/2nsaNpjYzpSoCa/X8qQGre2Uv1mg16seE2xc1JNMHP5nGXCxZCVZ6M9h+gDLJD5npX5Ef6LhsU9C7X+3iSeZGp5YQn6aKtA6//tVK3dtI5M+qs20cDTPZ
+qsYE6i8ub3Q1x/iUuCWY0tTPhmWO76Um1pUBkUzpfy+fstaCD/KkC026dIx7s9532Tc9aB6A8npWmAZ6sHT1wtaRr6nOpJFDLiGvloveUMHb1FCyXP72EVhwEHPBBIAjmwY6xj8D5hcYeOPG+t5JMJh3hP+7RG8NlldAqQzvfk6SJJsDugG1zLjKky2Nkz7Z+iCQJz0zsFAFSSZ/Jhqr/2PsDxvDWfI6AfNqS0fQ/ON9dFmEEXQp+zm+elCSC0hJKIsQOsJMXngxLvMDLUG8N2+32V9Jyz+5AluqSC0cEjsUDkmFUTBAa/1uWu/NYjOxBQhdxUvCrLHjTYCQ9PaTxUAV0rKj89iaayJfFezW2l59GQkRkEHj79QBisMFwYRg6dgSl51m3L05ippRFSsLFogCOQxM2dx9LpMewbrLl2NC4P/9Hw+zdfVH7H9ZEs4Sooi2afMIAzY8uouOQSacXsmNa0rCrRwXPHTzN+S/tejll1sZpzB63lr3KB6KLRhZ
 {
- "built": "2026-11-30T04:18:32Z",
+ "built": "2026-11-30T05:28:47Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-ambient-sound": {
+     "md": "- 옛 버전(2.6)에서 새 방식으로 옮기지 못하고 멈추던 차를 고쳤습니다.\n",
+     "version": "2.7.5"
+    },
+    "jmk-autoplay": {
+     "md": "- 옛 버전(0.3·0.4)에서 새 방식으로 옮기지 못하고 멈추던 차를 고쳤습니다.\n- 설치 직후 재부팅하기 전에 '무선 기능 꺼짐'으로 보이던 표시를 '재부팅 필요'로 바로잡았습니다.\n",
+     "version": "0.6.6"
+    },
+    "jmk-map-menu": {
+     "md": "# JMK 런처 메뉴 3.0.3\n- P단에 멈춰 있을 때만 메뉴가 계속 열려 있습니다. 그 밖에는 30초 뒤 닫힙니다.\n- 네비게이션 펌웨어가 오래된 차는 \"네비게이션 펌웨어 업데이트 후 지원\"으로 알려 주고, 포팅용 파일은 더 묻지 않습니다.\n- HUD · 계기판 0.3.9 이상: 설정 › HUD에 \"회전 안내 단어\" 스위치가 생겼습니다. 도로명 앞에 '좌측 방향' · '좌회전'을 붙입니다.\n- 이미 읽은 공지는 업데이트 노트에서 접어서 보여 줍니다. 누르면 펼쳐집니다.\n",
+     "version": "3.0.3"
+    }
+   },
+   "published": "2026-11-30",
+   "seq": 2026113009
+  },
   {
    "packages": {
     "jmk-autoplay-hud": {
@@ -139,6 +157,6 @@ kSn4W7Expk+7CZP17f/MG/kHR2VCMmXGmsvcFZd/HJpHc7OBOdk8qj71cbMvAc1OS7erLelWXkU2LQs4
    "seq": 2026112811
   }
  ],
- "rev": 7,
+ "rev": 8,
  "v": 1
 }

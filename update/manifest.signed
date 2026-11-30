@@ -1,4 +1,4 @@
-F2tJzrZnPw5A18130wz82Rca+mYBU9mGP+M4e1YG4HKISg/hIbIV2sP+ABxcBUEBZlfHdIYy2e543bRk4tpUGLhxhka4MNx4Jb0W+siwzXryFX44PgwGe6OLBpbbJI2xhtozzynHsCPl7WkrpJ6NV4TgxrNSAcLoxPv/JGnGPDKUT6Hpm7ClkW+xBTLq9MJ24P6l/PqD5E0wjkMcAngAD5KTPmTDjjS5Yb1KouWgENH5tl06TcKSf9QuOQILhi93Zn7OkOlkYQ52xXeU55qWBaWlG9+OOnSx0ejDV3I7tgX+1OZw1BgxAPM0JnEq4uopLKkrkDCVtEhE0hfXcIe3FBnpofPOLAPtX5A/PdrV9mMv/Ekj23Im44dsqczRx6272RRcEako2z1bG18ujKXBnH3wCX6e1EFic2bPUg+lOdEeleHJJSBgfDVGinRUiZ35ggYN+/qtdDEYidz0IbRIYy2e9sR5d+MAuQFlArf4Enbj7rWwVagMPoK98fGrdkDD
+YkeGlKnlpFYsO2UHpFkWwY0PkBEBJHQmKHMkhOiWErl09KSvVXrHD+3B3NUB/W3qcWFtmD6sOu6o71xbHzwoggGlMKmnrMmYSo3Vp4hNCmpO/926WE8n3v7WSDheksLjr2DJ6bp2pRzHLZ0t2LfZaQYUiUu0o7n8O3EoE2cJJvZ+SJYZeODkH17Z3tSvtIECp7Q/WwfsLR2Tyrgu5M+pkRlETASmRJtDPEocTkr3WWkxO14SqOQkHDlMJaV5N4xWsqWPOCMGdSMBbFuAcnZ08rZRaZf3PFtM5ZHtwqnDJNEbe3so8rPQb0yLAd2ZQtdk3dspns+LqPvoXMj2hB67oUuSLJHaCrEaF5ENY4pp/AXbHmkmlYBSxHr51EIkS6RSxmRMbTrrn8fNnUWrwvjwFvwQyRvuo1FGujCZbFGGczH0hVQdYu3Eorv+x0pVbzZ3cXSDoQp/9oF0ZmMh9k6rz4/B2IfA1wgL09Xj7eMtJcmnnV6/8uT97nkGzc4ZjQ44
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -958,6 +958,22 @@ F2tJzrZnPw5A18130wz82Rca+mYBU9mGP+M4e1YG4HKISg/hIbIV2sP+ABxcBUEBZlfHdIYy2e543bRk
    }
   }
  },
+ "hud_min_fw": {
+  "AX1.KOR.*": "V039",
+  "CEEV.KOR.*": "V039",
+  "CN7HEVPE.KOR.*": "V039",
+  "CN7N.KOR.*": "V039",
+  "CN7NPE.KOR.*": "V039",
+  "CN7PE.KOR.*": "V039",
+  "CVEV.KOR.*": "V039",
+  "GL3HEV.KOR.*": "V039",
+  "NEEV.KOR.*": "V037",
+  "NQ5HEV.KOR.*": "V039",
+  "NX4HEV.KOR.*": "V039",
+  "QX23.KOR.*": "V039",
+  "SG2EV.KOR.*": "V039",
+  "US4.KOR.*": "V039"
+ },
  "integrity_lock": true,
  "lp2_staged_packages": {
   "jmk-ambient-sound": {
@@ -1061,7 +1077,7 @@ F2tJzrZnPw5A18130wz82Rca+mYBU9mGP+M4e1YG4HKISg/hIbIV2sP+ABxcBUEBZlfHdIYy2e543bRk
  "lp3_staged_packages": {
   "jmk-ambient-sound": {
    "built": "2026-11-30",
-   "file": "update/files/jmk-ambient-sound-2.7.4.zip",
+   "file": "update/files/jmk-ambient-sound-2.7.5.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "CEEV.KOR.0000.V039.*",
@@ -1114,13 +1130,13 @@ F2tJzrZnPw5A18130wz82Rca+mYBU9mGP+M4e1YG4HKISg/hIbIV2sP+ABxcBUEBZlfHdIYy2e543bRk
    "min_nemesis": "1.17.1",
    "name": "Active Ambient",
    "pct": 100,
-   "sha256": "c3dcac79974222b36c87ec8d881926384f969fabcf0f491910336631e61db3ff",
-   "size": 174603,
-   "version": "2.7.4"
+   "sha256": "5a00367e0f29a6409199b06f0796d6f3dab2eccf4727bf62033a3d6753f3427e",
+   "size": 175618,
+   "version": "2.7.5"
   },
   "jmk-autoplay": {
    "built": "2026-11-30",
-   "file": "update/files/jmk-autoplay-0.6.5.zip",
+   "file": "update/files/jmk-autoplay-0.6.6.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "CEEV.KOR.0000.V039.*",
@@ -1173,9 +1189,9 @@ F2tJzrZnPw5A18130wz82Rca+mYBU9mGP+M4e1YG4HKISg/hIbIV2sP+ABxcBUEBZlfHdIYy2e543bRk
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "06509411e9ab20548d3ab449c8a008819846cae10aefb3497473e1c3ab1129cf",
-   "size": 128270,
-   "version": "0.6.5"
+   "sha256": "fb911cca995ec7a47df9f26731986a49e1fe50399a33f164692ab1e861cd96ae",
+   "size": 128907,
+   "version": "0.6.6"
   },
   "jmk-autoplay-hud": {
    "built": "2026-11-30",
@@ -1300,12 +1316,12 @@ F2tJzrZnPw5A18130wz82Rca+mYBU9mGP+M4e1YG4HKISg/hIbIV2sP+ABxcBUEBZlfHdIYy2e543bRk
   },
   "jmk-map-menu": {
    "built": "2026-11-30",
-   "file": "update/files/jmk-map-menu-3.0.2.zip",
+   "file": "update/files/jmk-map-menu-3.0.3.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
-   "sha256": "2f465cf47d36d0ef9281342632879e5c75e2ef845043bc8a8f48c01643c73b2b",
-   "size": 576876,
-   "version": "3.0.2"
+   "sha256": "2da9460163a7e8f36630e1acf1bfd7c8c99dd6d54500b2c76d8ebe168a50e757",
+   "size": 580326,
+   "version": "3.0.3"
   },
   "jmk-wifi": {
    "built": "2026-11-28",
@@ -1318,7 +1334,7 @@ F2tJzrZnPw5A18130wz82Rca+mYBU9mGP+M4e1YG4HKISg/hIbIV2sP+ABxcBUEBZlfHdIYy2e543bRk
   }
  },
  "published": "2026-11-30",
- "seq": 2026113008,
+ "seq": 2026113009,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
