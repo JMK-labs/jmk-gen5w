@@ -1,93 +1,100 @@
-name: 문제 제보
-description: JMK 패키지 사용 중 생긴 문제를 알려 주세요.
+name: 문제 제보 / Bug report
+description: JMK 패키지 사용 중 생긴 문제를 알려 주세요. / Tell us about a problem with a JMK package.
 title: "[차종] 문제 요약"
 body:
   - type: markdown
     attributes:
       value: |
         아래 항목을 채워 주셔야 확인할 수 있습니다. 사진이나 화면 캡처가 있으면 함께 올려 주세요.
+        Please fill in the fields below so we can check it. Photos or screenshots help.
   - type: input
     id: car_code
     attributes:
-      label: 차량 코드 (8자리)
-      description: 런처 메뉴 → 설정 → 업데이트 화면에 보이는 8자리 코드입니다.
-      placeholder: 예) ABCD1234
+      label: 차량 코드 (8자리) / Car code (8 characters)
+      description: |
+        JMK 런처 메뉴 › ⚙ 설정 › 정보 (또는 업데이트) 화면의 후원 칸에 보이는 8자리 코드입니다.
+        JMK launcher menu › ⚙ Settings (설정) › Info (정보) or Update (업데이트): the 8-character code in the support box.
+      placeholder: 예) ABCD1234 / e.g. ABCD1234
     validations:
       required: true
   - type: input
     id: firmware
     attributes:
-      label: 헤드유닛 펌웨어 버전
-      description: 차량 설정의 시스템(소프트웨어) 정보 화면에 보이는 버전 전체를 적어 주세요.
-      placeholder: 예) NEEV.KOR.0000.V039.001.260902
+      label: 헤드유닛 펌웨어 버전 / Head unit firmware version
+      description: |
+        차량 설정 › 일반 › 시스템(소프트웨어) 정보 화면에 보이는 버전 전체를 적어 주세요.
+        Car settings › General › System (software) info: copy the whole version string.
+      placeholder: 예) NEEV.KOR.0000.V039.001.260902 / e.g. NEEV.KOR.0000.V039.001.260902
     validations:
       required: true
   - type: input
     id: car_model
     attributes:
-      label: 차종 / 연식
-      placeholder: 예) 아이오닉 5 2023년형
+      label: 차종 / 연식 / Car model and year
+      placeholder: 예) 아이오닉 5 2023년형 / e.g. Ioniq 5 2023
     validations:
       required: false
   - type: checkboxes
     id: apps
     attributes:
-      label: 문제가 생긴 패키지
-      description: 해당하는 것을 모두 체크해 주세요.
+      label: 문제가 생긴 패키지 / Package with the problem
+      description: 해당하는 것을 모두 체크해 주세요. / Check all that apply.
       options:
-        - label: 런처 메뉴
+        - label: 런처 메뉴 / Launcher menu
         - label: Wi-Fi Driver (동글 / 핫스팟)
         - label: Wireless AutoPlay (무선 CarPlay / Android Auto)
         - label: HUD · 계기판 애드온 (길안내)
         - label: Active Ambient (앰비언트)
-        - label: 잘 모르겠음
-        - label: 기타
+        - label: 잘 모르겠음 / Not sure
+        - label: 기타 / Other
   - type: dropdown
     id: wifi_device
     attributes:
-      label: Wi-Fi 장치
-      description: 순정 모듈만 쓰면 아래 동글 칸은 비워 두세요.
+      label: Wi-Fi 장치 / Wi-Fi device
+      description: 순정 모듈만 쓰면 아래 동글 칸은 비워 두세요. / With the stock module only, leave the dongle fields empty.
       options:
-        - 순정 Wi-Fi 모듈 (동글 없음)
-        - USB 동글
-        - 순정 모듈 + USB 동글 둘 다
-        - 잘 모르겠음
+        - 순정 Wi-Fi 모듈 (동글 없음) / Stock Wi-Fi module (no dongle)
+        - USB 동글 / USB dongle
+        - 순정 모듈 + USB 동글 둘 다 / Both
+        - 잘 모르겠음 / Not sure
     validations:
       required: true
   - type: dropdown
     id: dongle_model
     attributes:
-      label: 동글 모델 (동글을 쓰는 경우)
+      label: 동글 모델 (동글을 쓰는 경우) / Dongle model (if you use one)
       options:
-        - 동글 안 씀
+        - 동글 안 씀 / No dongle
         - ipTIME A3000MINI
         - NEXT-1201AC MINI
         - ipTIME AX900 MINI
         - TP-Link Archer T3U
         - TP-Link Archer T3U Nano / Plus
         - NEXT-NX-AC1300
-        - 기타 (아래에 직접 입력)
+        - 기타 (아래에 직접 입력) / Other (type it below)
       default: 0
     validations:
       required: false
   - type: input
     id: dongle_other
     attributes:
-      label: 기타 동글 모델 (직접 입력)
-      placeholder: 예) 제조사와 모델명
+      label: 기타 동글 모델 (직접 입력) / Other dongle model
+      placeholder: 예) 제조사와 모델명 / e.g. maker and model
     validations:
       required: false
   - type: textarea
     id: problem
     attributes:
-      label: 문제 내용
-      description: 무엇을 했을 때 어떻게 되었는지, 언제부터인지 적어 주세요.
+      label: 문제 내용 / What happened
+      description: 무엇을 했을 때 어떻게 되었는지, 언제부터인지 적어 주세요. / What you did, what happened, and since when.
     validations:
       required: true
   - type: textarea
     id: extra
     attributes:
-      label: 추가 정보 (선택)
-      description: 폰 기종, 다시 해 봤을 때의 결과, 런처 메뉴의 '기록 보내기'를 누른 시각 등
+      label: 추가 정보 (선택) / More information (optional)
+      description: |
+        폰 기종, 다시 해 봤을 때의 결과, 'JMK 런처 메뉴 › ⚙ 설정 › 업데이트 › 기록 보내기'를 누른 시각 등
+        Phone model, what happened when you tried again, and the time you pressed JMK launcher menu › ⚙ Settings › Update › 기록 보내기 (send log).
     validations:
       required: false
