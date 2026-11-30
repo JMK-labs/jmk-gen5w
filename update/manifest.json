@@ -1130,6 +1130,7 @@
     "MQ422HEV.KOR.0000.V039.*",
     "MQ4HEV.KOR.0000.V037.*",
     "MQ4HEV.KOR.0000.V039.*",
+    "NEEV.IDN.0000.V005.*",
     "NEEV.KOR.0000.V037.*",
     "NEEV.KOR.0000.V038.*",
     "NEEV.KOR.0000.V039.*",
@@ -1217,6 +1218,7 @@
     "MQ422HEV.KOR.0000.V039.*",
     "MQ4HEV.KOR.0000.V037.*",
     "MQ4HEV.KOR.0000.V039.*",
+    "NEEV.IDN.0000.V005.*",
     "NEEV.KOR.0000.V037.*",
     "NEEV.KOR.0000.V038.*",
     "NEEV.KOR.0000.V039.*",
@@ -1364,6 +1366,7 @@
     "MQ422HEV.KOR.0000.V039.*",
     "MQ4HEV.KOR.0000.V037.*",
     "MQ4HEV.KOR.0000.V039.*",
+    "NEEV.IDN.0000.V005.*",
     "NEEV.KOR.0000.V037.*",
     "NEEV.KOR.0000.V038.*",
     "NEEV.KOR.0000.V039.*",
@@ -1445,7 +1448,7 @@
   }
  },
  "published": "2026-12-01",
- "seq": 2026120101,
+ "seq": 2026120102,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
