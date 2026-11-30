@@ -1,7 +1,33 @@
-qsYE6i8ub3Q1x/iUuCWY0tTPhmWO76Um1pUBkUzpfy+fstaCD/KkC026dIx7s9532Tc9aB6A8npWmAZ6sHT1wtaRr6nOpJFDLiGvloveUMHb1FCyXP72EVhwEHPBBIAjmwY6xj8D5hcYeOPG+t5JMJh3hP+7RG8NlldAqQzvfk6SJJsDugG1zLjKky2Nkz7Z+iCQJz0zsFAFSSZ/Jhqr/2PsDxvDWfI6AfNqS0fQ/ON9dFmEEXQp+zm+elCSC0hJKIsQOsJMXngxLvMDLUG8N2+32V9Jyz+5AluqSC0cEjsUDkmFUTBAa/1uWu/NYjOxBQhdxUvCrLHjTYCQ9PaTxUAV0rKj89iaayJfFezW2l59GQkRkEHj79QBisMFwYRg6dgSl51m3L05ippRFSsLFogCOQxM2dx9LpMewbrLl2NC4P/9Hw+zdfVH7H9ZEs4Sooi2afMIAzY8uouOQSacXsmNa0rCrRwXPHTzN+S/tejll1sZpzB63lr3KB6KLRhZ
+hqQvPE0SpMixN0B1PBitps1PA2PLHmdLzlXevE5eC2g4UwvoHi9LD8arw8b42fFZOhP/9YBaShx7QfkFMCkBB29e8yNr+ntP6wjGiO3JoanOozgoDjcTUSdh6+ghKKNqPxImkAYZ8k+BDwHB141W90REJFhT3ukB8MJ3yyMLr3ps3Jh/CRXzGSVGo1oG9JKo7hoqQ/fjRZxV0VcgQTZe29CcOHLhEDSUThpgfPGFJsjddKhum/erjQ+gZYcHzZd5V8Zy2OstGec42wQquoOrwnKpMm2Ilno7IB2VczQru8cY6d5+DIhqer7jwUu7LCWVbR8DRqXetSaxMPUfWffkZcO1hiTTdnHEvLyPueCRd8VM6fqs+xeAKHApcMMgveF21QfnpFaplP9j/5wVugLsxXjQMZzxAhGmSP9sicy13h4rqgDpsRbNXxcz4s7risf0myhKwfc9JkOQYntYAXr4a8hsWL/FJpAVvv/ZRT5ErmJ4fwjPXHoHxM7on6bQsOyz
 {
- "built": "2026-11-30T05:28:47Z",
+ "built": "2026-11-30T19:38:22Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-ambient-sound": {
+     "md": "- 오류 보고를 정리했습니다.\n",
+     "version": "2.7.6"
+    },
+    "jmk-autoplay": {
+     "md": "- 통화 뒤에 프로젝션 화면이 앞에 돌아오지 않는 경우를 찾기 위해, 통화가 끝나고 3초 뒤의 화면 상태를 기록합니다. 동작은 바뀌지 않습니다.\n- 연결 기록에 폰 종류(아이폰 / 그 외)만 함께 남깁니다. 폰의 주소·이름·번호는 기록하지 않습니다.\n- 화면 멈춤·연결 끊김 기록에 무선 연결 상태 정보가 더해졌습니다. 오류 보고를 켠 차에서만 서버로 전송됩니다.\n",
+     "version": "0.6.7"
+    },
+    "jmk-autoplay-hud": {
+     "md": "- TMAP · 카카오내비에서 카플레이 중 추천 차선이 보이지 않던 문제를 고쳤습니다.\n- 길안내 앱이 현재 구간의 차선을 주지 않는데 먼 갈림길의 차선이 뜨던 문제와, 교차로를 지난 뒤에도 차선이 남아 있던 문제를 줄였습니다.\n- 회전 안내 단어를 켜면 카플레이 길안내에서 지하차도 · 고가차도 진입과 옆길을 계기판과 HUD에 전용 그림으로, 계기판에는 '지하차도 진입' · '고가차도 진입' 글자로도 알려 줍니다.\n- 무선 카플레이 중에는 이제 순정처럼 폰 블루투스 연결을 끊습니다. 유지하려면 런처 메뉴 3.0.5부터 설정 › HUD의 '블루투스 연결 끄기'를 끄면 됩니다.\n",
+     "version": "0.3.11"
+    },
+    "jmk-map-menu": {
+     "md": "# JMK 런처 메뉴 3.0.5\n- 설정 › HUD에 \"블루투스 연결 끄기\" 스위치가 생겼습니다 (HUD · 계기판 0.2.6 이상). 켜짐(기본)은 순정처럼 무선 카플레이가 연결되면 폰 블루투스를 끊고, 끄면 블루투스를 유지합니다.\n- 미디어 팝업을 내비게이션 바와 같은 높이로 키웠고, 곡이 바뀌면 한 번 깜빡입니다. 실험실 › 미디어 팝업의 미리보기를 실제 화면 비율로 바꿨습니다.\n- 설정 › 실험실 › 바로가기에서 \"오른쪽\"을 고르면 홈에서도 오른쪽에 나옵니다. USB · 재부팅은 그 아래로 갑니다.\n- 홈의 NEMESIS · 실험실 타일에 설명 한 줄을 넣었습니다.\n- 후원 코드 글자판이 칸 밖으로 나가던 것과 업데이트 목록에서 끝이 잘리던 글자를 고쳤습니다. 8인치 화면의 AutoPlay 카드 설명은 \"무선 CarPlay · AA\"로 줄였습니다.\n- 오류 보고: 설치가 실패하면 어느 버전의 파일이었는지와 실패한 단계의 마지막 세 줄을 함께 보냅니다 (개인 정보 없음).\n",
+     "version": "3.0.5"
+    },
+    "jmk-wifi": {
+     "md": "- NEMESIS 1.17.1 이상이 필요합니다.\n- 오류 보고를 더 정확하게 고쳤습니다 (잘못된 보고를 줄이고, 핫스팟이 늦게 켜진 경우를 구분).\n- AX900(RTL8851BU) 동글 안내에서 '시험 지원' 표시를 뺐습니다.\n",
+     "version": "1.6.4"
+    }
+   },
+   "published": "2026-12-01",
+   "seq": 2026120104
+  },
   {
    "packages": {
     "jmk-ambient-sound": {
@@ -157,6 +183,6 @@ qsYE6i8ub3Q1x/iUuCWY0tTPhmWO76Um1pUBkUzpfy+fstaCD/KkC026dIx7s9532Tc9aB6A8npWmAZ6
    "seq": 2026112811
   }
  ],
- "rev": 8,
+ "rev": 9,
  "v": 1
 }

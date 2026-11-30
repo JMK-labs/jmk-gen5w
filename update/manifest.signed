@@ -1,4 +1,4 @@
-LpAOcPSbUMS/fOH1HWyNSbhg4wISax872o6FkYNUnUnERW3zplk2X7nfSBaC1lgrSRCLHey1ZoKLY1utLA6sbp5wYJK3isZRlnYZS2frRMhz4WcJELw2maykAvjKkxe4LFW+FljYN/dKN/6kVoQEuB/NNuUt8tJijmVlio8Fd6NzzptpwmzuJusIsXXBOo6hVRVh3AZIVwjNwFBSbagF2YhIIsRjoFGUNyKPT+uq/IsBiC3QjQGRFWqx05aYhMQe2/N7gYvZRXxIqwrzYudOryAOTxHvw5bahIKxXtGo2z6Fnpb2X1C98B0Dk/ARa/jn0FRA7QH5JpLkpKf9t8UpM9R5f7oDMHJhSjmnQV6VHzqyGCL09qX/wDfZl6kiEPYtobtNkKhEl8S/TtZniXnvfvbhcfAVRN3Z8J4SijsMwdR9+vWEXMGJZLYWtVH0nS25jr44Ag9KZR96/GyR84c+o/CAiQ/T62gd3PvOBLNZPVOIw74u7YO4EWxGRkr3m+5/
+eNkKaY7rrNaGPuRFE3ANzCwL6WkVCIVEO6GIswH1JkqkLBQVf0sEvHX/C0y/KBUkTBftaSYnlPrSyA+EvGjv/4aHqRD4HSwGGMHF8oSzUWJf4Mgh9SoWaNVNTPJ/MiJ7XhoutfIImcgc4EYos1w+GtJLxT5b5P9YqV5v3p+XySPmFjVl2MSaZCFnpQ9xVL7JpLIoUpiiMsp7LCW3k/zSFAHQrptNIbMImSCQpafxq53ZdlW2mAcsEB4kjqa4+tAxxSmzs3uKqJYHC6za/+8d1r81e4iqDhXNboF6i4248+ru0vevLxSyG7cYrCdUp5b5H3cvWpsnuJWs6iWpG5K5aUbu6x0sS8Azk7agMgO6Wn8vTHsTFAYxUUFJUDPvUwx+M31w4eGPIWm3T9fEQWBXhpGYfhxbARWyiJtFbQxrs2i1uH5cH+m9JqIGz74nh6M0+cBoFoZcwdqAw7+ayXIUGFaRvxvVEhn/pAyNM6gC35e6lw/sGDhuxLRzWwICosYB
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -1082,8 +1082,8 @@ LpAOcPSbUMS/fOH1HWyNSbhg4wISax872o6FkYNUnUnERW3zplk2X7nfSBaC1lgrSRCLHey1ZoKLY1ut
  },
  "lp3_staged_packages": {
   "jmk-ambient-sound": {
-   "built": "2026-11-30",
-   "file": "update/files/jmk-ambient-sound-2.7.5.zip",
+   "built": "2026-12-01",
+   "file": "update/files/jmk-ambient-sound-2.7.6.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1165,13 +1165,13 @@ LpAOcPSbUMS/fOH1HWyNSbhg4wISax872o6FkYNUnUnERW3zplk2X7nfSBaC1lgrSRCLHey1ZoKLY1ut
    "min_nemesis": "1.17.1",
    "name": "Active Ambient",
    "pct": 100,
-   "sha256": "5a00367e0f29a6409199b06f0796d6f3dab2eccf4727bf62033a3d6753f3427e",
-   "size": 175618,
-   "version": "2.7.5"
+   "sha256": "f9c15aa23c823a443dea4a80206e3486fcb92fbdca47c6a759c2c44a0483b001",
+   "size": 178513,
+   "version": "2.7.6"
   },
   "jmk-autoplay": {
-   "built": "2026-11-30",
-   "file": "update/files/jmk-autoplay-0.6.6.zip",
+   "built": "2026-12-01",
+   "file": "update/files/jmk-autoplay-0.6.7.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1253,13 +1253,13 @@ LpAOcPSbUMS/fOH1HWyNSbhg4wISax872o6FkYNUnUnERW3zplk2X7nfSBaC1lgrSRCLHey1ZoKLY1ut
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "fb911cca995ec7a47df9f26731986a49e1fe50399a33f164692ab1e861cd96ae",
-   "size": 128907,
-   "version": "0.6.6"
+   "sha256": "4f0e082ee6aedb2db8b61e698769f1f917de99fd557ff6729e52fb9bdd7e89d2",
+   "size": 132150,
+   "version": "0.6.7"
   },
   "jmk-autoplay-hud": {
-   "built": "2026-11-30",
-   "file": "update/files/jmk-autoplay-hud-0.3.9.zip",
+   "built": "2026-12-01",
+   "file": "update/files/jmk-autoplay-hud-0.3.11.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1313,13 +1313,13 @@ LpAOcPSbUMS/fOH1HWyNSbhg4wISax872o6FkYNUnUnERW3zplk2X7nfSBaC1lgrSRCLHey1ZoKLY1ut
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
    "pct": 100,
-   "sha256": "1c3fff8c07e547f32304f5e8478b38f29368db1dc2b83e8999291133e272f8dc",
-   "size": 8280421,
-   "version": "0.3.9"
+   "sha256": "481dc785f4438d3ea11e104a4a075223316978bb11964b9cfcdfee1ae7daf68a",
+   "size": 8350662,
+   "version": "0.3.11"
   },
   "jmk-wifi": {
-   "built": "2026-11-28",
-   "file": "update/files/jmk-wifi-1.6.3.zip",
+   "built": "2026-12-01",
+   "file": "update/files/jmk-wifi-1.6.4.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1401,9 +1401,9 @@ LpAOcPSbUMS/fOH1HWyNSbhg4wISax872o6FkYNUnUnERW3zplk2X7nfSBaC1lgrSRCLHey1ZoKLY1ut
    "min_nemesis": "1.17.1",
    "name": "Wi-Fi Driver",
    "pct": 100,
-   "sha256": "1365ec6abdeb1864b0a73c3134bdac5c086c290c93bc8491ae88abe2e9501575",
-   "size": 3052729,
-   "version": "1.6.3"
+   "sha256": "d9c8b290949587fc4b245c94714de3a8e3c236cf5fb34acd002dd3c17b6d532f",
+   "size": 3054191,
+   "version": "1.6.4"
   }
  },
  "packages": {
@@ -1435,13 +1435,13 @@ LpAOcPSbUMS/fOH1HWyNSbhg4wISax872o6FkYNUnUnERW3zplk2X7nfSBaC1lgrSRCLHey1ZoKLY1ut
    "version": "0.2.6"
   },
   "jmk-map-menu": {
-   "built": "2026-11-30",
-   "file": "update/files/jmk-map-menu-3.0.3.zip",
+   "built": "2026-12-01",
+   "file": "update/files/jmk-map-menu-3.0.5.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
-   "sha256": "2da9460163a7e8f36630e1acf1bfd7c8c99dd6d54500b2c76d8ebe168a50e757",
-   "size": 580326,
-   "version": "3.0.3"
+   "sha256": "b006cb6624540be0f550f6f8eb7ff33422e5e547fb62cb80d289ba774c76c9e2",
+   "size": 583466,
+   "version": "3.0.5"
   },
   "jmk-wifi": {
    "built": "2026-11-28",
@@ -1454,7 +1454,7 @@ LpAOcPSbUMS/fOH1HWyNSbhg4wISax872o6FkYNUnUnERW3zplk2X7nfSBaC1lgrSRCLHey1ZoKLY1ut
   }
  },
  "published": "2026-12-01",
- "seq": 2026120103,
+ "seq": 2026120104,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
