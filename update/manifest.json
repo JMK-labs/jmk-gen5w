@@ -760,6 +760,11 @@
    "camp",
    "consent"
   ],
+  "SK3EV.KOR.0000.V037.001.260319": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "SK3EV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
@@ -1287,7 +1292,7 @@
   }
  },
  "published": "2026-11-30",
- "seq": 2026113006,
+ "seq": 2026113007,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
