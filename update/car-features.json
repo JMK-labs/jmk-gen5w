@@ -121,8 +121,9 @@
   "camp"
  ],
  "*": [
-  "projection",
-  "ambientall"
+  "ambientall",
+  "keepbtoff",
+  "projection"
  ],
  "TM23.USA.0000.V016.010.260903": [
   "consent",
