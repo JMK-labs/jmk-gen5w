@@ -1,4 +1,4 @@
-u3cJACBvlRYjsoyuX+9REQzbdcVmhZEY5X63TlL2sminNqajJEbVKpXgd/27q8TFDtfYVGqqV3jVm/cVZ25uHESpGpMoK4Lh9PcPHCQKyaPZ2QRdVCTsBSOm24TzASadS358+CJld3TqfsxqDQ+groY8+h/xdytniDiBBTosYlXlOkDkVc4vIfWeeWjMdnjC93enLkv8P5nvf4leeuGpa+B5vGZQa+9KCMuyLJTKgnVwwTQ2tw1EDYve6ABBkItCIfreuO18PMxTvntlh7lJ/MdkWuZ1W+QXqcqGCDtWTLIs01XfRDuU1d4ooyQ2RYPn2wG62ecICNR3lBFJQEfdxz1mHtELCUXLbRVKc7lPM6YS61D4sDPgIGQXDJekASzOfwxT3qFjxzrjMq63vzUYDoV+hWhyd7vsIzMIkmg5g4Knl0QlVd2KKxpD44JumjUQFsb3OSIvc8ae69eFeJGoUkcrCLaAeDxbsvboWLUb+fckBoEXSOlrdWNEyANcVtH7
+iGdqH2EoFeJn5eNip/m1WZAK39VoBJT2FqUW1dPzgdbpgufZLkw3rc8xMESqOGiiqHyXSlQQIL4wzahIvx4MxzzyaH93+kSgETeJ0P/jy61v0e2So8L9ArTZy33PGBV54QxSq5SDgSk509A5r1jodFvLLw4+ocVBaLvXH9l1UOJlI3yBwffFMvquhqepZ2jRAiEPONvrq4XQTauVQ4dGLdANcwo5sNCsGhUOuOCcgOOLBhT4w8vkMRD6TChKxBLuFpSSNl78REUcNYXOFZksvIKGglbdUB/ihWEzJXaPCBijMCzc5Erez4labb3sJAVyVguVdduFjlsI74T10T82+pmxxiCa8uZk7oOfw246hUKCsWRCzm/KXHW1DI8aa4J7+/fVzFvNWTlqHl1rHoN2wC3KzkiS4QQ2h10QNF3/RsE+26UpGMRCiH1CLX5SWl5cjRtPmC34VluEc8BERIBp0UyLGyrkGpgsg1xeYgQWpDCm4c1Mgg1h9OZcY4yzN79T
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -1471,7 +1471,7 @@ u3cJACBvlRYjsoyuX+9REQzbdcVmhZEY5X63TlL2sminNqajJEbVKpXgd/27q8TFDtfYVGqqV3jVm/cV
   }
  },
  "published": "2026-12-01",
- "seq": 2026120112,
+ "seq": 2026120113,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
@@ -1490,8 +1490,8 @@ u3cJACBvlRYjsoyuX+9REQzbdcVmhZEY5X63TlL2sminNqajJEbVKpXgd/27q8TFDtfYVGqqV3jVm/cV
    "name": "JMK 런처 메뉴",
    "pct": 0,
    "required": false,
-   "sha256": "1cd30f17cac45aadd0600b7f9f7e1e10f8ee1fb5378c22f1b12cbd5cee037c99",
-   "size": 592036,
+   "sha256": "7f54454324e40ff1c2d1dcbcf46b349ffe6bd66a30de4ca83c74b5db9c3b4e39",
+   "size": 592732,
    "version": "3.0.9.1"
   }
  },
