@@ -1,7 +1,21 @@
-SWcse1+QNXt9NLkjkbKS01NWc5Hfs4QD8O6ykpjz6WrKsr7Q7IC1qmA7qXpdhO+GHgTqfle1ySeT/oUYsab+O8sBwVNQsZ1Uxb73voLACTixs1vnK+k3k2zQk/Cpt0RafkQVTgqUsE2Z3gGvt+q5FhYeNAw1vN1ZOR7YW9Yz5zQPvV+or+kJf67cE9Vvzqqj9yzTRo4wNAeiKTXiEGwwA93rNzgHAc0lffdr4R7JVmwxKDX/mf3RZ34KgOVVYMfXNYa6IMlFWbNTRTMz9L+yn098OlHRNsRzvEVwrxXz1BywSZXKajvKkLpE4VX26ZxbVIpB3XhjsK4tI7WBh92XO28+LZzKLHXFCOgm3zO4K3EEo4AxhGPP73K6iA/SU/HZRzVFH6KijiUbyB3/PINPV+nVsxl6LRfBaT0tBHr/1BsoFvs+q9eFw4AYUEjbrfU9bhGR1Nf5eBi9RcVbG+dVtAyq7KtCqaDqCFhFyX2Cg48CSnN+EzPo66MW568NT1H2
+QvIUigrEUNxUreEs+pFBYWopzPLfniI2+ACfty98ba9xuq/ppj0I6Tk6ePKu8nuDd6bQkjbqAg6vsKtI9udY+iQLwQP9HY5+rrYurKKhEHr5vlVqUvbdF/FS04qpj9bugePLXeBDNbw4VdaXPun/zNrQcAyqf6uDJZjCp3BjurEYfVhP1hrSEi/0C8bRGqawgvqvDEoIzXHef0xJcpV7uH4ZYYBQnj9T+QZxMRVFK/I6wQ/w3Op2sbisjiq24tgkHvwe5zqkRbbM1bg30pYKR+b+Obp4Xzhu1MOQcy1T6x93STe65QWSsKcUYfV9sY/gMGcA2znDv/LDyxqgSNjD2qi5WtGqDRESkfINXTV4R+CRZ2gFUWK1gHFE6fug1jUcRWc1oAWvYDXcpoOmyQRyhW5zcUOB/C5IVEx+plC89rL+yUMYttXeT3+GCtnrolMmyHRWFzzK/jdaEfAV3cIZxHWqd236uk8BTJ6iMr13vj2/+iF7+LM7VUNM3oR1Lqqf
 {
- "built": "2026-12-01T08:31:08Z",
+ "built": "2026-12-01T11:55:13Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-autoplay": {
+     "md": "- EV6에서 이전 버전 정리가 멈추던 문제를 고쳤습니다.\n",
+     "version": "0.6.13"
+    },
+    "jmk-map-menu": {
+     "md": "# JMK 런처 메뉴 3.1.0\n- 메뉴가 열려 있을 때 공조·MEDIA 같은 차 순정 화면을 누르면 메뉴가 먼저 닫히고 그 화면이 보입니다. 이전에는 순정 화면이 메뉴 아래에 열려 화면이 바뀌지 않는 것처럼 보였습니다.\n- MEDIA 키로 CarPlay·Android Auto 화면으로 가는 경우에도 메뉴가 먼저 닫힙니다.\n",
+     "version": "3.1.0"
+    }
+   },
+   "published": "2026-12-01",
+   "seq": 2026120116
+  },
   {
    "packages": {
     "jmk-autoplay": {
@@ -233,6 +247,6 @@ SWcse1+QNXt9NLkjkbKS01NWc5Hfs4QD8O6ykpjz6WrKsr7Q7IC1qmA7qXpdhO+GHgTqfle1ySeT/oUY
    "seq": 2026112811
   }
  ],
- "rev": 12,
+ "rev": 13,
  "v": 1
 }

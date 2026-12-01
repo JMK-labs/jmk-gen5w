@@ -1186,7 +1186,7 @@
   "jmk-autoplay": {
    "built": "2026-12-01",
    "depends": "jmk-map-menu,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa,!wireless.projection,!korea.projection,!hmgapi.wireless-carplay-aa,!wireless.cp.aa.neev.kor",
-   "file": "update/files/jmk-autoplay-0.6.12.zip",
+   "file": "update/files/jmk-autoplay-0.6.13.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1268,9 +1268,9 @@
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "45068b20be4296a7eff61f81c73b66d7f0344557f6044f7db9a478beb6d82b5b",
-   "size": 153861,
-   "version": "0.6.12"
+   "sha256": "6098da537fa297367b3238486d7a4bb4ed31bfb8ad72bdfdc8a48d808b1cd658",
+   "size": 154238,
+   "version": "0.6.13"
   },
   "jmk-autoplay-hud": {
    "built": "2026-12-01",
@@ -1456,12 +1456,12 @@
   },
   "jmk-map-menu": {
    "built": "2026-12-01",
-   "file": "update/files/jmk-map-menu-3.0.6.zip",
+   "file": "update/files/jmk-map-menu-3.1.0.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
-   "sha256": "1b868d691abb15a710562f79216fc76130e4a993ae19e280d89bbf3295c5e16a",
-   "size": 589879,
-   "version": "3.0.6"
+   "sha256": "202cd8a94e35469d730ddc6a7edbcf6c831206211fa81e3f8a0bfdf8f00fdc07",
+   "size": 592594,
+   "version": "3.1.0"
   },
   "jmk-wifi": {
    "built": "2026-11-28",
@@ -1475,7 +1475,7 @@
   }
  },
  "published": "2026-12-01",
- "seq": 2026120115,
+ "seq": 2026120116,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
@@ -1483,22 +1483,6 @@
   "N62HOTUI",
   "NWQVMALR"
  ],
- "staged_packages": {
-  "jmk-map-menu": {
-   "built": "2026-12-01",
-   "codes": [
-    "0396b46ea6da01381beb6905f3918d1f"
-   ],
-   "file": "update/files/jmk-map-menu-3.0.9.1.zip",
-   "icon": "🚙",
-   "name": "JMK 런처 메뉴",
-   "pct": 0,
-   "required": false,
-   "sha256": "09d47eb512810445dd79f9fe3ae028919ad1addb2c1a4f3301f2a15f5383ccb3",
-   "size": 592612,
-   "version": "3.0.9.1"
-  }
- },
  "supporter_grant_hashes": {
   "*": [
    "hud",
@@ -1696,9 +1680,9 @@
    "pa"
   ],
   "1983c936796b1ba7540000a8a5e58a52": [
-   "ap",
    "cp",
-   "pa"
+   "pa",
+   "wp"
   ],
   "19e42f5328437593c1f58944295b87db": [
    "pa"
