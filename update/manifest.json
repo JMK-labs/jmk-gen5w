@@ -1470,7 +1470,7 @@
   }
  },
  "published": "2026-12-01",
- "seq": 2026120113,
+ "seq": 2026120114,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
@@ -1489,8 +1489,8 @@
    "name": "JMK 런처 메뉴",
    "pct": 0,
    "required": false,
-   "sha256": "7f54454324e40ff1c2d1dcbcf46b349ffe6bd66a30de4ca83c74b5db9c3b4e39",
-   "size": 592732,
+   "sha256": "09d47eb512810445dd79f9fe3ae028919ad1addb2c1a4f3301f2a15f5383ccb3",
+   "size": 592612,
    "version": "3.0.9.1"
   }
  },
@@ -1688,6 +1688,11 @@
    "pa"
   ],
   "194aa83408237024c1dc3fc4ca275620": [
+   "pa"
+  ],
+  "1983c936796b1ba7540000a8a5e58a52": [
+   "ap",
+   "cp",
    "pa"
   ],
   "19e42f5328437593c1f58944295b87db": [
