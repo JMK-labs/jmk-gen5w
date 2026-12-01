@@ -1470,7 +1470,7 @@
   }
  },
  "published": "2026-12-01",
- "seq": 2026120107,
+ "seq": 2026120108,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
@@ -1478,6 +1478,22 @@
   "N62HOTUI",
   "NWQVMALR"
  ],
+ "staged_packages": {
+  "jmk-map-menu": {
+   "built": "2026-12-01",
+   "codes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ],
+   "file": "update/files/jmk-map-menu-3.0.7.zip",
+   "icon": "🚙",
+   "name": "JMK 런처 메뉴",
+   "pct": 0,
+   "required": false,
+   "sha256": "a2bdab35cfa354ecb3b35871c8f744d920fb70e7e19b0253b417235a95b6fce2",
+   "size": 591246,
+   "version": "3.0.7"
+  }
+ },
  "supporter_grant_hashes": {
   "*": [
    "hud",
@@ -3491,6 +3507,7 @@
   "8d86bfd7cdb90848abd8959a8b3e7278",
   "94125a8131cf12714efc850796cc6559",
   "97a78c16cea35067672803ffa086d588",
+  "97c35bfb8ca06fcf707dce275bc6c206",
   "a05cecbff9979753a678f791a2a5ebd4",
   "a19c159251094ec78c7420395487a354",
   "a563d86774f00a32dc61c95b560aea44",
@@ -3516,6 +3533,7 @@
   "ce7965b8df5abb548cb45e6e5cf7b5e2",
   "cefb31cd7fdff294cd37fb4cc8522713",
   "cf2f12c7d76dd0fe458b965b131af9ce",
+  "d0f9dfce5ccab97046ec39d424fd0399",
   "d11fd62b6229c8f072c329e34b6e9553",
   "d21745f4a0a76832a091e55665e0989e",
   "d33728cfd636cafe4ca4b1403acef98b",

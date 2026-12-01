@@ -1,4 +1,4 @@
-1CBH6CnpH/IRPclI5HCLShMLtgDxDH6T8SnOfg9FS26cHAAVKqnRE10sJWDp0+aqiaLQ1x7ikhE/k64VOtL+11FRgMSiXjmuI+zLtqfnhkxGNsbvzI2EnWKbRTRC+85ErNBS+6ftmDFrPASv1jya+65TxirTUzGSu1Oq2skCGTQdyCAqFLavYnjdszDyz272+Frj2TzN60bX2GjydGCiJytK/zR7VJ8iyhQEtrjQnInFmG2WI1AlbenwxtggMmHfxw5WV8DIWjx9EHNrCFX3/Y29MpQt58w5iIcWVA4CiOfNoFpok9yXzJLH9XbUnln6tlVrdi0A9g0CuWLzalnHjrwEt80dySWRGm7p6r+IszXNUOMqULSp1QmbFN+wvP9bsAWtfKASlfjOG0oUFHfJmGlNf7Mz5g3n40J1QbwLky4YvIAC0y4+ZpX2NRe0lqnGIWdH5pcFbiVW62ttpj6KnbBAAAtdFUBvuAxoilpmEtpwOhg+BS1haZH66ZK1vE3j
+kjRvCkWGUixsYzuneEWkfvU8301daYYuEBIvU5fqqkY5y2LuS7E1amgqFSVhYK+XYFfhGdS2lDJxUIwu6sF8Vsoe2ZmHIHPPB5yaBdiYMBAQrYTvzs1kvr+4UXkIa1KNHvZHSRTtf1rDqcCFntKozvcgSiF8UestPuH/zDM/4yU2m5mr6F6G7k2Y+z+TGpC6utegnJEYlmIPsoUZsqlrY3CjoRJoZjiW3gSCZ3NpKSG7GVJ0pShxaBfeXex/xxkp8OO2pRD84W2rZyjtvLWqSz9bsv+eEg938IszURSiH/7zuiwtf3pGIlE+oHflPPWtnda0rtczAvlI4PdKbKQzfzwFBhl8IN+vfpzixWgOKwedRuQnHzVCMjxmvH0z9mwkJrpsdhc56f/VAtt2Cvf3bLcXjx0jSRDNfnkuI4IkBH/flGeT8qwVplgjDpJwZD+flpyipBZsu+DdbnZ0dQqa8o42ysAM//W2LDZye3Gy3ySTHNuoZMfwH/k2fk7KBFXl
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -1471,7 +1471,7 @@
   }
  },
  "published": "2026-12-01",
- "seq": 2026120107,
+ "seq": 2026120108,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
@@ -1479,6 +1479,22 @@
   "N62HOTUI",
   "NWQVMALR"
  ],
+ "staged_packages": {
+  "jmk-map-menu": {
+   "built": "2026-12-01",
+   "codes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ],
+   "file": "update/files/jmk-map-menu-3.0.7.zip",
+   "icon": "🚙",
+   "name": "JMK 런처 메뉴",
+   "pct": 0,
+   "required": false,
+   "sha256": "a2bdab35cfa354ecb3b35871c8f744d920fb70e7e19b0253b417235a95b6fce2",
+   "size": 591246,
+   "version": "3.0.7"
+  }
+ },
  "supporter_grant_hashes": {
   "*": [
    "hud",
@@ -3492,6 +3508,7 @@
   "8d86bfd7cdb90848abd8959a8b3e7278",
   "94125a8131cf12714efc850796cc6559",
   "97a78c16cea35067672803ffa086d588",
+  "97c35bfb8ca06fcf707dce275bc6c206",
   "a05cecbff9979753a678f791a2a5ebd4",
   "a19c159251094ec78c7420395487a354",
   "a563d86774f00a32dc61c95b560aea44",
@@ -3517,6 +3534,7 @@
   "ce7965b8df5abb548cb45e6e5cf7b5e2",
   "cefb31cd7fdff294cd37fb4cc8522713",
   "cf2f12c7d76dd0fe458b965b131af9ce",
+  "d0f9dfce5ccab97046ec39d424fd0399",
   "d11fd62b6229c8f072c329e34b6e9553",
   "d21745f4a0a76832a091e55665e0989e",
   "d33728cfd636cafe4ca4b1403acef98b",
