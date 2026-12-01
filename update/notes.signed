@@ -1,11 +1,21 @@
-OXok+J389HLcZnjCfkx+FdkTWKeFFr5lK525TixFDyWFqlWuOFUkI8AMN5MP6m/F86wNpR05s9EppDK3dyYdy3zo+vW61wBS6aiPBuqID+Pet3k+OT1rPktelCGuqslMq6L04MFSmTePdE9D8Eh6EEmONd36qpj5rhcBCplHvAiLbzWTEd61+osFbeqOxiUtEyxRubELvXa5pEmfYlo0iXceACEXUeYOdbD+l2wyNJfAM4i56QidqfqdiczA7xZMIy8KEANUJK88EH9m4pb2DHNtkJrGGqH4iNsDSRgo4ioBYiH4IzIdK/bDxig+htKBU6+VfiXbKkbXAJwAsFOtXWN5yDYxk6RXiz6Jc9VijEkjL7Vym1Bh6bC1Lk6AahVKM+YObSQmCTKz7j02Pz5OZEVP/5ZbpJMAyzgGhlGBuRQUB8hFyA9BIKZyTiSOjUUi0SggKWR/OGcCcgsqI7RNJFpH6DBahWXg48ClZO6d7IiPIi7zaeJgbl1lJ4bWFK5O
+AbmVBXi6jW51Vlfb3YxmX4ZdfQzfvbKtIha402XZjLZuQu+VFKNX/PFVvuB8g/5tN1zUKnsueCNwxKk43+UJzQuWRTQ/igPiZK6YEpyiC08+jpbAxRQqtyGXZgiX6QttQDPuNVde6EybgydnW4lklnzhC4tr1eHvFsCz0KgQ3UftEoeEjqvQgiglIZJumFcDZ7XBGXdZWB0/TVk1TQRQIgGShS+S0kuqGXlR1KwDMKq8HqVncobeWVspW6AJZ4OoatIkP6V9qcIn8HWNvSpm0GjOXKB49ftNTzTZTBPKoL6kHbyOUPbRXDjW94FkQtyox7wVUgUp9AXmVf6GoTKiEneZwENrlauDtNfrR3VlbPUSz+n0bdT8GAHIaHLXVln3SlWDj79gHdI1Ka3bIH3GjcyV1UYMV9EapjVktFzDbDCUExnTp3p/Byk1M85SLXnTakVlvoITgwp/E8h2xY6A7ci1vHtMi6E4vSfFZUu9v8DPM6N24oR2L7pdL63YhLnq
 {
- "built": "2026-12-01T03:51:57Z",
+ "built": "2026-12-01T07:27:23Z",
  "releases": [
   {
    "packages": {
+    "jmk-autoplay-hud": {
+     "md": "- 네이버 지도 등에서 추천 차선이 1초 만에 사라지던 문제를 고쳤습니다.\n- 새 펌웨어(V040)를 쓰는 차에서도 계기판 길안내가 나오도록 지원을 추가했습니다.\n",
+     "version": "0.3.16"
+    }
+   },
+   "published": "2026-12-01",
+   "seq": 2026120106
+  },
+  {
+   "packages": {
     "jmk-ambient-sound": {
-     "md": "- 순정 '주행 모드별' 앰비언트가 켜져 있어도 색이 바뀌도록 고쳤습니다. 페이드를 지원하지 않는 차에서는 페이드 옵션을 숨깁니다.\n",
+     "md": "- 순정 '주행 모드별' 앰비언트가 켜져 있어도 색이 바뀌도록 고쳤습니다.\n",
      "version": "2.7.7"
     },
     "jmk-autoplay": {
@@ -205,6 +215,6 @@ OXok+J389HLcZnjCfkx+FdkTWKeFFr5lK525TixFDyWFqlWuOFUkI8AMN5MP6m/F86wNpR05s9EppDK3
    "seq": 2026112811
   }
  ],
- "rev": 10,
+ "rev": 11,
  "v": 1
 }

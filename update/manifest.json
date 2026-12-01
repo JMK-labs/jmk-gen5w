@@ -1269,8 +1269,8 @@
   },
   "jmk-autoplay-hud": {
    "built": "2026-12-01",
-   "depends": "jmk-autoplay@>=0.5.0,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa",
-   "file": "update/files/jmk-autoplay-hud-0.3.12.zip",
+   "depends": "jmk-autoplay@>=0.6.10,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa",
+   "file": "update/files/jmk-autoplay-hud-0.3.16.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1324,9 +1324,9 @@
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
    "pct": 100,
-   "sha256": "84916b772423bc22942b3f91e91ea919c0bb1880af96e9b350affb87729a53fe",
-   "size": 8353320,
-   "version": "0.3.12"
+   "sha256": "7d4cfbabdd6b37ac562c591cb2d16a5ec3a184b89911b7f8caa40217e15d041d",
+   "size": 3936987,
+   "version": "0.3.16"
   },
   "jmk-wifi": {
    "built": "2026-12-01",
@@ -1470,7 +1470,7 @@
   }
  },
  "published": "2026-12-01",
- "seq": 2026120105,
+ "seq": 2026120106,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
@@ -2063,6 +2063,9 @@
   ],
   "51cac4e27345d09a65b615e5c767e1e5": [
    "pa"
+  ],
+  "51e34d5ad71d2522bd163bb5db29693f": [
+   "shortcuts"
   ],
   "5241f3d7c7e06dae65876e76c12bd2d2": [
    "pa"
@@ -2939,6 +2942,9 @@
   ],
   "c6ee59da42ea0ccadc7caed70441150e": [
    "pa"
+  ],
+  "c73e5ef96189298769233510a92b467f": [
+   "shortcuts"
   ],
   "c750c095d773fee6e3693d1bc0cf58a5": [
    "cp",
