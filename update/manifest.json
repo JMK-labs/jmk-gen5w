@@ -1184,9 +1184,9 @@
    "version": "2.7.7"
   },
   "jmk-autoplay": {
-   "built": "2026-12-01",
+   "built": "2026-12-02",
    "depends": "jmk-map-menu,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa,!wireless.projection,!korea.projection,!hmgapi.wireless-carplay-aa,!wireless.cp.aa.neev.kor",
-   "file": "update/files/jmk-autoplay-0.6.13.zip",
+   "file": "update/files/jmk-autoplay-0.6.14.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1268,9 +1268,9 @@
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "6098da537fa297367b3238486d7a4bb4ed31bfb8ad72bdfdc8a48d808b1cd658",
-   "size": 154238,
-   "version": "0.6.13"
+   "sha256": "662a7df095e5b86a16e3bb23fb0b3c7851d8b3ef9b56bb77cad9528b2ec8ab34",
+   "size": 154672,
+   "version": "0.6.14"
   },
   "jmk-autoplay-hud": {
    "built": "2026-12-01",
@@ -1455,13 +1455,13 @@
    "version": "0.2.6"
   },
   "jmk-map-menu": {
-   "built": "2026-12-01",
-   "file": "update/files/jmk-map-menu-3.1.0.zip",
+   "built": "2026-12-02",
+   "file": "update/files/jmk-map-menu-3.1.2.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
-   "sha256": "202cd8a94e35469d730ddc6a7edbcf6c831206211fa81e3f8a0bfdf8f00fdc07",
-   "size": 592594,
-   "version": "3.1.0"
+   "sha256": "27bb1ac9c8b900f23b4e024dca240400d278c595b0957b4e4a1f850f4112cb48",
+   "size": 600940,
+   "version": "3.1.2"
   },
   "jmk-wifi": {
    "built": "2026-11-28",
@@ -1474,8 +1474,8 @@
    "version": "1.5.6"
   }
  },
- "published": "2026-12-01",
- "seq": 2026120116,
+ "published": "2026-12-02",
+ "seq": 2026120201,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",

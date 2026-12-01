@@ -1,4 +1,4 @@
-mSdm6haqu93Ffp959odyBDxXQyUX9XWlFYfa9XZhvaLAEO3KMye8tf4jkmo7z3rQKOCVfcWyfFG2Hg4AeT7wZqd9fcksMekbsLDItkiD2LhpG6HfzeV+WKFXhkpxCpJy+wgj8WzTFtnnjWFDqF3KxenNPyyyTIGBeuO37suLfEcc7l1BIAM1JCBToBH8XmKhrWdxk3+rgbcA7DqrwGusKrPcD8dWF88hxpBIpWsLKJ0HWC+0mx9to1RGqHW11H/q2NCkqTsu3vKv32YDEfUI/UbXaKZ5WqDltfeszRMpXld7KXjvIyr83ZXXiUwJHHnE8qExQqjRF2n9+9cEL59O9HlAsEldLoY0+rjy+9gQW+ArFkA9XJ+bKRBHOzIiraN2Ls3udXQqvWmTSBfo+QE7eqiTXKktQosIpdNCT+cGMKudxDmdQn2PJfMNF1Pp8DjLlHBANrG9YXVZRN+8JmgdtdIqueyEGtu46rA7S0k/8bPO2MTny+yyVMTl3HbnZQvr
+PGg/NSWgEtQSeSdMoIDhyS8Ic6F5eNBhgyko8O7xI9TjgfCxlUN8AYe5cO+ZIt1icTvshxywr5ZGFi+915HrAwgtaK39HV+XDNCQMS6OUKYksWVpQDXfyHS6zDhylN4jFukVyi5svOChXOMN4XgKSVpGKoRDUMo40NcX3Hi6bSSK1P7tYQSdbzcRMJBk/mTO8H3NB/KVUNUyhzTe0tBtsyRQiWpIQVqr5bRR7FHwgsywVH2Q0fxG6m+bMh7GMl589kECjSXBG+vUdV1gyD4nQWWRg4vCJbYPh1FPyWj0ZbBGwpnTCn0KcGqYu+uJQNok3vF2YegILicU8Y1+OYjIKlp+B1Zb1qQIrmv1hNrGaFPtAOE/LEx69E4L+IMb3qZSmuwkGEyPeNAb74tLqADHoN/THu8YK/5dqPjpJ5Q73Xh7dM952zFNlXpUTo1i1bcc5DZmlrXg0cmVyoP7XwxQqlKzxcQ9W5C+6+Oxrpb8rXO3ES0EujXMa1DlhHxAGQtA
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -1185,9 +1185,9 @@ mSdm6haqu93Ffp959odyBDxXQyUX9XWlFYfa9XZhvaLAEO3KMye8tf4jkmo7z3rQKOCVfcWyfFG2Hg4A
    "version": "2.7.7"
   },
   "jmk-autoplay": {
-   "built": "2026-12-01",
+   "built": "2026-12-02",
    "depends": "jmk-map-menu,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa,!wireless.projection,!korea.projection,!hmgapi.wireless-carplay-aa,!wireless.cp.aa.neev.kor",
-   "file": "update/files/jmk-autoplay-0.6.13.zip",
+   "file": "update/files/jmk-autoplay-0.6.14.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1269,9 +1269,9 @@ mSdm6haqu93Ffp959odyBDxXQyUX9XWlFYfa9XZhvaLAEO3KMye8tf4jkmo7z3rQKOCVfcWyfFG2Hg4A
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "6098da537fa297367b3238486d7a4bb4ed31bfb8ad72bdfdc8a48d808b1cd658",
-   "size": 154238,
-   "version": "0.6.13"
+   "sha256": "662a7df095e5b86a16e3bb23fb0b3c7851d8b3ef9b56bb77cad9528b2ec8ab34",
+   "size": 154672,
+   "version": "0.6.14"
   },
   "jmk-autoplay-hud": {
    "built": "2026-12-01",
@@ -1456,13 +1456,13 @@ mSdm6haqu93Ffp959odyBDxXQyUX9XWlFYfa9XZhvaLAEO3KMye8tf4jkmo7z3rQKOCVfcWyfFG2Hg4A
    "version": "0.2.6"
   },
   "jmk-map-menu": {
-   "built": "2026-12-01",
-   "file": "update/files/jmk-map-menu-3.1.0.zip",
+   "built": "2026-12-02",
+   "file": "update/files/jmk-map-menu-3.1.2.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
-   "sha256": "202cd8a94e35469d730ddc6a7edbcf6c831206211fa81e3f8a0bfdf8f00fdc07",
-   "size": 592594,
-   "version": "3.1.0"
+   "sha256": "27bb1ac9c8b900f23b4e024dca240400d278c595b0957b4e4a1f850f4112cb48",
+   "size": 600940,
+   "version": "3.1.2"
   },
   "jmk-wifi": {
    "built": "2026-11-28",
@@ -1475,8 +1475,8 @@ mSdm6haqu93Ffp959odyBDxXQyUX9XWlFYfa9XZhvaLAEO3KMye8tf4jkmo7z3rQKOCVfcWyfFG2Hg4A
    "version": "1.5.6"
   }
  },
- "published": "2026-12-01",
- "seq": 2026120116,
+ "published": "2026-12-02",
+ "seq": 2026120201,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
