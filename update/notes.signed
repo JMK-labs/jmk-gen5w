@@ -1,7 +1,25 @@
-AbmVBXi6jW51Vlfb3YxmX4ZdfQzfvbKtIha402XZjLZuQu+VFKNX/PFVvuB8g/5tN1zUKnsueCNwxKk43+UJzQuWRTQ/igPiZK6YEpyiC08+jpbAxRQqtyGXZgiX6QttQDPuNVde6EybgydnW4lklnzhC4tr1eHvFsCz0KgQ3UftEoeEjqvQgiglIZJumFcDZ7XBGXdZWB0/TVk1TQRQIgGShS+S0kuqGXlR1KwDMKq8HqVncobeWVspW6AJZ4OoatIkP6V9qcIn8HWNvSpm0GjOXKB49ftNTzTZTBPKoL6kHbyOUPbRXDjW94FkQtyox7wVUgUp9AXmVf6GoTKiEneZwENrlauDtNfrR3VlbPUSz+n0bdT8GAHIaHLXVln3SlWDj79gHdI1Ka3bIH3GjcyV1UYMV9EapjVktFzDbDCUExnTp3p/Byk1M85SLXnTakVlvoITgwp/E8h2xY6A7ci1vHtMi6E4vSfFZUu9v8DPM6N24oR2L7pdL63YhLnq
+SWcse1+QNXt9NLkjkbKS01NWc5Hfs4QD8O6ykpjz6WrKsr7Q7IC1qmA7qXpdhO+GHgTqfle1ySeT/oUYsab+O8sBwVNQsZ1Uxb73voLACTixs1vnK+k3k2zQk/Cpt0RafkQVTgqUsE2Z3gGvt+q5FhYeNAw1vN1ZOR7YW9Yz5zQPvV+or+kJf67cE9Vvzqqj9yzTRo4wNAeiKTXiEGwwA93rNzgHAc0lffdr4R7JVmwxKDX/mf3RZ34KgOVVYMfXNYa6IMlFWbNTRTMz9L+yn098OlHRNsRzvEVwrxXz1BywSZXKajvKkLpE4VX26ZxbVIpB3XhjsK4tI7WBh92XO28+LZzKLHXFCOgm3zO4K3EEo4AxhGPP73K6iA/SU/HZRzVFH6KijiUbyB3/PINPV+nVsxl6LRfBaT0tBHr/1BsoFvs+q9eFw4AYUEjbrfU9bhGR1Nf5eBi9RcVbG+dVtAyq7KtCqaDqCFhFyX2Cg48CSnN+EzPo66MW568NT1H2
 {
- "built": "2026-12-01T07:27:23Z",
+ "built": "2026-12-01T08:31:08Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-autoplay": {
+     "md": "- 내부 설정값과 설치 판단을 다루는 방식을 정리했습니다. 동작은 바뀌지 않습니다.\n",
+     "version": "0.6.12"
+    },
+    "jmk-map-menu": {
+     "md": "# JMK 런처 메뉴 3.0.6\n- 전체 설치하기: 옛 AutoPlay 흔적만 남은 차에서 HUD를 설치하다 멈추던 문제를 고쳤습니다. 먼저 AutoPlay를 정리해 설치한 뒤 HUD를 설치합니다. 필요한 프로그램이 정말 없으면 건너뛰고, 마지막에 이유를 한 번 알려 줍니다.\n- 설치하지 못했을 때 짧은 한국어로 알려 줍니다. 목록에는 \"설치 실패\", 이유는 알림창으로 한 번 보여 주고, 버튼은 \"다시 시도\"입니다.\n- Wi-Fi Driver: 다른 패키지가 순정 파일을 먼저 바꿔 둔 차는 \"설치 불가\"로 표시하고 반복해서 시도하지 않습니다. 차의 펌웨어가 바뀌면 다시 확인합니다.\n- 업데이트 목록에서 Wireless AutoPlay의 버전 글자가 잘리고 흔들리던 것을 고쳤습니다. 이름 글자 크기도 줄마다 같습니다.\n- 블루투스 연결 끄기 스위치를 설정 › AutoPlay › 폰 연결 관리로 옮기고 이름을 \"카플레이 시 블루투스 연결 끄기\"로 바꿨습니다.\n- Active Ambient: 음악 재생 중의 \"설정 없음\"을 \"음악 반응 없음\"으로 바꿨습니다. 그 칸의 그림과 메뉴 홈 타일에는 고른 \"음악 멈춤\" 동작이 보입니다.\n- Active Ambient: 조명 페이드가 없는 차종에서는 \"선명한 깜빡임 (페이드 끄기)\" 줄이 보이지 않습니다.\n- 확인 창과 네비게이션 펌웨어 안내 창이 다른 알림창과 같은 모양으로 바뀌었습니다.\n- 8인치 화면에서 메뉴 홈과 다른 화면을 오가다 앱이 닫히던 문제를 고쳤습니다.\n- 오류 보고와 하루 사용 횟수에 원인 숫자와 몇 가지 사용 횟수가 더해졌습니다. 이름과 숫자만 보내며, 오류 보고를 끄면 보내지 않습니다.\n",
+     "version": "3.0.6"
+    },
+    "jmk-wifi": {
+     "md": "- 순정 모듈 차에서 카플레이가 연결돼도 메뉴에 '연결 가능'으로 나오던 것을 고치고, 잘못 올라오던 오류 보고를 줄였습니다.\n",
+     "version": "1.6.7"
+    }
+   },
+   "published": "2026-12-01",
+   "seq": 2026120107
+  },
   {
    "packages": {
     "jmk-autoplay-hud": {
@@ -215,6 +233,6 @@ AbmVBXi6jW51Vlfb3YxmX4ZdfQzfvbKtIha402XZjLZuQu+VFKNX/PFVvuB8g/5tN1zUKnsueCNwxKk4
    "seq": 2026112811
   }
  ],
- "rev": 11,
+ "rev": 12,
  "v": 1
 }

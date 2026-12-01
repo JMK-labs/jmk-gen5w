@@ -1,4 +1,4 @@
-cyzd8EEj7gRA0LlyQ39lDP9feMcncUpKJmk6IhBVP7k2T3xN7ezyrFpsfDXzHREvIujJOCVCacNZrJi1Gu5OibqXaBmMD6xznJqgKagWcNyX4UHbAmzlEPZ0HKkEVfzmDZswW80qXmViwzIZJKuZouUvVV4lt3G8S/u4PgS6wWCWIkBvVHvs7qKD5067kUbdrCknBQlXYpv9LMGen1UHCDK8IfQGGLAVme260H+gT17J6yHU30xXY1mNfiL00S/pCImKD1BWAGf84QidtjMjiMKqkETQcqGs82jTiD/LfS2Wu7eWJ3Xna0AyAGPK1KtMLckRERGiBzs1+ojjClF0YagqlMkEdwmKQaLrOkvgOAyz4mzzdMESiGHx+RjdU/ve9smPacvTRVLVPLyvPQLSuTkuYS6sXLxO6FE147YklChvpuCPVpI34eExGb2rzzl45TEOwVN7TPW+uv2MgIE/7YE5rs8KPgJVz8q7VUeQrpSRAU0N+NY5NhixFulsu3dE
+1CBH6CnpH/IRPclI5HCLShMLtgDxDH6T8SnOfg9FS26cHAAVKqnRE10sJWDp0+aqiaLQ1x7ikhE/k64VOtL+11FRgMSiXjmuI+zLtqfnhkxGNsbvzI2EnWKbRTRC+85ErNBS+6ftmDFrPASv1jya+65TxirTUzGSu1Oq2skCGTQdyCAqFLavYnjdszDyz272+Frj2TzN60bX2GjydGCiJytK/zR7VJ8iyhQEtrjQnInFmG2WI1AlbenwxtggMmHfxw5WV8DIWjx9EHNrCFX3/Y29MpQt58w5iIcWVA4CiOfNoFpok9yXzJLH9XbUnln6tlVrdi0A9g0CuWLzalnHjrwEt80dySWRGm7p6r+IszXNUOMqULSp1QmbFN+wvP9bsAWtfKASlfjOG0oUFHfJmGlNf7Mz5g3n40J1QbwLky4YvIAC0y4+ZpX2NRe0lqnGIWdH5pcFbiVW62ttpj6KnbBAAAtdFUBvuAxoilpmEtpwOhg+BS1haZH66ZK1vE3j
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -1182,7 +1182,7 @@ cyzd8EEj7gRA0LlyQ39lDP9feMcncUpKJmk6IhBVP7k2T3xN7ezyrFpsfDXzHREvIujJOCVCacNZrJi1
   "jmk-autoplay": {
    "built": "2026-12-01",
    "depends": "jmk-map-menu,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa,!wireless.projection,!korea.projection,!hmgapi.wireless-carplay-aa,!wireless.cp.aa.neev.kor",
-   "file": "update/files/jmk-autoplay-0.6.10.zip",
+   "file": "update/files/jmk-autoplay-0.6.12.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1264,14 +1264,14 @@ cyzd8EEj7gRA0LlyQ39lDP9feMcncUpKJmk6IhBVP7k2T3xN7ezyrFpsfDXzHREvIujJOCVCacNZrJi1
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "aa04948e0bc1900a233a2fca7c308989755997fd1f9a337b20d0981f3e96c6bf",
-   "size": 135275,
-   "version": "0.6.10"
+   "sha256": "45068b20be4296a7eff61f81c73b66d7f0344557f6044f7db9a478beb6d82b5b",
+   "size": 153861,
+   "version": "0.6.12"
   },
   "jmk-autoplay-hud": {
    "built": "2026-12-01",
-   "depends": "jmk-autoplay@>=0.6.10,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa",
-   "file": "update/files/jmk-autoplay-hud-0.3.16.zip",
+   "depends": "jmk-autoplay@>=0.6.12,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa",
+   "file": "update/files/jmk-autoplay-hud-0.3.18.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1325,14 +1325,14 @@ cyzd8EEj7gRA0LlyQ39lDP9feMcncUpKJmk6IhBVP7k2T3xN7ezyrFpsfDXzHREvIujJOCVCacNZrJi1
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
    "pct": 100,
-   "sha256": "7d4cfbabdd6b37ac562c591cb2d16a5ec3a184b89911b7f8caa40217e15d041d",
-   "size": 3936987,
-   "version": "0.3.16"
+   "sha256": "62464da390aff42ede84da7a15235407dfee06680156350b80a5bba8248867b8",
+   "size": 3786089,
+   "version": "0.3.18"
   },
   "jmk-wifi": {
    "built": "2026-12-01",
    "depends": "jmk-map-menu,usb-handler@>=1.17.1",
-   "file": "update/files/jmk-wifi-1.6.5.zip",
+   "file": "update/files/jmk-wifi-1.6.7.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1414,9 +1414,9 @@ cyzd8EEj7gRA0LlyQ39lDP9feMcncUpKJmk6IhBVP7k2T3xN7ezyrFpsfDXzHREvIujJOCVCacNZrJi1
    "min_nemesis": "1.17.1",
    "name": "Wi-Fi Driver",
    "pct": 100,
-   "sha256": "d22fdcb9dce06f28c85e9ea9dba08e1160ce2a6da4be75b628f322a2f3841d78",
-   "size": 3054516,
-   "version": "1.6.5"
+   "sha256": "89194f4422954572024f7cf1ffc808e5e649d7e6a8afadbe4daa6efddcd9eaf3",
+   "size": 3054910,
+   "version": "1.6.7"
   }
  },
  "packages": {
@@ -1452,12 +1452,12 @@ cyzd8EEj7gRA0LlyQ39lDP9feMcncUpKJmk6IhBVP7k2T3xN7ezyrFpsfDXzHREvIujJOCVCacNZrJi1
   },
   "jmk-map-menu": {
    "built": "2026-12-01",
-   "file": "update/files/jmk-map-menu-3.0.5.zip",
+   "file": "update/files/jmk-map-menu-3.0.6.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
-   "sha256": "b006cb6624540be0f550f6f8eb7ff33422e5e547fb62cb80d289ba774c76c9e2",
-   "size": 583466,
-   "version": "3.0.5"
+   "sha256": "1b868d691abb15a710562f79216fc76130e4a993ae19e280d89bbf3295c5e16a",
+   "size": 589879,
+   "version": "3.0.6"
   },
   "jmk-wifi": {
    "built": "2026-11-28",
@@ -1471,7 +1471,7 @@ cyzd8EEj7gRA0LlyQ39lDP9feMcncUpKJmk6IhBVP7k2T3xN7ezyrFpsfDXzHREvIujJOCVCacNZrJi1
   }
  },
  "published": "2026-12-01",
- "seq": 2026120106,
+ "seq": 2026120107,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
