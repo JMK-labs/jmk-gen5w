@@ -1470,7 +1470,7 @@
   }
  },
  "published": "2026-12-01",
- "seq": 2026120111,
+ "seq": 2026120112,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
@@ -1484,14 +1484,14 @@
    "codes": [
     "0396b46ea6da01381beb6905f3918d1f"
    ],
-   "file": "update/files/jmk-map-menu-3.0.9.zip",
+   "file": "update/files/jmk-map-menu-3.0.9.1.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
    "pct": 0,
    "required": false,
-   "sha256": "c11ae34e0f75f107f8e259b503a49be93c1a85b5cc51c898e367e2de6a0d4e01",
-   "size": 591901,
-   "version": "3.0.9"
+   "sha256": "1cd30f17cac45aadd0600b7f9f7e1e10f8ee1fb5378c22f1b12cbd5cee037c99",
+   "size": 592036,
+   "version": "3.0.9.1"
   }
  },
  "supporter_grant_hashes": {
