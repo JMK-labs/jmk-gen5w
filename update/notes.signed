@@ -1,7 +1,29 @@
-hqQvPE0SpMixN0B1PBitps1PA2PLHmdLzlXevE5eC2g4UwvoHi9LD8arw8b42fFZOhP/9YBaShx7QfkFMCkBB29e8yNr+ntP6wjGiO3JoanOozgoDjcTUSdh6+ghKKNqPxImkAYZ8k+BDwHB141W90REJFhT3ukB8MJ3yyMLr3ps3Jh/CRXzGSVGo1oG9JKo7hoqQ/fjRZxV0VcgQTZe29CcOHLhEDSUThpgfPGFJsjddKhum/erjQ+gZYcHzZd5V8Zy2OstGec42wQquoOrwnKpMm2Ilno7IB2VczQru8cY6d5+DIhqer7jwUu7LCWVbR8DRqXetSaxMPUfWffkZcO1hiTTdnHEvLyPueCRd8VM6fqs+xeAKHApcMMgveF21QfnpFaplP9j/5wVugLsxXjQMZzxAhGmSP9sicy13h4rqgDpsRbNXxcz4s7risf0myhKwfc9JkOQYntYAXr4a8hsWL/FJpAVvv/ZRT5ErmJ4fwjPXHoHxM7on6bQsOyz
+OXok+J389HLcZnjCfkx+FdkTWKeFFr5lK525TixFDyWFqlWuOFUkI8AMN5MP6m/F86wNpR05s9EppDK3dyYdy3zo+vW61wBS6aiPBuqID+Pet3k+OT1rPktelCGuqslMq6L04MFSmTePdE9D8Eh6EEmONd36qpj5rhcBCplHvAiLbzWTEd61+osFbeqOxiUtEyxRubELvXa5pEmfYlo0iXceACEXUeYOdbD+l2wyNJfAM4i56QidqfqdiczA7xZMIy8KEANUJK88EH9m4pb2DHNtkJrGGqH4iNsDSRgo4ioBYiH4IzIdK/bDxig+htKBU6+VfiXbKkbXAJwAsFOtXWN5yDYxk6RXiz6Jc9VijEkjL7Vym1Bh6bC1Lk6AahVKM+YObSQmCTKz7j02Pz5OZEVP/5ZbpJMAyzgGhlGBuRQUB8hFyA9BIKZyTiSOjUUi0SggKWR/OGcCcgsqI7RNJFpH6DBahWXg48ClZO6d7IiPIi7zaeJgbl1lJ4bWFK5O
 {
- "built": "2026-11-30T19:38:22Z",
+ "built": "2026-12-01T03:51:57Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-ambient-sound": {
+     "md": "- 순정 '주행 모드별' 앰비언트가 켜져 있어도 색이 바뀌도록 고쳤습니다. 페이드를 지원하지 않는 차에서는 페이드 옵션을 숨깁니다.\n",
+     "version": "2.7.7"
+    },
+    "jmk-autoplay": {
+     "md": "- 무선 연결 문제와 이전 버전 정리 문제의 원인을 찾기 위한 기록을 추가했습니다. 동작은 바뀌지 않습니다.\n",
+     "version": "0.6.10"
+    },
+    "jmk-autoplay-hud": {
+     "md": "- 길안내 기록을 정리했습니다. 화면은 달라지지 않습니다.\n",
+     "version": "0.3.12"
+    },
+    "jmk-wifi": {
+     "md": "- 핫스팟 상태가 바뀐 시각을 기록해, 무선 연결이 끊긴 원인을 더 정확히 찾을 수 있게 했습니다.\n",
+     "version": "1.6.5"
+    }
+   },
+   "published": "2026-12-01",
+   "seq": 2026120105
+  },
   {
    "packages": {
     "jmk-ambient-sound": {
@@ -183,6 +205,6 @@ hqQvPE0SpMixN0B1PBitps1PA2PLHmdLzlXevE5eC2g4UwvoHi9LD8arw8b42fFZOhP/9YBaShx7QfkF
    "seq": 2026112811
   }
  ],
- "rev": 9,
+ "rev": 10,
  "v": 1
 }

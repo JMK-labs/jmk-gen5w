@@ -1,4 +1,4 @@
-eNkKaY7rrNaGPuRFE3ANzCwL6WkVCIVEO6GIswH1JkqkLBQVf0sEvHX/C0y/KBUkTBftaSYnlPrSyA+EvGjv/4aHqRD4HSwGGMHF8oSzUWJf4Mgh9SoWaNVNTPJ/MiJ7XhoutfIImcgc4EYos1w+GtJLxT5b5P9YqV5v3p+XySPmFjVl2MSaZCFnpQ9xVL7JpLIoUpiiMsp7LCW3k/zSFAHQrptNIbMImSCQpafxq53ZdlW2mAcsEB4kjqa4+tAxxSmzs3uKqJYHC6za/+8d1r81e4iqDhXNboF6i4248+ru0vevLxSyG7cYrCdUp5b5H3cvWpsnuJWs6iWpG5K5aUbu6x0sS8Azk7agMgO6Wn8vTHsTFAYxUUFJUDPvUwx+M31w4eGPIWm3T9fEQWBXhpGYfhxbARWyiJtFbQxrs2i1uH5cH+m9JqIGz74nh6M0+cBoFoZcwdqAw7+ayXIUGFaRvxvVEhn/pAyNM6gC35e6lw/sGDhuxLRzWwICosYB
+t/Y0B4QmVYbEe42UaWrG/vU55RCeXjn0uOLf/o6pTroYpeDIez5r2VL+6Vg6rIdP2+IHsKSejTRIBQ8OmLAdSDzzKLJUUN+OZgq81+b0txL82y3x/mrctq80EReQcnuUIjlcisn00ORhji065n2Z/B9i6ujq5HMaAzQVImf4V44feNcLgqkwTUFRpy8eCY894GL9LQMdvfiYHJ9simjpgBcZXD1MhuCKqfuZ3peT/65Bq2nViHR2PfNCuYiyfN2A2BBkyjDRImdo01wQWpIGaZnRLyu1Nz/JylriOzM4LXzXaXe7zym/EnYvLCvrVHOVDKZPonjcC3lsgpQnFwod5QfkbcePEuwUwOUMNCjJ+z8qyczNL/3RPQ3YR4BuxkUqhi+yM2LeUs0dwSb7RVm3KmmUZ99txLb9AJ1hCXsuii4jy1LFz5dKR6QJQiozK93gzCZXv9YrtdvopaJXQss15eM0EQ+qWM1yga7CCoLTgTb8S/sZSeZAszd5b6H7iHAn
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -33,6 +33,11 @@ eNkKaY7rrNaGPuRFE3ANzCwL6WkVCIVEO6GIswH1JkqkLBQVf0sEvHX/C0y/KBUkTBftaSYnlPrSyA+E
    "consent"
   ],
   "AX1EV.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "AX1EV.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
@@ -613,6 +618,10 @@ eNkKaY7rrNaGPuRFE3ANzCwL6WkVCIVEO6GIswH1JkqkLBQVf0sEvHX/C0y/KBUkTBftaSYnlPrSyA+E
    "camp",
    "consent"
   ],
+  "NEEV.KOR.0000.V035.001.250305": [
+   "camp",
+   "consent"
+  ],
   "NEEV.KOR.0000.V037.001.260319": [
    "ambient",
    "camp",
@@ -1083,7 +1092,8 @@ eNkKaY7rrNaGPuRFE3ANzCwL6WkVCIVEO6GIswH1JkqkLBQVf0sEvHX/C0y/KBUkTBftaSYnlPrSyA+E
  "lp3_staged_packages": {
   "jmk-ambient-sound": {
    "built": "2026-12-01",
-   "file": "update/files/jmk-ambient-sound-2.7.6.zip",
+   "depends": "jmk-map-menu,usb-handler@>=1.17.1",
+   "file": "update/files/jmk-ambient-sound-2.7.7.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1165,13 +1175,14 @@ eNkKaY7rrNaGPuRFE3ANzCwL6WkVCIVEO6GIswH1JkqkLBQVf0sEvHX/C0y/KBUkTBftaSYnlPrSyA+E
    "min_nemesis": "1.17.1",
    "name": "Active Ambient",
    "pct": 100,
-   "sha256": "f9c15aa23c823a443dea4a80206e3486fcb92fbdca47c6a759c2c44a0483b001",
-   "size": 178513,
-   "version": "2.7.6"
+   "sha256": "7490f37133ebe332bef80081e24fdc8965bc5d9014d9ab0e1bf4dd7bd4121b1d",
+   "size": 180960,
+   "version": "2.7.7"
   },
   "jmk-autoplay": {
    "built": "2026-12-01",
-   "file": "update/files/jmk-autoplay-0.6.7.zip",
+   "depends": "jmk-map-menu,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa,!wireless.projection,!korea.projection,!hmgapi.wireless-carplay-aa,!wireless.cp.aa.neev.kor",
+   "file": "update/files/jmk-autoplay-0.6.10.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1253,13 +1264,14 @@ eNkKaY7rrNaGPuRFE3ANzCwL6WkVCIVEO6GIswH1JkqkLBQVf0sEvHX/C0y/KBUkTBftaSYnlPrSyA+E
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "4f0e082ee6aedb2db8b61e698769f1f917de99fd557ff6729e52fb9bdd7e89d2",
-   "size": 132150,
-   "version": "0.6.7"
+   "sha256": "aa04948e0bc1900a233a2fca7c308989755997fd1f9a337b20d0981f3e96c6bf",
+   "size": 135275,
+   "version": "0.6.10"
   },
   "jmk-autoplay-hud": {
    "built": "2026-12-01",
-   "file": "update/files/jmk-autoplay-hud-0.3.11.zip",
+   "depends": "jmk-autoplay@>=0.5.0,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa",
+   "file": "update/files/jmk-autoplay-hud-0.3.12.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1313,13 +1325,14 @@ eNkKaY7rrNaGPuRFE3ANzCwL6WkVCIVEO6GIswH1JkqkLBQVf0sEvHX/C0y/KBUkTBftaSYnlPrSyA+E
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
    "pct": 100,
-   "sha256": "481dc785f4438d3ea11e104a4a075223316978bb11964b9cfcdfee1ae7daf68a",
-   "size": 8350662,
-   "version": "0.3.11"
+   "sha256": "84916b772423bc22942b3f91e91ea919c0bb1880af96e9b350affb87729a53fe",
+   "size": 8353320,
+   "version": "0.3.12"
   },
   "jmk-wifi": {
    "built": "2026-12-01",
-   "file": "update/files/jmk-wifi-1.6.4.zip",
+   "depends": "jmk-map-menu,usb-handler@>=1.17.1",
+   "file": "update/files/jmk-wifi-1.6.5.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1401,14 +1414,15 @@ eNkKaY7rrNaGPuRFE3ANzCwL6WkVCIVEO6GIswH1JkqkLBQVf0sEvHX/C0y/KBUkTBftaSYnlPrSyA+E
    "min_nemesis": "1.17.1",
    "name": "Wi-Fi Driver",
    "pct": 100,
-   "sha256": "d9c8b290949587fc4b245c94714de3a8e3c236cf5fb34acd002dd3c17b6d532f",
-   "size": 3054191,
-   "version": "1.6.4"
+   "sha256": "d22fdcb9dce06f28c85e9ea9dba08e1160ce2a6da4be75b628f322a2f3841d78",
+   "size": 3054516,
+   "version": "1.6.5"
   }
  },
  "packages": {
   "jmk-ambient-sound": {
    "built": "2026-11-28",
+   "depends": "jmk-map-menu",
    "file": "update/files/jmk-ambient-sound-2.6.3.zip",
    "icon": "🎵",
    "name": "Active Ambient",
@@ -1418,6 +1432,7 @@ eNkKaY7rrNaGPuRFE3ANzCwL6WkVCIVEO6GIswH1JkqkLBQVf0sEvHX/C0y/KBUkTBftaSYnlPrSyA+E
   },
   "jmk-autoplay": {
    "built": "2026-11-28",
+   "depends": "jmk-map-menu",
    "file": "update/files/jmk-autoplay-0.4.4.zip",
    "icon": "🚗",
    "name": "Wireless AutoPlay",
@@ -1427,6 +1442,7 @@ eNkKaY7rrNaGPuRFE3ANzCwL6WkVCIVEO6GIswH1JkqkLBQVf0sEvHX/C0y/KBUkTBftaSYnlPrSyA+E
   },
   "jmk-autoplay-hud": {
    "built": "2026-11-17",
+   "depends": "jmk-autoplay,!danpung,!enhanced.projection,!wireless.carplay.aa",
    "file": "update/files/jmk-autoplay-hud-0.2.6.zip",
    "icon": "🧭",
    "name": "HUD · 계기판 길안내",
@@ -1445,6 +1461,7 @@ eNkKaY7rrNaGPuRFE3ANzCwL6WkVCIVEO6GIswH1JkqkLBQVf0sEvHX/C0y/KBUkTBftaSYnlPrSyA+E
   },
   "jmk-wifi": {
    "built": "2026-11-28",
+   "depends": "jmk-map-menu",
    "file": "update/files/jmk-wifi-1.5.6.zip",
    "icon": "📶",
    "name": "Wi-Fi Driver",
@@ -1454,7 +1471,7 @@ eNkKaY7rrNaGPuRFE3ANzCwL6WkVCIVEO6GIswH1JkqkLBQVf0sEvHX/C0y/KBUkTBftaSYnlPrSyA+E
   }
  },
  "published": "2026-12-01",
- "seq": 2026120104,
+ "seq": 2026120105,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
