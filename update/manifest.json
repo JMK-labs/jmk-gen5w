@@ -1334,9 +1334,9 @@
    "version": "0.3.18"
   },
   "jmk-wifi": {
-   "built": "2026-12-01",
-   "depends": "jmk-map-menu,usb-handler@>=1.17.1",
-   "file": "update/files/jmk-wifi-1.6.7.zip",
+   "built": "2026-12-02",
+   "depends": "jmk-map-menu,usb-handler@>=1.17.1,!jmk-autoplay@<=0.6.13",
+   "file": "update/files/jmk-wifi-1.7.0.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1418,9 +1418,9 @@
    "min_nemesis": "1.17.1",
    "name": "Wi-Fi Driver",
    "pct": 100,
-   "sha256": "89194f4422954572024f7cf1ffc808e5e649d7e6a8afadbe4daa6efddcd9eaf3",
-   "size": 3054910,
-   "version": "1.6.7"
+   "sha256": "088e219c5bcac5c7d75cf94d05aca0952629791ebb414a3933028d98d051a685",
+   "size": 3049315,
+   "version": "1.7.0"
   }
  },
  "packages": {
@@ -1475,7 +1475,7 @@
   }
  },
  "published": "2026-12-02",
- "seq": 2026120201,
+ "seq": 2026120202,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",

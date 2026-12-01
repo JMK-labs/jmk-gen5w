@@ -1,4 +1,4 @@
-PGg/NSWgEtQSeSdMoIDhyS8Ic6F5eNBhgyko8O7xI9TjgfCxlUN8AYe5cO+ZIt1icTvshxywr5ZGFi+915HrAwgtaK39HV+XDNCQMS6OUKYksWVpQDXfyHS6zDhylN4jFukVyi5svOChXOMN4XgKSVpGKoRDUMo40NcX3Hi6bSSK1P7tYQSdbzcRMJBk/mTO8H3NB/KVUNUyhzTe0tBtsyRQiWpIQVqr5bRR7FHwgsywVH2Q0fxG6m+bMh7GMl589kECjSXBG+vUdV1gyD4nQWWRg4vCJbYPh1FPyWj0ZbBGwpnTCn0KcGqYu+uJQNok3vF2YegILicU8Y1+OYjIKlp+B1Zb1qQIrmv1hNrGaFPtAOE/LEx69E4L+IMb3qZSmuwkGEyPeNAb74tLqADHoN/THu8YK/5dqPjpJ5Q73Xh7dM952zFNlXpUTo1i1bcc5DZmlrXg0cmVyoP7XwxQqlKzxcQ9W5C+6+Oxrpb8rXO3ES0EujXMa1DlhHxAGQtA
+3fpnGW3mtczlYrBRkOlfG74NfoZDt0Yl9MA7vKXjbTtdEVZ5lwuOGMQpn80RlCn9NSvp30A8c7FVcevHMBRuOIhmQiO2cu47elXQuf5qY0EswDIl5jo8hMlzLVf8HWH3XQCsk6pTJxktI2JcAAMqUvW/fpkWcIm7OS2jzKLPGfLGURU9WmcG1NzR6dgmfAWBQ0ktb1olFeZYYRT0ZfW6BU7HgBqpl/ZztGybvaF4rp6tV33pAjmvJcWi0Hsve1q2ugHdLfuyhw33qqT9z+f7MDy54fWUoGdIndTjpkJVmYPDGh4GS8/UG8j3+jlzB7q2Y6n1TeAou0ap1U8FV5tC4PheWIfmiYpEFp3W8MMT5aYsL0uGZCEETUkMQrIY8rEZX2zBPUaRSxuRkJi8KlbJicihgo++kCUORgLi06zipDrY2m3c07yzyIZ++iF9GWY0xlA+pILx6eFmvasUU/fpz7las7WayOVNNYgoRJ+Il8ZHPWwPAAlqL5baQgzB2qxa
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -1335,9 +1335,9 @@ PGg/NSWgEtQSeSdMoIDhyS8Ic6F5eNBhgyko8O7xI9TjgfCxlUN8AYe5cO+ZIt1icTvshxywr5ZGFi+9
    "version": "0.3.18"
   },
   "jmk-wifi": {
-   "built": "2026-12-01",
-   "depends": "jmk-map-menu,usb-handler@>=1.17.1",
-   "file": "update/files/jmk-wifi-1.6.7.zip",
+   "built": "2026-12-02",
+   "depends": "jmk-map-menu,usb-handler@>=1.17.1,!jmk-autoplay@<=0.6.13",
+   "file": "update/files/jmk-wifi-1.7.0.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1419,9 +1419,9 @@ PGg/NSWgEtQSeSdMoIDhyS8Ic6F5eNBhgyko8O7xI9TjgfCxlUN8AYe5cO+ZIt1icTvshxywr5ZGFi+9
    "min_nemesis": "1.17.1",
    "name": "Wi-Fi Driver",
    "pct": 100,
-   "sha256": "89194f4422954572024f7cf1ffc808e5e649d7e6a8afadbe4daa6efddcd9eaf3",
-   "size": 3054910,
-   "version": "1.6.7"
+   "sha256": "088e219c5bcac5c7d75cf94d05aca0952629791ebb414a3933028d98d051a685",
+   "size": 3049315,
+   "version": "1.7.0"
   }
  },
  "packages": {
@@ -1476,7 +1476,7 @@ PGg/NSWgEtQSeSdMoIDhyS8Ic6F5eNBhgyko8O7xI9TjgfCxlUN8AYe5cO+ZIt1icTvshxywr5ZGFi+9
   }
  },
  "published": "2026-12-02",
- "seq": 2026120201,
+ "seq": 2026120202,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
