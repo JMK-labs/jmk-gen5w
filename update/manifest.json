@@ -1516,7 +1516,7 @@
   "jmk-autoplay": {
    "built": "2026-12-02",
    "depends": "jmk-map-menu,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa,!wireless.projection,!korea.projection,!hmgapi.wireless-carplay-aa,!wireless.cp.aa.neev.kor",
-   "file": "update/files/jmk-autoplay-0.6.15.zip",
+   "file": "update/files/jmk-autoplay-0.6.16.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1598,9 +1598,9 @@
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "b7f27de8f4efdb231fd0efdc6fbc7190bb71168ff9ecfd9f568c9d84fcd0bf8d",
-   "size": 162232,
-   "version": "0.6.15"
+   "sha256": "7a51a6b5d23fb7f4171fca6fd808fcf83a6f29d44fc29f3da6d9047fde51f21c",
+   "size": 163978,
+   "version": "0.6.16"
   },
   "jmk-autoplay-hud": {
    "built": "2026-12-02",
@@ -1805,7 +1805,7 @@
   }
  },
  "published": "2026-12-02",
- "seq": 2026120205,
+ "seq": 2026120206,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
@@ -3390,6 +3390,10 @@
   "d0911a281b968becb7ec0a60ce1227bf": [
    "cp",
    "pa"
+  ],
+  "d0cbb18554abbfe00b0276d828c5d9f1": [
+   "ap",
+   "wp"
   ],
   "d1de2929d1874513f6d67012d9c0d263": [
    "pa"

@@ -1,7 +1,17 @@
-XF91GCbnQUeXkJ8RCJk9ydYGISH4h7SYBHtd7fOL8e+Uhcu7mDQWFndsWN5GtXaFO+A414YnXhQJ2ZX/2XXHSbrYwz5kfo3BK5BGnO5Fgdgeo78B719Wnw6qsF8AbeV6I2yXgfMu7itzNdhTqe0G3O8KpyUahknV86M9ywQyTlHE4ZGc4jbCeA/TVlHzsvZXTNjBnKIbfotWGOmR9yaefMql4ZnJfxriQm9NyUkUdgD/1JDjKG0VKWAZXwShulXKKPLbwvJby/yhg1FxpQLEc6eWZqvENORvx+XOOH2bBlrJfp3cASNF/f+p4NO2VIniDBDPQpAJGxvjmY5siiWt4/OyZUwI12zeOjd8fQ7qxri9LNV21m075e2WWQJ/oqInZluBcCOziTEN8pFMmh+rHl69TBrj6kUUgvci78t13q+7vkhxjNVuyEJpyTai0874j8fQ9X99trZysgDXQZ2eChulA7etOKLb4Yef5eb8z2wds93rrFtnVsl2VtraMRBx
+K3aY/tnEh+GwJVmw1zKj1YjSLbgqm+g8G6oSuwKF2R8tlb2O+QQ7VeSiIsMhCRb9T1X1NShwnZmqUOCucyn3hsVIjjAtFuT7FKp06F5cr8dARe/iHXUo/+/yAb5ZQG4sD+IiL6AtJPBRVu0enyCKPtwnQkKsd0K9YZvVw7Qr6QOsVAwZyTU/N3yilw86OJCl0mDXwHiYKccG6thMojE9XiFvB9vmdl6MEQrtQiDZSfj2gKMPpUDfhhVdICsT5DxOPNVz7zill6d8nnIp2bqk9+e/orrFtGqX9vUFttv4RXWsvXSxS52G2JFJF0iT3vmz5T6lexfvouXKbT5PWueCAHfbj6408PznSf6v/N6GzF6OOH43ier3pjzj9582phNGbksdjdTbecSGl6m3tZsS+lFLVWU4a8McaV7SMx1NFmRV3w+JwZrea17R78IpTu58Be1Qia83MfYIuw0522w1fVFUqWCamMETsL0LfY/x1qkNwhJgxZimNt1jUpjGY37r
 {
- "built": "2026-12-02T01:45:11Z",
+ "built": "2026-12-02T02:44:41Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-autoplay": {
+     "md": "- 설정 › AutoPlay의 '핫스팟이 다시 켜지면 폰 자동 다시 연결'이 이제 시동 때도 적용됩니다. 켜 두면 시동 뒤 블루투스만 연결되고 안드로이드 오토가 켜지지 않던 경우가 줄어듭니다. 차의 순정 연결이 폰을 놓치면 AutoPlay가 한 번 더 연결을 시도합니다.\n- 끄면 이 시도를 하지 않고 차의 순정 연결 방식대로 동작합니다.\n",
+     "version": "0.6.16"
+    }
+   },
+   "published": "2026-12-02",
+   "seq": 2026120206
+  },
   {
    "packages": {
     "jmk-map-menu": {
@@ -281,6 +291,6 @@ XF91GCbnQUeXkJ8RCJk9ydYGISH4h7SYBHtd7fOL8e+Uhcu7mDQWFndsWN5GtXaFO+A414YnXhQJ2ZX/
    "seq": 2026112811
   }
  ],
- "rev": 16,
+ "rev": 17,
  "v": 1
 }

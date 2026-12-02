@@ -1,4 +1,4 @@
-DUSthpr7RqJn33/kF1OCfd9SWYvaGIUIGocGZHrWSYEbTAjmBTyot/jdo/6mcu8MRC/jR0bMwASgY+uwnXNrSMYcNNM1XxD5gYMxToWHYfkS07e2EkG7ZKzu7+9NOrGywegG1aKKzEeuwywzTnqSUDEGrakuZ5UqHsZ2zO7lF/NrQZ1RJQ7CQNrGKnDPStfF+8w9fF7w/DQEzaG0q0m0oopY3RvjhpVwX3Bkt9HME9qTpYC26CHHflg5m2w021a+xbclokTbclF9d3KMYOywkaYYRLSjYGQ9up0SMqVfGQsKEwIlBLl812T2aZ4mnYV6HR4hlesDtNJFYFlrWYtLuUBPEXZavBT9nQUsmSqe2J+waDBz7+XANoALHNXipgHkbiVS0uTG2L8pTkP6bKkwKbrjeiNDqWnHDFRB0TVnFoz4qukQVodvCAvGPk+cnGkXCrzdwBdyFOF9mOxMulmUi0FFZAN5ytnySoP17KUPrqbNQU/PPbz+aCQ0oTiDdrid
+iAamGUk+QIJOR6baKjC2ZRDpJULwr6m3NNuMlJ1CiTLuR9ujC0m9gT7SL/mRTP+ij45jwfS4JgGtPDflCNafbAXKDQ/DCag9JkdXRYFBx/U2qb3ROe76alEqIf3BuDj+QJKxQ9GUXczeTZmxA61cpUgpZXt95cHXBK8L+JqwwIuJGph9ny7qPfcylE433ATze9rqD1BfKlb3Lrb3B2wcz2Mg4gwoKYclWaQxH8bERIHnBLQEq13pqkjSuOuzxm9B8j5ev6V3PGd3+Jm6BdDAfwbe1Iw8ATY45t8gUGktOhPoHLGsOcVxzLAEiAXlDKuriB8r5evekSno7io/0HSTqvJuMmQfZBc4YRCI59959MyVQAw8xANCauQINpu9vqX6Kk1rDso1Imm/k5NAmaysQrl6tOrjLRcwHaaz8k7moRMe8GK9sHhXx0joXO/wi8EAxxYjrqCdoIrvxCgmvNFlKo6cybP2E/StzWgBsuqbzCrIwmD18O95I0DV7TfZroG4
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -1517,7 +1517,7 @@ DUSthpr7RqJn33/kF1OCfd9SWYvaGIUIGocGZHrWSYEbTAjmBTyot/jdo/6mcu8MRC/jR0bMwASgY+uw
   "jmk-autoplay": {
    "built": "2026-12-02",
    "depends": "jmk-map-menu,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa,!wireless.projection,!korea.projection,!hmgapi.wireless-carplay-aa,!wireless.cp.aa.neev.kor",
-   "file": "update/files/jmk-autoplay-0.6.15.zip",
+   "file": "update/files/jmk-autoplay-0.6.16.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1599,9 +1599,9 @@ DUSthpr7RqJn33/kF1OCfd9SWYvaGIUIGocGZHrWSYEbTAjmBTyot/jdo/6mcu8MRC/jR0bMwASgY+uw
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "b7f27de8f4efdb231fd0efdc6fbc7190bb71168ff9ecfd9f568c9d84fcd0bf8d",
-   "size": 162232,
-   "version": "0.6.15"
+   "sha256": "7a51a6b5d23fb7f4171fca6fd808fcf83a6f29d44fc29f3da6d9047fde51f21c",
+   "size": 163978,
+   "version": "0.6.16"
   },
   "jmk-autoplay-hud": {
    "built": "2026-12-02",
@@ -1806,7 +1806,7 @@ DUSthpr7RqJn33/kF1OCfd9SWYvaGIUIGocGZHrWSYEbTAjmBTyot/jdo/6mcu8MRC/jR0bMwASgY+uw
   }
  },
  "published": "2026-12-02",
- "seq": 2026120205,
+ "seq": 2026120206,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
@@ -3391,6 +3391,10 @@ DUSthpr7RqJn33/kF1OCfd9SWYvaGIUIGocGZHrWSYEbTAjmBTyot/jdo/6mcu8MRC/jR0bMwASgY+uw
   "d0911a281b968becb7ec0a60ce1227bf": [
    "cp",
    "pa"
+  ],
+  "d0cbb18554abbfe00b0276d828c5d9f1": [
+   "ap",
+   "wp"
   ],
   "d1de2929d1874513f6d67012d9c0d263": [
    "pa"
