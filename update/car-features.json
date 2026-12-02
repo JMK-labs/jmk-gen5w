@@ -476,7 +476,8 @@
  "CVEV.KOR.0000.V038.001.260604": [
   "consent",
   "ambient",
-  "camp"
+  "camp",
+  "lab"
  ],
  "SP2.KOR.0000.V039.001.260902": [
   "consent",
@@ -916,5 +917,176 @@
   "consent",
   "ambient",
   "camp"
+ ],
+ "AEPEPHEV.KOR.0000.V039.*": [
+  "park"
+ ],
+ "AX1.KOR.0000.V039.*": [
+  "park"
+ ],
+ "AX1EV.KOR.0000.V039.*": [
+  "park"
+ ],
+ "AX1EV.KOR.0000.V040.*": [
+  "park"
+ ],
+ "CEEV.KOR.0000.V039.*": [
+  "park"
+ ],
+ "CKPE.KOR.0000.V039.*": [
+  "park"
+ ],
+ "CKPE22.KOR.0000.V039.*": [
+  "park"
+ ],
+ "CN7.KOR.0000.V039.*": [
+  "park"
+ ],
+ "CN7HEVPE.KOR.0000.V039.*": [
+  "park"
+ ],
+ "CN7N.KOR.0000.V039.*": [
+  "park"
+ ],
+ "CN7NPE.KOR.0000.V039.*": [
+  "park"
+ ],
+ "CN7NPE.KOR.0000.V040.*": [
+  "park"
+ ],
+ "CN7PE.KOR.0000.V039.*": [
+  "park"
+ ],
+ "CVEV.KOR.0000.V039.*": [
+  "park"
+ ],
+ "CVEV.KOR.0000.V040.*": [
+  "park"
+ ],
+ "DEEVPBV.KOR.0000.V039.*": [
+  "park"
+ ],
+ "DL3.KOR.0000.V039.*": [
+  "park"
+ ],
+ "DL322.KOR.0000.V039.*": [
+  "park"
+ ],
+ "DL3HEV.KOR.0000.V039.*": [
+  "park"
+ ],
+ "DL3HEV22.KOR.0000.V039.*": [
+  "park"
+ ],
+ "DN8.KOR.0000.V039.*": [
+  "park"
+ ],
+ "DN822.KOR.0000.V039.*": [
+  "park"
+ ],
+ "DN8HEV.KOR.0000.V039.*": [
+  "park"
+ ],
+ "GL3.KOR.0000.V039.*": [
+  "park"
+ ],
+ "GL3HEV.KOR.0000.V039.*": [
+  "park"
+ ],
+ "HM22.KOR.0000.V039.*": [
+  "park"
+ ],
+ "HREV24.KOR.0000.V039.*": [
+  "park"
+ ],
+ "IGPE.KOR.0000.V039.*": [
+  "park"
+ ],
+ "IGPE21.KOR.0000.V039.*": [
+  "park"
+ ],
+ "IGPE21HEV.KOR.0000.V039.*": [
+  "park"
+ ],
+ "IGPEHEV.KOR.0000.V039.*": [
+  "park"
+ ],
+ "IKPE2.KOR.0000.V040.*": [
+  "park"
+ ],
+ "JAPE2.KOR.0000.V040.*": [
+  "park"
+ ],
+ "KA4.KOR.0000.V039.*": [
+  "park"
+ ],
+ "KA422.KOR.0000.V039.*": [
+  "park"
+ ],
+ "LX2.KOR.0000.V039.*": [
+  "park"
+ ],
+ "LX2PE.KOR.0000.V039.*": [
+  "park"
+ ],
+ "MQ422.KOR.0000.V039.*": [
+  "park"
+ ],
+ "MQ422HEV.KOR.0000.V039.*": [
+  "park"
+ ],
+ "MQ4HEV.KOR.0000.V035.*": [
+  "park"
+ ],
+ "MQ4HEV.KOR.0000.V039.*": [
+  "park"
+ ],
+ "NQ5HEV.KOR.0000.V039.*": [
+  "park"
+ ],
+ "NX4.KOR.0000.V039.*": [
+  "park"
+ ],
+ "NX4HEV.KOR.0000.V039.*": [
+  "park"
+ ],
+ "QX23.KOR.0000.V039.*": [
+  "park"
+ ],
+ "SG225HEV.KOR.0000.V039.*": [
+  "park"
+ ],
+ "SG2EV.KOR.0000.V039.*": [
+  "park"
+ ],
+ "SG2HEV.KOR.0000.V039.*": [
+  "park"
+ ],
+ "SP222.KOR.0000.V039.*": [
+  "park"
+ ],
+ "SP2PE.KOR.0000.V039.*": [
+  "park"
+ ],
+ "TAMEV.KOR.0000.V039.*": [
+  "park"
+ ],
+ "TMHEV.KOR.0000.V037.*": [
+  "park"
+ ],
+ "TMHEV.KOR.0000.V039.*": [
+  "park"
+ ],
+ "TMHEV.KOR.0000.V040.*": [
+  "park"
+ ],
+ "US424.KOR.0000.V039.*": [
+  "park"
+ ],
+ "YGPEHEV.KOR.0000.V038.*": [
+  "park"
+ ],
+ "YGPEHEV.KOR.0000.V039.*": [
+  "park"
  ]
 }
