@@ -1,7 +1,17 @@
-JePsU758R936La491YPilYFnzKiP4gsyS8QKmRh5oQ0BdxRBCM4LpdB82NimudNdFijJ+7Lie/2rrWBEU3zPxD+ombkenx/7tRd7thdyQPELgv2u5Xma2sJTKkXindetTwCl6OzwbWnqqJuJQheSEU+TF2O+NdC+K4oTmF/Dz9V5jSr3CnT/A+ZlbsPPrjAQqfVNTSiOCdY8y6d6BxJEHwa3qWpG6/Dv+j30UzCejb6S9ECnvyenYFsO0HG5xtuyvT9ryWHrvHiPUBm1GjOb3gSG33T7Nrhqa01pEoGZH4ms2WdhIiDH19in6bhK41lcJ5ciTXfYNDPYQN8BsY2OvPn7VkoMg3T9ha8S+kLa16u44q3Pl7THlrSBiqfjzPeH+Njt+lnMLVB3xnwh23Vji4x/hWBhZ/gesVeWHvt2Nnc4GV8axjeyiCRhrBTvA1mGiXuzuSam25r/mQ0SWWdHcjomUZnz5g7+h77sQ+afXyDh7D1dZGSBktOsjnacWCXa
+XF91GCbnQUeXkJ8RCJk9ydYGISH4h7SYBHtd7fOL8e+Uhcu7mDQWFndsWN5GtXaFO+A414YnXhQJ2ZX/2XXHSbrYwz5kfo3BK5BGnO5Fgdgeo78B719Wnw6qsF8AbeV6I2yXgfMu7itzNdhTqe0G3O8KpyUahknV86M9ywQyTlHE4ZGc4jbCeA/TVlHzsvZXTNjBnKIbfotWGOmR9yaefMql4ZnJfxriQm9NyUkUdgD/1JDjKG0VKWAZXwShulXKKPLbwvJby/yhg1FxpQLEc6eWZqvENORvx+XOOH2bBlrJfp3cASNF/f+p4NO2VIniDBDPQpAJGxvjmY5siiWt4/OyZUwI12zeOjd8fQ7qxri9LNV21m075e2WWQJ/oqInZluBcCOziTEN8pFMmh+rHl69TBrj6kUUgvci78t13q+7vkhxjNVuyEJpyTai0874j8fQ9X99trZysgDXQZ2eChulA7etOKLb4Yef5eb8z2wds93rrFtnVsl2VtraMRBx
 {
- "built": "2026-12-01T17:07:34Z",
+ "built": "2026-12-02T01:45:11Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-map-menu": {
+     "md": "# JMK 런처 메뉴 3.1.3\n- 전체 설치하기: 지금 설치할 수 없는 항목이 있으면 그 항목만 건너뛰고 나머지는 계속 설치합니다. 건너뛴 항목과 이유는 끝에 한 번 알려 드립니다.\n- 다른 JMK 프로그램을 먼저 업데이트해야 설치되는 항목은 \"○○를 먼저 새 버전으로 업데이트해야 합니다\"라고 안내합니다.\n",
+     "version": "3.1.3"
+    }
+   },
+   "published": "2026-12-02",
+   "seq": 2026120205
+  },
   {
    "packages": {
     "jmk-wifi": {
@@ -271,6 +281,6 @@ JePsU758R936La491YPilYFnzKiP4gsyS8QKmRh5oQ0BdxRBCM4LpdB82NimudNdFijJ+7Lie/2rrWBE
    "seq": 2026112811
   }
  ],
- "rev": 15,
+ "rev": 16,
  "v": 1
 }
