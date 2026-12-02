@@ -2064,12 +2064,12 @@
   },
   "jmk-map-menu": {
    "built": "2026-12-02",
-   "file": "update/files/jmk-map-menu-3.1.4.zip",
+   "file": "update/files/jmk-map-menu-3.1.5.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
-   "sha256": "fed0570677878ce272c3c4b12b062eb5adf3166b1aa02c5cd6d5b0cd09d3f3a3",
-   "size": 603117,
-   "version": "3.1.4"
+   "sha256": "b4bf119e2708e6fd54e4ca611a35ed290e8071d6e8924041725063b4c6577f7c",
+   "size": 605421,
+   "version": "3.1.5"
   },
   "jmk-wifi": {
    "built": "2026-11-28",
@@ -2083,7 +2083,7 @@
   }
  },
  "published": "2026-12-02",
- "seq": 2026120209,
+ "seq": 2026120210,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
@@ -4068,6 +4068,7 @@
   "35759d7d9050cdf62e4d38327e6350e4",
   "38cb0b3567c7ccb35265badb54f64e4e",
   "39f8e76ec03d27e9a918e6283a030218",
+  "3a29cd0f38d988d6c79e1cbce90db87a",
   "3c2b5d7af68d149c6044e4d897a4a926",
   "3d8b258d6a0dde4e222d0e423b20efa8",
   "3e3617058bd63ed54e0b1ec7b85fa9d6",
@@ -4076,6 +4077,7 @@
   "4204e54820d7530c5f5291c6590d31a5",
   "42e0296f5b6532dc80864bd5ee23c71d",
   "4662558c160c56424d70d957c8595d20",
+  "4a42994c4533b218607bf3985013b51f",
   "4c8bcc8ae281cb741c799448756920af",
   "4e9812c301b9bad32278e003ba0e6867",
   "502483f8747e204e8d1f29ea89ff79e9",
@@ -4084,6 +4086,7 @@
   "56f5284622411c4a4fc3acf2f3bd1aac",
   "5834aafe0ef31d077feb2ec23a6bbf65",
   "5c2b67b44a89b7d2c5fc6c8fdd46287c",
+  "60afd6e07a80aba4f5ae8092012e6431",
   "639ad8b03401caeba04332a42f6c8734",
   "650e54dcc5d415a81bfda584ac92b3ac",
   "6c3f50c2f6a8d9be2482693be8b6e8ae",
@@ -4147,6 +4150,7 @@
   "ddf4230563a40d8bdccc90969aa8375d",
   "df19702a0931c87c19287cf9ef86c556",
   "e04d50bb32173147ee59027baff012a5",
+  "e2368308e6dffc02455df801dccabbb5",
   "e268cd22ce2c37783cf8e7674050c15e",
   "e3551b4e7d6f306cfedab4ee3f7c5c0d",
   "e600984558622aa64572276401a36723",

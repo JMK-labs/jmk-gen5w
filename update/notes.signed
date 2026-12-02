@@ -1,7 +1,17 @@
-v9M6VtfhadaJm400q6wIqUTG+MJTV0Jejx3XoaJcoLx2jYt2PabXzoLsUzzZFLCJqwcZZy65EBFyOag3yiKGzvTODRYevHr965HObMxcICOp/kDqxV07vqlmXMSxk/A8pYUtaWpDrhZkSQafdquGho86drgr52cVD086vDEpATknbczFluMcD3ghx2z3+sDVT/xTt93Hu3HeFHy4P8HicirVfFt1zCaKTroXK/D4vRKzgFf1lJAShGjxL9Snf/VJHkEOdeyr38Yn2FNFjF8/waF+Oym29SW4iXyNajlm/HTPjUp41p7QsJKsaKIWQirvm13SAhJTKd5588dBQzg9wX6PpNYQBhTWDoO/Y8hbWdfSZhh0+9PytmUS+/BL5ADc1kR9eL8hXmCVF6a+pRDVbkDFuJv6KW6digKTgnFbP5yus2WOZDThrPDC91dU7/eAJvWX7l0sZ6sIDmKgulmFzqF2KwUC8IaqKvEcvRGEobDBBYjiVrnfviQ8TV1mLDTL
+eb2Cb/l8vv6t/+lhhzT2qV2acRxw8ymtaV3kd0Wc7sTjIl1non0eRn5bKjj0Ogq6PzFk9QHjn42FR1SNF/Il4G5pl4RKYGtrZZzcZjgB4W1/n5DkoElytfhb0HOlJin8xA9F7JRTCvZwlDHSbSghvK9BrSXll5489dcq5KCiC9r3V1t67ccjX5I8asMYOcdDaBvrvLRc+fET/mPyYn6pJnfpS21aaq6wNQOE2Szr23Ze07AbYQ5SkKSgeQWXQaEiWgnrLdTd9fcmWDbIff5E1m0ihaAvdnAGXIG/E0L4JI+bLZnFnOOtIZpXSJA//mD5AoYhDFV59XdhzPARMIgiTW0ThXADTZ1uh/PadALI3kh/rxMi3kqslPsMZj/14F8WpLDwc5AJVjxbxh8p1sX6oOEOMvBXauw4quqWO9Hy9JOMx55HKbik741PtJKJIdRDkBMaUG7oPTY+OaKmbS9H3e57z707s/I+K+DhVVOiKGBELi5E/5meaQ+8k0ZiYr1G
 {
- "built": "2026-12-02T04:47:44Z",
+ "built": "2026-12-02T10:01:42Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-map-menu": {
+     "md": "# JMK 런처 메뉴 3.1.5\n- 다른 프로그램이 차 설정 파일을 쓰고 있거나 NEMESIS 안전 모드일 때는, 설치·제거를 시작하기 전에 이유를 알려 주고 아무것도 바꾸지 않습니다.\n- 다른 프로그램 때문에 설치할 수 없을 때, 무엇을 지워야 하는지 한 문장으로 알려 줍니다.\n- 설치 실패나 이미 지워진 프로그램을 지울 때 나오던 잘못된 안내를 고쳤습니다.\n",
+     "version": "3.1.5"
+    }
+   },
+   "published": "2026-12-02",
+   "seq": 2026120210
+  },
   {
    "packages": {
     "jmk-map-menu": {
@@ -301,6 +311,6 @@ v9M6VtfhadaJm400q6wIqUTG+MJTV0Jejx3XoaJcoLx2jYt2PabXzoLsUzzZFLCJqwcZZy65EBFyOag3
    "seq": 2026112811
   }
  ],
- "rev": 18,
+ "rev": 19,
  "v": 1
 }
