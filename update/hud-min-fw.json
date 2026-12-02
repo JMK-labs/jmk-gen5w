@@ -1,5 +1,5 @@
 {
- "_doc": "MAP 3.0.3+: the lowest head-unit firmware line the HUD add-on supports per model (map-menu 2026-11-30: the 14 HUD lp-groups, KOR V039 evidence; NEEV.KOR V037 because HUD 0.1.14 krv supports V037). Copy to publish/update/hud-min-fw.json when 3.0.3 ships.",
+ "_doc": "MAP 3.0.3+: the lowest head-unit firmware line the HUD add-on supports per model. 53 model lines for the 56 HUD lp-groups (seq 2026120208: +39, each model's lowest open group, V039 unless only V040 is open); NEEV.KOR V037 because HUD 0.1.14 krv supports V037.",
  "NEEV.KOR.*": "V037",
  "AX1.KOR.*": "V039",
  "CEEV.KOR.*": "V039",
