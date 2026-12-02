@@ -1,4 +1,4 @@
-3fpnGW3mtczlYrBRkOlfG74NfoZDt0Yl9MA7vKXjbTtdEVZ5lwuOGMQpn80RlCn9NSvp30A8c7FVcevHMBRuOIhmQiO2cu47elXQuf5qY0EswDIl5jo8hMlzLVf8HWH3XQCsk6pTJxktI2JcAAMqUvW/fpkWcIm7OS2jzKLPGfLGURU9WmcG1NzR6dgmfAWBQ0ktb1olFeZYYRT0ZfW6BU7HgBqpl/ZztGybvaF4rp6tV33pAjmvJcWi0Hsve1q2ugHdLfuyhw33qqT9z+f7MDy54fWUoGdIndTjpkJVmYPDGh4GS8/UG8j3+jlzB7q2Y6n1TeAou0ap1U8FV5tC4PheWIfmiYpEFp3W8MMT5aYsL0uGZCEETUkMQrIY8rEZX2zBPUaRSxuRkJi8KlbJicihgo++kCUORgLi06zipDrY2m3c07yzyIZ++iF9GWY0xlA+pILx6eFmvasUU/fpz7las7WayOVNNYgoRJ+Il8ZHPWwPAAlqL5baQgzB2qxa
+nODuB9nbZe2F5V6OyTA2lykG+D1hvGO1h58Fmeb/fkVroCht9sokamJPp9l1OCLCBHeBfqlowen7yRJo+JrMnV8HU6QPYjLkMfSzloKABlzPsA/cIfH0Uya+HtPn7qlJQkcNXW4tJl1jLSTk5CS9sF2IIR/eF8hep29V2LVW1wYqbyGr+5c+PywUmQGEPQhnR2iYgstP1LjXVQ8tjUnflOYLVk6z6KFKrcr1WhvwbPUGcI3KmQ4IfQRW2tZpPaggg3naOhfGDN1Ll8tWDgU+CpZa9GCQU5DvItkmexL8zA9M05EpoVtkabV/WUamdO6wwvcY6bYOkFCUWzmQ2v2oW+SDhD4dVpFqusyaOmqdhNYDa0yHIfJvO3z7dZtDfzgkIPd9AN6UdQzY5NPV+UVAsCLhb8SIjubkR54EFILAThtVJwYcO6j/QOMhtFalbTm4hfl//uqnQDS3sBmdwke78P7c0D+hhQyZAC1f+laMHB0JUKnNWccYyvIecwRrQ//s
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -1187,7 +1187,7 @@
   "jmk-autoplay": {
    "built": "2026-12-02",
    "depends": "jmk-map-menu,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa,!wireless.projection,!korea.projection,!hmgapi.wireless-carplay-aa,!wireless.cp.aa.neev.kor",
-   "file": "update/files/jmk-autoplay-0.6.14.zip",
+   "file": "update/files/jmk-autoplay-0.6.15.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1269,14 +1269,14 @@
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "662a7df095e5b86a16e3bb23fb0b3c7851d8b3ef9b56bb77cad9528b2ec8ab34",
-   "size": 154672,
-   "version": "0.6.14"
+   "sha256": "b7f27de8f4efdb231fd0efdc6fbc7190bb71168ff9ecfd9f568c9d84fcd0bf8d",
+   "size": 162232,
+   "version": "0.6.15"
   },
   "jmk-autoplay-hud": {
-   "built": "2026-12-01",
-   "depends": "jmk-autoplay@>=0.6.12,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa",
-   "file": "update/files/jmk-autoplay-hud-0.3.18.zip",
+   "built": "2026-12-02",
+   "depends": "jmk-autoplay@>=0.6.15,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa",
+   "file": "update/files/jmk-autoplay-hud-0.3.19.zip",
    "groups": [
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
@@ -1330,9 +1330,9 @@
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
    "pct": 100,
-   "sha256": "62464da390aff42ede84da7a15235407dfee06680156350b80a5bba8248867b8",
-   "size": 3786089,
-   "version": "0.3.18"
+   "sha256": "781f35ca26240368e5d3385a0b6e1d3b78694670d00a08668848442f58cd3df7",
+   "size": 3820389,
+   "version": "0.3.19"
   },
   "jmk-wifi": {
    "built": "2026-12-02",
@@ -1476,7 +1476,7 @@
   }
  },
  "published": "2026-12-02",
- "seq": 2026120202,
+ "seq": 2026120203,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
