@@ -1,7 +1,17 @@
-K3aY/tnEh+GwJVmw1zKj1YjSLbgqm+g8G6oSuwKF2R8tlb2O+QQ7VeSiIsMhCRb9T1X1NShwnZmqUOCucyn3hsVIjjAtFuT7FKp06F5cr8dARe/iHXUo/+/yAb5ZQG4sD+IiL6AtJPBRVu0enyCKPtwnQkKsd0K9YZvVw7Qr6QOsVAwZyTU/N3yilw86OJCl0mDXwHiYKccG6thMojE9XiFvB9vmdl6MEQrtQiDZSfj2gKMPpUDfhhVdICsT5DxOPNVz7zill6d8nnIp2bqk9+e/orrFtGqX9vUFttv4RXWsvXSxS52G2JFJF0iT3vmz5T6lexfvouXKbT5PWueCAHfbj6408PznSf6v/N6GzF6OOH43ier3pjzj9582phNGbksdjdTbecSGl6m3tZsS+lFLVWU4a8McaV7SMx1NFmRV3w+JwZrea17R78IpTu58Be1Qia83MfYIuw0522w1fVFUqWCamMETsL0LfY/x1qkNwhJgxZimNt1jUpjGY37r
+v9M6VtfhadaJm400q6wIqUTG+MJTV0Jejx3XoaJcoLx2jYt2PabXzoLsUzzZFLCJqwcZZy65EBFyOag3yiKGzvTODRYevHr965HObMxcICOp/kDqxV07vqlmXMSxk/A8pYUtaWpDrhZkSQafdquGho86drgr52cVD086vDEpATknbczFluMcD3ghx2z3+sDVT/xTt93Hu3HeFHy4P8HicirVfFt1zCaKTroXK/D4vRKzgFf1lJAShGjxL9Snf/VJHkEOdeyr38Yn2FNFjF8/waF+Oym29SW4iXyNajlm/HTPjUp41p7QsJKsaKIWQirvm13SAhJTKd5588dBQzg9wX6PpNYQBhTWDoO/Y8hbWdfSZhh0+9PytmUS+/BL5ADc1kR9eL8hXmCVF6a+pRDVbkDFuJv6KW6digKTgnFbP5yus2WOZDThrPDC91dU7/eAJvWX7l0sZ6sIDmKgulmFzqF2KwUC8IaqKvEcvRGEobDBBYjiVrnfviQ8TV1mLDTL
 {
- "built": "2026-12-02T02:44:41Z",
+ "built": "2026-12-02T04:47:44Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-map-menu": {
+     "md": "# JMK 런처 메뉴 3.1.4\n- 전체 설치하기: 먼저 받아야 하는 프로그램의 새 버전을 받을 수 없을 때, 받을 수 없는 이유를 알려 줍니다.\n- 전체 설치하기: 처음 설치하는 옛 방식 Wireless AutoPlay는 함께 설치하지 않습니다. 그 줄의 설치 버튼으로 설치해 주세요.\n- 설정 › AutoPlay: '핫스팟이 다시 켜지면 폰 자동 다시 연결'의 이름을 '시동·핫스팟이 켜질 때 폰 자동 연결 추가 시도'로 바꿨습니다.\n- Wireless AutoPlay를 설치·업데이트할 때 HUD 확장이 없고 받을 수 있으면 함께 설치합니다.\n",
+     "version": "3.1.4"
+    }
+   },
+   "published": "2026-12-02",
+   "seq": 2026120207
+  },
   {
    "packages": {
     "jmk-autoplay": {
@@ -291,6 +301,6 @@ K3aY/tnEh+GwJVmw1zKj1YjSLbgqm+g8G6oSuwKF2R8tlb2O+QQ7VeSiIsMhCRb9T1X1NShwnZmqUOCu
    "seq": 2026112811
   }
  ],
- "rev": 17,
+ "rev": 18,
  "v": 1
 }
