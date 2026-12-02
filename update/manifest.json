@@ -364,6 +364,10 @@
    "camp",
    "consent"
   ],
+  "DN822.KOR.0000.V035.001.250507": [
+   "camp",
+   "consent"
+  ],
   "DN822.KOR.0000.V036.001.251027": [
    "ambient",
    "camp",
@@ -2083,7 +2087,7 @@
   }
  },
  "published": "2026-12-02",
- "seq": 2026120212,
+ "seq": 2026120213,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
@@ -4048,6 +4052,7 @@
   "10e0181eaa9fc47e4b33af4d6ddcedcf",
   "11462dd985669ed8e78431e1e925c4ab",
   "13385cd7eab6f8b99b6f5e3c240dc747",
+  "13af36fb94609411d9923fc45adb66b2",
   "19ca06af3f89d177d93c395972cfd4fc",
   "1c3b8ad2158d2fd05dfa7831a9e7e751",
   "1d22888efe43bf0388f786e652eceb50",
