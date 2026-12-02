@@ -2083,7 +2083,7 @@
   }
  },
  "published": "2026-12-02",
- "seq": 2026120210,
+ "seq": 2026120211,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
@@ -2095,7 +2095,8 @@
   "*": [
    "hud",
    "mp",
-   "shortcuts"
+   "shortcuts",
+   "wp"
   ],
   "00ef1a311d4b72cf3b0e508afbc4eb4f": [
    "pa"
