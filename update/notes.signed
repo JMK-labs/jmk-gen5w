@@ -1,7 +1,17 @@
-eb2Cb/l8vv6t/+lhhzT2qV2acRxw8ymtaV3kd0Wc7sTjIl1non0eRn5bKjj0Ogq6PzFk9QHjn42FR1SNF/Il4G5pl4RKYGtrZZzcZjgB4W1/n5DkoElytfhb0HOlJin8xA9F7JRTCvZwlDHSbSghvK9BrSXll5489dcq5KCiC9r3V1t67ccjX5I8asMYOcdDaBvrvLRc+fET/mPyYn6pJnfpS21aaq6wNQOE2Szr23Ze07AbYQ5SkKSgeQWXQaEiWgnrLdTd9fcmWDbIff5E1m0ihaAvdnAGXIG/E0L4JI+bLZnFnOOtIZpXSJA//mD5AoYhDFV59XdhzPARMIgiTW0ThXADTZ1uh/PadALI3kh/rxMi3kqslPsMZj/14F8WpLDwc5AJVjxbxh8p1sX6oOEOMvBXauw4quqWO9Hy9JOMx55HKbik741PtJKJIdRDkBMaUG7oPTY+OaKmbS9H3e57z707s/I+K+DhVVOiKGBELi5E/5meaQ+8k0ZiYr1G
+MWfbrqtfRYgmn33GLX1u+LOABWvnbCk2Q4Mlc5E3COlWVkRPUPLMlVz8025b6UpD2gpcS/A/LK2rL3aaReKy74KsO0HgFo232qq2R4w93t2W4MuzwHFBwtU/mV52EQkdTZY1etnhrxutuOic9Ux0tAJyvIwIXvFmeHMBLD/PwP+SIe1a0XLdBkqkzzXRVbgeUT1EObUjq9cxwXe68nbelIINHrvAJdrRBB+xvmc5AxT9hTo6Ki97csNNS6NaxMN6YG+H+jaQed58MthTQTZYDGCq9+fJd22EKfOSnGtnZ/cFIGlc2uozSbJFli+eGllgFGMdFk9czfIwncJDPPWXKw0dR/zjXj6aNOV3ORadoQOq1lwzgN7B3kKFzUy3AXdw7KMNhR+SFBLkOraTgNy+l8d1KOGhU3h0oPji0xtHsdpbNIFUmMwlllnukONXoGMhdSt8pkiSEGrk9uMzIzBtktt2k4qyYGQZOWDoR/KP82yIOYk5SRXuAo5s1Tj8eoV8
 {
- "built": "2026-12-02T10:01:42Z",
+ "built": "2026-12-02T10:49:27Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-wifi": {
+     "md": "# Wi-Fi Driver 1.7.2\n- 시동 때 동글이 꽂혀 있지만 아직 잡히지 않으면, 30초 뒤 순정 모듈로 넘어가지 않고 동글이 잡힐 때까지 기다립니다.\n- 순정 모듈이 있는 차는 기다리는 동안 동글을 뽑거나 켜기를 누르면 순정 모듈로 차 핫스팟이 켜집니다.\n- 달리는 중에 동글을 뽑으면 차 핫스팟을 두 번 켜던 문제를 고쳤습니다.\n",
+     "version": "1.7.2"
+    }
+   },
+   "published": "2026-12-02",
+   "seq": 2026120212
+  },
   {
    "packages": {
     "jmk-map-menu": {
@@ -311,6 +321,6 @@ eb2Cb/l8vv6t/+lhhzT2qV2acRxw8ymtaV3kd0Wc7sTjIl1non0eRn5bKjj0Ogq6PzFk9QHjn42FR1SN
    "seq": 2026112811
   }
  ],
- "rev": 19,
+ "rev": 20,
  "v": 1
 }
