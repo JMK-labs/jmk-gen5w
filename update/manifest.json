@@ -861,6 +861,11 @@
    "camp",
    "consent"
   ],
+  "NX4HEV.KOR.0000.V036.001.251027": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "NX4HEV.KOR.0000.V039.*": [
    "park"
   ],
@@ -2092,7 +2097,7 @@
   }
  },
  "published": "2026-12-03",
- "seq": 2026120302,
+ "seq": 2026120303,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
