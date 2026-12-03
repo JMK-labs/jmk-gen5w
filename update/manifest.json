@@ -564,6 +564,11 @@
    "camp",
    "consent"
   ],
+  "JAPE2.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "JAPE2.KOR.0000.V040.*": [
    "park"
   ],
@@ -2097,7 +2102,7 @@
   }
  },
  "published": "2026-12-03",
- "seq": 2026120303,
+ "seq": 2026120304,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
