@@ -37,6 +37,11 @@
    "camp",
    "consent"
   ],
+  "AX1EV.JPN.0000.V006.001.260729": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "AX1EV.KOR.0000.V039.*": [
    "park"
   ],
@@ -2086,8 +2091,8 @@
    "version": "1.5.6"
   }
  },
- "published": "2026-12-02",
- "seq": 2026120213,
+ "published": "2026-12-03",
+ "seq": 2026120301,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
