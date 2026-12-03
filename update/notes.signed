@@ -1,7 +1,17 @@
-OLkd8tXGmWRSREVKXX+f+0xieJf88WWNMKcb42olIUBGsJY8lCHN8PZOGxGWHvna7BeyzhwadDeIU1hnivLbMBKtlRfDuzN1IFwEND90eN1vAuvl38Q/Xr9YFtFn2cjjibMsJib1rrsX67U6n7PsPmYYLsegrMjfGxqPE3sfa8H0h/lwQDC9En+O3+suUZzaUW96ETzm5vMfvnH1MxWAgh6YxLbhC5EA+8oE+s9PfMilv/1qzvgXgP/cAVQRsEKGly2T0Gw3/vty/eNueV4GfCu+K2w8/KSv45jfPf9QwOAOEJhWK1NZf8D4Z17wQ5xdE+2HZH8QywEP9yHiy1CjWDTvOMn5uqRzFqQ9J47v6PpZUWizFVAR2XZ5d0yO7lEHNRoipFu8ANlw99vVS3D2Zv/74XGhmhiVf7qIip5QEEx/nceCBd1GEv0jHNmHF0wNA8iSuyDDPDzfusGI4jGzoQSsGlLjhUeRipNsKROZpXv4XyNJYzHQLZXC/QsArFtu
+G7BLSAw2Nh7hMFzsFIyf1iitPiejE7UvILINkT6vigXuSLnS0qtdfKMqNfPZRt2XxOZ6T8qOdzjQIVJEVQ91XGd0TmKYf7RBS/gZo5fJPm4VyzSHihbLhd3ugNv2O9vA+AA5hozhqkdVNjoCXyN5kY9xFWpokaV0mdkxzg2rx9XgFHDbCAsTHr/gXigQYKKsGfXpfGlmG8v5vBXLioifHnu/6cqQVnD4QszAeq9birEWBtZqEyO/EUGApoOvzdw/yNkik1+vl028VdQgbwV+j16vv/czdAnCBSFaDp7WfO5pS4w8qZCi/SWbs6Rvmn/hhPlLzvlPRPY2yEgOj26iYCo2Z+pFTkm0W5XXfS+AZQzzzsoF4REkCdqrlcIfrJM+FxVqKEYxImHUZ8cB1PNsnmjxFPqrn7bJqAuBYAUBJlNDFgSNQ1w4ViYeds1iumyuJstyYhjJ51ur2v96g7tvUWuAR7L1zlgGO81JReTsbolpXR8IcgpmeBaM+SYOHBrH
 {
- "built": "2026-12-03T17:34:22Z",
+ "built": "2026-12-03T18:17:59Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-map-menu": {
+     "md": "# JMK 런처 메뉴 3.5.1\n\n## 새 기능\n- 액티브 앰비언트의 모든 효과를 모든 분께 열었습니다. 실험실의 Active Ambient +는 없어집니다.\n\n## 개선\n- 다른 패키지와 충돌할 가능성에 대비해 설치·업데이트 기준을 강화했습니다. 진행하기 전에 충돌 여부를 먼저 확인하고, 문제가 있으면 아무것도 바꾸지 않은 채 원인과 조치 방법을 안내합니다.\n- 업데이트 도중 문제가 생겨도 기존 버전이 지워지지 않도록 설치 과정을 보강했습니다.\n",
+     "version": "3.5.1"
+    }
+   },
+   "published": "2026-12-04",
+   "seq": 2026120402
+  },
   {
    "packages": {
     "jmk-ambient-sound": {
@@ -341,6 +351,6 @@ OLkd8tXGmWRSREVKXX+f+0xieJf88WWNMKcb42olIUBGsJY8lCHN8PZOGxGWHvna7BeyzhwadDeIU1hn
    "seq": 2026112811
   }
  ],
- "rev": 23,
+ "rev": 24,
  "v": 1
 }

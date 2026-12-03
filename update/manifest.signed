@@ -1,4 +1,4 @@
-pP5xRfmi7M19h7X8/VvORmC+9JhG7kBeidRusUkAO/yYA8iNQ9juF3y6TAyDd6qj6fZJpc+VF3OyEoodlsOqSJO9K1p8wVbQQTNXrdDA73Pr0r+eTOZAV5f2+60tKIqtu00+YpAjc5EbOkkRm+iUUYmEx7jH+zM6W8dQUjYut3eKY/VtfND50SxhJiKIPDpe9yb3pjWDGXZT8uqk3zR+g5ZrZp3Wg8yqgXRizn9Zhp54Rz2LvNl2ITgnH5c9cXuAi8m0d7Mpvk6B8paqIumEgYHx7DnO6mxtxCyfNUNVNFvpOZBnC6L5Eg94QyIxkmuZrXE/oFh4ghBKp1ty73hJnlEKyWND++3J1RHoEh/XO5pfYcPU1lEww6ihOiOm7XE+pm754ZZsNTocEQNZZWoI1ImtACs0jvw0vTbRZ0ztZqeKDle6cNaaO477oS3ZkiJ7tipGVH+z8GapGeqPlVc/fzAJbD/hEouaM0nktixifiPLtOgkoNssOKXMg9tAQ9eQ
+aGuik/1zc//xDZ/8R1iZh5DMCrlK2rb2EVqF5YuUH4Pb/Oaj4Rs22qyVDNltTKGhjIIud8jUEu6Ihof6KNxe7+bjA3B/fXS5T7Z+CB858I/u2USFK90kQhd/XdqPiJHoQ9X44xBy7zJuG0u6zFwyGvQFH5ru8giKzc6PVonhy5flEXqmZ0s7Wpcgak/Labp3XDY8op7WaPsTsNuO+8lTr8/jeJadfTfMB8eLyRn2NkOKtWCIRz1YhRecwjacQe8Kq8hmCvyMXJToL7KEYcM22CO3hWe1hgVgBOieACykUeu5MvANyxPuLmo7YDva95CGRdWPznHEwVnM00DLMmAwu6BT4LxLqSWMaEy9TzGgah0bGw+D0XAJYgcIBbibzkl6OHisffTEW4qCwFb0UH+9OLOS4ZxLt2ou1jyGn4hZt3liNWfKvYPK5LhmC9xvxtTpwJWUiJN/v2iohRDQgmGOZpmlA8WskQw0oAevOOCGfDEfTX3DV25igvBOwO8NiE5y
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -1122,7 +1122,7 @@ pP5xRfmi7M19h7X8/VvORmC+9JhG7kBeidRusUkAO/yYA8iNQ9juF3y6TAyDd6qj6fZJpc+VF3OyEood
    "jmk-ambient-sound": "2.7.8",
    "jmk-autoplay": "0.3.17",
    "jmk-autoplay-hud": "0.1.22",
-   "jmk-map-menu": "3.5.0",
+   "jmk-map-menu": "3.5.1",
    "jmk-wifi": "1.4.32"
   },
   "pull": {
@@ -2087,13 +2087,13 @@ pP5xRfmi7M19h7X8/VvORmC+9JhG7kBeidRusUkAO/yYA8iNQ9juF3y6TAyDd6qj6fZJpc+VF3OyEood
    "version": "0.2.6"
   },
   "jmk-map-menu": {
-   "built": "2026-12-03",
-   "file": "update/files/jmk-map-menu-3.5.0.zip",
+   "built": "2026-12-04",
+   "file": "update/files/jmk-map-menu-3.5.1.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
-   "sha256": "7c07ccc7bbf7a18f0cd4c593474d53e13e856c1238373fc3e928e92c08d0aefb",
-   "size": 619138,
-   "version": "3.5.0"
+   "sha256": "be563b4780e88c7b97baff41dd311ab71017fca9568256612d09b6df9b8e8b92",
+   "size": 626019,
+   "version": "3.5.1"
   },
   "jmk-wifi": {
    "built": "2026-11-28",
@@ -2107,7 +2107,7 @@ pP5xRfmi7M19h7X8/VvORmC+9JhG7kBeidRusUkAO/yYA8iNQ9juF3y6TAyDd6qj6fZJpc+VF3OyEood
   }
  },
  "published": "2026-12-04",
- "seq": 2026120401,
+ "seq": 2026120402,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
