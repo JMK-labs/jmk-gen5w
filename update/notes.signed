@@ -1,7 +1,17 @@
-L+iQqyQut3C50wCQ3v1MBpybJFso37SuhFViKhnKN9lK2S8e6BO9EJkHXpaWpI1szjDKgMjnpZCXTJXYAvM+P9jdE1KKIwEaf2tmB+P1dCARgoHrt8iuCPUhWTXg/6Z+v6YOaX8jSfiXac5UTGgZ/tbipvVq+7wtzZUCXxF1WIG5cbRtnDefpTURKpzmcf4xUb8iQfgz6AQ3NKWSrhtB+c3GQr9Zecgt+UFxZM6Ixnvx7XkVvffi/FmLIKpYWTMEfYvYqKY+Oc+bynYWKG8idui7kb/m6GX/qxuqmOUfktMKJrKNezL260JZHajmgY1Oi//rjGIbr/2GoHGybjKuByg6KLhAQroMny17O+OWRgpgK0IQdbzr2h1P9VnrcqKTe9Z86Xz4upXcLtaMMO1/iyBpoltdUcwMriEk0e4XNCIDTKZBOGLWdg5wvgfau+IWTcd2HT7Vz6Od9vgCTjrquY6Kf/9s3vTxenQ3bobwcVxNsvh82dEHa4oirEnx/7pw
+OLkd8tXGmWRSREVKXX+f+0xieJf88WWNMKcb42olIUBGsJY8lCHN8PZOGxGWHvna7BeyzhwadDeIU1hnivLbMBKtlRfDuzN1IFwEND90eN1vAuvl38Q/Xr9YFtFn2cjjibMsJib1rrsX67U6n7PsPmYYLsegrMjfGxqPE3sfa8H0h/lwQDC9En+O3+suUZzaUW96ETzm5vMfvnH1MxWAgh6YxLbhC5EA+8oE+s9PfMilv/1qzvgXgP/cAVQRsEKGly2T0Gw3/vty/eNueV4GfCu+K2w8/KSv45jfPf9QwOAOEJhWK1NZf8D4Z17wQ5xdE+2HZH8QywEP9yHiy1CjWDTvOMn5uqRzFqQ9J47v6PpZUWizFVAR2XZ5d0yO7lEHNRoipFu8ANlw99vVS3D2Zv/74XGhmhiVf7qIip5QEEx/nceCBd1GEv0jHNmHF0wNA8iSuyDDPDzfusGI4jGzoQSsGlLjhUeRipNsKROZpXv4XyNJYzHQLZXC/QsArFtu
 {
- "built": "2026-12-03T04:51:48Z",
+ "built": "2026-12-03T17:34:22Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-ambient-sound": {
+     "md": "# JMK 액티브 앰비언트 2.7.8 (필수 업데이트)\n\n## 개선\n- 다른 패키지와 함께 쓸 때의 안정성을 높였습니다.\n",
+     "version": "2.7.8"
+    }
+   },
+   "published": "2026-12-04",
+   "seq": 2026120401
+  },
   {
    "packages": {
     "jmk-map-menu": {
@@ -331,6 +341,6 @@ L+iQqyQut3C50wCQ3v1MBpybJFso37SuhFViKhnKN9lK2S8e6BO9EJkHXpaWpI1szjDKgMjnpZCXTJXY
    "seq": 2026112811
   }
  ],
- "rev": 22,
+ "rev": 23,
  "v": 1
 }

@@ -1,4 +1,4 @@
-AAyK7xYfTocTHP3006BtgSeMSmtHIrLlHpfof5qZKa8iwqYANhhbIFb7zdKcxFVqbWiLTw4SAUJBjAnZNzPFxIIMqHscXyuaYHbgpTVEVqoZeYexfb0vhemu9+094lFL5tg1WHDSb7fyx8SgwHMi1UwQ0V6SOCZamykIPeSTWQYFmVpyq4FFng8UkqG5mkOnIV37RU9vlh/CK2amIn/pOfG1xbowOrMsLFHzsyMRBfHJBPps1vqljccKXpDhHWnfwx24DZCX9YW6NWy/SRewV6fRRvJkFj0110YyDj78eR+B80YJlqDvvW3aKiQt9cLaXuqgnKxl1zPmgtaAZU9AavqJ7AQlWUCwfsixHJUCfCOPFlyrFPlKqcvBEXKjahiJzcSSlg95umZnW87+l9xPSfOCWiyv+V+eopXpYX6TT0/qIO+T33mMDf8t0NCQVgpWTsQS0vScGZWutGr0HqWT+gHQSMld7UZ75OMJeBsmvPzO/TsD5UHPd886THf6H7+N
+pP5xRfmi7M19h7X8/VvORmC+9JhG7kBeidRusUkAO/yYA8iNQ9juF3y6TAyDd6qj6fZJpc+VF3OyEoodlsOqSJO9K1p8wVbQQTNXrdDA73Pr0r+eTOZAV5f2+60tKIqtu00+YpAjc5EbOkkRm+iUUYmEx7jH+zM6W8dQUjYut3eKY/VtfND50SxhJiKIPDpe9yb3pjWDGXZT8uqk3zR+g5ZrZp3Wg8yqgXRizn9Zhp54Rz2LvNl2ITgnH5c9cXuAi8m0d7Mpvk6B8paqIumEgYHx7DnO6mxtxCyfNUNVNFvpOZBnC6L5Eg94QyIxkmuZrXE/oFh4ghBKp1ty73hJnlEKyWND++3J1RHoEh/XO5pfYcPU1lEww6ihOiOm7XE+pm754ZZsNTocEQNZZWoI1ImtACs0jvw0vTbRZ0ztZqeKDle6cNaaO477oS3ZkiJ7tipGVH+z8GapGeqPlVc/fzAJbD/hEouaM0nktixifiPLtOgkoNssOKXMg9tAQ9eQ
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -1119,7 +1119,7 @@ AAyK7xYfTocTHP3006BtgSeMSmtHIrLlHpfof5qZKa8iwqYANhhbIFb7zdKcxFVqbWiLTw4SAUJBjAnZ
  "expiry": {
   "default_days": 183,
   "min_version": {
-   "jmk-ambient-sound": "2.5.13",
+   "jmk-ambient-sound": "2.7.8",
    "jmk-autoplay": "0.3.17",
    "jmk-autoplay-hud": "0.1.22",
    "jmk-map-menu": "3.5.0",
@@ -1660,9 +1660,9 @@ AAyK7xYfTocTHP3006BtgSeMSmtHIrLlHpfof5qZKa8iwqYANhhbIFb7zdKcxFVqbWiLTw4SAUJBjAnZ
  },
  "lp4_staged_packages": {
   "jmk-ambient-sound": {
-   "built": "2026-12-01",
+   "built": "2026-12-04",
    "depends": "jmk-map-menu,usb-handler@>=1.17.1",
-   "file": "update/files/jmk-ambient-sound-2.7.7.zip",
+   "file": "update/files/jmk-ambient-sound-2.7.8.zip",
    "groups": [
     "AEPEHEV.KOR.0000.V039.*",
     "AEPEPHEV.KOR.0000.V039.*",
@@ -1763,9 +1763,9 @@ AAyK7xYfTocTHP3006BtgSeMSmtHIrLlHpfof5qZKa8iwqYANhhbIFb7zdKcxFVqbWiLTw4SAUJBjAnZ
    "min_nemesis": "1.17.1",
    "name": "Active Ambient",
    "pct": 100,
-   "sha256": "7490f37133ebe332bef80081e24fdc8965bc5d9014d9ab0e1bf4dd7bd4121b1d",
-   "size": 180960,
-   "version": "2.7.7"
+   "sha256": "3c04581ea05434c36e66f643413c079c2f6ec14247202e4030fe847673832d66",
+   "size": 184960,
+   "version": "2.7.8"
   },
   "jmk-autoplay": {
    "built": "2026-12-02",
@@ -2106,8 +2106,8 @@ AAyK7xYfTocTHP3006BtgSeMSmtHIrLlHpfof5qZKa8iwqYANhhbIFb7zdKcxFVqbWiLTw4SAUJBjAnZ
    "version": "1.5.6"
   }
  },
- "published": "2026-12-03",
- "seq": 2026120305,
+ "published": "2026-12-04",
+ "seq": 2026120401,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
@@ -4078,6 +4078,7 @@ AAyK7xYfTocTHP3006BtgSeMSmtHIrLlHpfof5qZKa8iwqYANhhbIFb7zdKcxFVqbWiLTw4SAUJBjAnZ
   "28167a8d3a347ff70177c63fa16b1c2f",
   "2827bd56627681252ed355c2153fc659",
   "28b4d8b0af4d9f3e131de356c50af275",
+  "295edf3bb00bad83354a8ab379984700",
   "30989f9479e51ee140d9c7a3cc81543f",
   "3245ba0c2b52470f36d34c24b9bc610d",
   "32aa4a2f014e05ad71f98621c5473605",
@@ -4160,6 +4161,7 @@ AAyK7xYfTocTHP3006BtgSeMSmtHIrLlHpfof5qZKa8iwqYANhhbIFb7zdKcxFVqbWiLTw4SAUJBjAnZ
   "ce7965b8df5abb548cb45e6e5cf7b5e2",
   "cefb31cd7fdff294cd37fb4cc8522713",
   "cf2f12c7d76dd0fe458b965b131af9ce",
+  "cf99247b96406d5a55b3ea0451f69213",
   "d0f9dfce5ccab97046ec39d424fd0399",
   "d11fd62b6229c8f072c329e34b6e9553",
   "d21745f4a0a76832a091e55665e0989e",
