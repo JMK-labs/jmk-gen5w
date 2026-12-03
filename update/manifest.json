@@ -576,6 +576,10 @@
    "camp",
    "consent"
   ],
+  "JSN.KOR.0000.V035.001.250507": [
+   "camp",
+   "consent"
+  ],
   "JSN.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
@@ -2102,7 +2106,7 @@
   }
  },
  "published": "2026-12-03",
- "seq": 2026120304,
+ "seq": 2026120305,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
@@ -2536,9 +2540,6 @@
    "pa"
   ],
   "3df38a894a1d7708d2cc25337416954f": [
-   "pa"
-  ],
-  "3e61ace8143ae539df467ae9bd0c0651": [
    "pa"
   ],
   "3eccc55fa4bf29c0059498c200d26b51": [
@@ -3174,9 +3175,6 @@
    "cp",
    "pa"
   ],
-  "8c9e3c4b59d54ba323eb32a24741ae8e": [
-   "pa"
-  ],
   "8cf48e63166a02fb8feb1b6b9e1a733c": [
    "pa"
   ],
@@ -3223,9 +3221,6 @@
   ],
   "9273acea1fd005d0bb5df5813aba5dcf": [
    "cp",
-   "pa"
-  ],
-  "92788fe6d5b22e67eeb1c9188213b29c": [
    "pa"
   ],
   "9329569798bbeacdd81d5ba23328d90a": [
@@ -4094,6 +4089,7 @@
   "3d8b258d6a0dde4e222d0e423b20efa8",
   "3e3617058bd63ed54e0b1ec7b85fa9d6",
   "3e5c8a8ed67adb1ce260d5c6aa2edbc0",
+  "3e61ace8143ae539df467ae9bd0c0651",
   "3f642e31d4b745622da467edb9438e1e",
   "4204e54820d7530c5f5291c6590d31a5",
   "42e0296f5b6532dc80864bd5ee23c71d",
@@ -4132,7 +4128,9 @@
   "887f7cae282e28643699aac1c7f566f3",
   "89530ea14c9e76ecb38c36bfb228253e",
   "8ae2a0186e1e4f2a3d7bbaceadd76a18",
+  "8c9e3c4b59d54ba323eb32a24741ae8e",
   "8d86bfd7cdb90848abd8959a8b3e7278",
+  "92788fe6d5b22e67eeb1c9188213b29c",
   "94125a8131cf12714efc850796cc6559",
   "97a78c16cea35067672803ffa086d588",
   "97c35bfb8ca06fcf707dce275bc6c206",
