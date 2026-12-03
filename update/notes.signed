@@ -1,7 +1,17 @@
-MWfbrqtfRYgmn33GLX1u+LOABWvnbCk2Q4Mlc5E3COlWVkRPUPLMlVz8025b6UpD2gpcS/A/LK2rL3aaReKy74KsO0HgFo232qq2R4w93t2W4MuzwHFBwtU/mV52EQkdTZY1etnhrxutuOic9Ux0tAJyvIwIXvFmeHMBLD/PwP+SIe1a0XLdBkqkzzXRVbgeUT1EObUjq9cxwXe68nbelIINHrvAJdrRBB+xvmc5AxT9hTo6Ki97csNNS6NaxMN6YG+H+jaQed58MthTQTZYDGCq9+fJd22EKfOSnGtnZ/cFIGlc2uozSbJFli+eGllgFGMdFk9czfIwncJDPPWXKw0dR/zjXj6aNOV3ORadoQOq1lwzgN7B3kKFzUy3AXdw7KMNhR+SFBLkOraTgNy+l8d1KOGhU3h0oPji0xtHsdpbNIFUmMwlllnukONXoGMhdSt8pkiSEGrk9uMzIzBtktt2k4qyYGQZOWDoR/KP82yIOYk5SRXuAo5s1Tj8eoV8
+41aLqVoy4VTMPx8bc1XzW8Bn+j9pJtre67lZEtLfa+jukY+iyVPWadQn4mlLNQJ9QnnUNlpJp2Cdvo2S0uPfw5m7PPc5rr4aliKhZnFIkIhMyuGhCECL4iX/FEuI/NKwCkIEeXXr8rN+YUR9fl5YBDRROQFXAk+RfmM5WGHeWPQvdXZNAgQNaz34jcVAPRT5FSARlHFwbZCph/7Qyvwx4NxC9spzExa2E/e7OogEeJrd+liaZGEkHZeFXLyU6nX22092sh11L6Cm/Xw0yuCZUtK/X1gxVl7AK/ON9y8CEmBExzpehlmXaxB5EpI7/gbKRySC87fS1mr3qLExucEkjSIbXMp3oXxuLbMwoJKxAQv5FIDPNhtWCUrtYXC1rPxm+33gXbBNI7ptLMpBDDjgtyHYX56z8h7V+IiYo7U/OSs9Y3jWNMoG5LJwyo2/p56JhroVpAG/TknFLnh5aldQCDC2cF+UyAC8SL7cfYF15jjBp7RCfNZM6LEZ2u7Gbcy/
 {
- "built": "2026-12-02T10:49:27Z",
+ "built": "2026-12-03T04:30:35Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-map-menu": {
+     "md": "# JMK 런처 메뉴 3.5.0\n\n## 성능\n- 하드웨어 가속(GPU) 렌더링을 적용해 스크롤과 화면 전환이 부드러워졌습니다.\n- 화면 갱신을 주기 방식에서 상태 변경 시에만 반영하는 방식으로 바꿔, 메뉴를 띄워 둔 동안의 CPU 사용을 크게 줄였습니다.\n\n## 새 기능\n- 단풍 사용 차량: 홈 화면에 단풍 타일이 생깁니다. 누르면 단풍 앱을 실행하고, 현재 무선 연결 상태(카플레이 / 안드로이드 오토)를 표시합니다.\n\n## 개선\n- 타일의 상태 줄 간격을 타일 높이에 맞춰 정렬했습니다.\n- 설정은 항상 설정 › 메뉴 화면부터 열립니다. AutoPlay·HUD·앰비언트 화면의 ⚙는 해당 항목으로 바로 엽니다.\n\n## 수정\n- Wi-Fi 주변 찾기가 '찾는 중…'에 머무르던 문제를 고쳤습니다.\n- 일부 상태 변경이 화면에 늦게 반영되던 문제를 고쳤습니다.\n",
+     "version": "3.5.0"
+    }
+   },
+   "published": "2026-12-03",
+   "seq": 2026120302
+  },
   {
    "packages": {
     "jmk-wifi": {
@@ -321,6 +331,6 @@ MWfbrqtfRYgmn33GLX1u+LOABWvnbCk2Q4Mlc5E3COlWVkRPUPLMlVz8025b6UpD2gpcS/A/LK2rL3aa
    "seq": 2026112811
   }
  ],
- "rev": 20,
+ "rev": 21,
  "v": 1
 }
