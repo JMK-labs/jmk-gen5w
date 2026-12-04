@@ -1,4 +1,4 @@
-gW27hapZmE5de37scBs5/vGX9XlgV1cyeoCjO1m5VjSmJbJJanxTzFXDAVNQd8s7mFyPVei2Ywvm3uo8JgR4kkieXJsKIlOQ1vyT81SbJVtHU0zS7h9FJkXNSLfg+NyR2PrKOpbg4dxeYDjYSwVhdHcSOpapR3L3+Di1qqxm99NZMCJ6olVagnA6urSs3PHB45Mt5/laiaFjrd6rUiGpWONqIwyXnUc5o7r3f/ieiMESkwXbZPEkQBk/uJGK5VIIrXG+SJ1DM9HAT8JpadUNBJIXk8VjlhN2z8v2OR+KD/5CA7q87jTbCOWE7Zw09wAbGeV2drCzF2JHK4I9RE9jAeR1FetcPwMmCkGUc7sc7TykFs/r6ZxEvdCsjEuwFjTLDXPDH+HCw4bwOn5AErw8Z2tcgvRi8GVy3Dt6eHt/7HNdJaI8VCTe2OTwd6cWEU14CBJQm9kASGp37U4lwBfxChW4+sdfm8dX+sV1ghORE+eJPCKbjnWdaQ13eQftW8co
+ITkzwBJtfCikU/QwR7NPB/z96hviFhyau5nS9GBElxtn8cN7wTI3x9f1sHAuM3XjL8YwGhkHxpCkjhSPAjpjtc1mo5c7XPfVh64swpij+EhxG5w8bRLuoxoQHeaiTDYA5OqZFeXsKUnA4U441D1Wrke9eltQVR0wzw/Jhy1zh+Nr86C7URb1aH2xdrpQIfqmVQF3Rc9BkjmG3ef0cMA+O4F2eDk6ETswTr/wdF81EUE7QFACFV75ywY/fEz5btFKzPqF44KmgKXzf3WAaM91CPl4Vc9Du+D3EewOtCJ7WikEPPwV0ASw6bl6wnHrrqnvguJkh7IKFNYmsswRW+hkfIRjoTit5k3NLlIJ4cI5y8myac9HAYfJrXVDhQu4487aAMb52xXYApsnQ3pP54dr0T6047HTaNK97tkKvicI1+CFWgPHlWSmV5RZlPNXk6PQb8g+sCygxB0NEonJ4LV5QRUuglq+j6hMADBkAtZkq1zJBaqz8DGjAUKS46df4U7U
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -1284,8 +1284,8 @@ gW27hapZmE5de37scBs5/vGX9XlgV1cyeoCjO1m5VjSmJbJJanxTzFXDAVNQd8s7mFyPVei2Ywvm3uo8
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 50,
-   "sha256": "f59319a2193c6196949aeae5252e039e9c4f87cafc120b678521ecae62406593",
-   "size": 95033,
+   "sha256": "4c4509f589e767d16b0a74b06e3f96d051c92e891064cc80ca2c038041e65920",
+   "size": 94939,
    "version": "0.5.1"
   },
   "jmk-autoplay-hud": {
@@ -1302,8 +1302,8 @@ gW27hapZmE5de37scBs5/vGX9XlgV1cyeoCjO1m5VjSmJbJJanxTzFXDAVNQd8s7mFyPVei2Ywvm3uo8
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
    "pct": 50,
-   "sha256": "a498169dbf823fbdcf22e7a4f642dbb11293f44c7e9d7d6290a5ab0a0a3df288",
-   "size": 8068011,
+   "sha256": "df9a2a0157e5d29c665d4a8d5b5e8797faa2d688eee6edb1f8605a550bf64751",
+   "size": 8067284,
    "version": "0.3.3"
   },
   "jmk-wifi": {
@@ -1328,8 +1328,8 @@ gW27hapZmE5de37scBs5/vGX9XlgV1cyeoCjO1m5VjSmJbJJanxTzFXDAVNQd8s7mFyPVei2Ywvm3uo8
    "min_nemesis": "1.17.1",
    "name": "Wi-Fi Driver",
    "pct": 50,
-   "sha256": "56a89fb7cf6e72ca41c55e8b3105559b35901f4ccfadb9b858689d5c0367dd5d",
-   "size": 3047468,
+   "sha256": "14e223c11d852f5af517c81ffd2ece3cda4262384a542860de996028dd2e95e1",
+   "size": 3047171,
    "version": "1.6.1"
   }
  },
@@ -1508,8 +1508,8 @@ gW27hapZmE5de37scBs5/vGX9XlgV1cyeoCjO1m5VjSmJbJJanxTzFXDAVNQd8s7mFyPVei2Ywvm3uo8
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "b7f27de8f4efdb231fd0efdc6fbc7190bb71168ff9ecfd9f568c9d84fcd0bf8d",
-   "size": 162232,
+   "sha256": "8425deeff89503cfb6a203046a0fc5267769b2476575041e46c3a7923ccc31fe",
+   "size": 162135,
    "version": "0.6.15"
   },
   "jmk-autoplay-hud": {
@@ -1658,8 +1658,8 @@ gW27hapZmE5de37scBs5/vGX9XlgV1cyeoCjO1m5VjSmJbJJanxTzFXDAVNQd8s7mFyPVei2Ywvm3uo8
    "min_nemesis": "1.17.1",
    "name": "Wi-Fi Driver",
    "pct": 100,
-   "sha256": "89194f4422954572024f7cf1ffc808e5e649d7e6a8afadbe4daa6efddcd9eaf3",
-   "size": 3054910,
+   "sha256": "806aac7483447fdfcf427a92ee051e18425843581d95353cb977a19a6de96764",
+   "size": 3054471,
    "version": "1.6.7"
   }
  },
@@ -1876,8 +1876,8 @@ gW27hapZmE5de37scBs5/vGX9XlgV1cyeoCjO1m5VjSmJbJJanxTzFXDAVNQd8s7mFyPVei2Ywvm3uo8
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "0f2e40650ad6822a056bafaad6f367b69460c71b0316d660203ac745364e991b",
-   "size": 165565,
+   "sha256": "1ab5f3e35f5ebc761a005263925535f3df569f0295dbcf4d40be6d298767edc7",
+   "size": 165471,
    "version": "0.6.17"
   },
   "jmk-autoplay-hud": {
@@ -2055,8 +2055,8 @@ gW27hapZmE5de37scBs5/vGX9XlgV1cyeoCjO1m5VjSmJbJJanxTzFXDAVNQd8s7mFyPVei2Ywvm3uo8
    "min_nemesis": "1.17.1",
    "name": "Wi-Fi Driver",
    "pct": 100,
-   "sha256": "d3e4c4abff88f8f3f59752afceec4450e68d1605dc5b0f905d0bf427b7afbb16",
-   "size": 3050541,
+   "sha256": "a30a821b3d77bddfb5c3312696033f87a0dae41cee6106232cc74c38902f3125",
+   "size": 3050097,
    "version": "1.7.2"
   }
  },
@@ -2087,8 +2087,8 @@ gW27hapZmE5de37scBs5/vGX9XlgV1cyeoCjO1m5VjSmJbJJanxTzFXDAVNQd8s7mFyPVei2Ywvm3uo8
    "file": "update/files/jmk-autoplay-hud-0.2.6.zip",
    "icon": "🧭",
    "name": "HUD · 계기판 길안내",
-   "sha256": "9328349fbdc7039225d783f09909f5212d9b2a65d87b194836cc293138b21819",
-   "size": 13140168,
+   "sha256": "2ea6888eace5f30eff85d83ba4ea61d982bc448ba646f622bc59c4ad77fdf2b9",
+   "size": 13138825,
    "version": "0.2.6"
   },
   "jmk-map-menu": {
@@ -2096,8 +2096,8 @@ gW27hapZmE5de37scBs5/vGX9XlgV1cyeoCjO1m5VjSmJbJJanxTzFXDAVNQd8s7mFyPVei2Ywvm3uo8
    "file": "update/files/jmk-map-menu-3.5.1.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
-   "sha256": "be563b4780e88c7b97baff41dd311ab71017fca9568256612d09b6df9b8e8b92",
-   "size": 626019,
+   "sha256": "e1410dd47feb1fd6a6928438f516f1f8eb7773c639a9ce4708fbf39cacb071ae",
+   "size": 625934,
    "version": "3.5.1"
   },
   "jmk-wifi": {
@@ -2112,13 +2112,13 @@ gW27hapZmE5de37scBs5/vGX9XlgV1cyeoCjO1m5VjSmJbJJanxTzFXDAVNQd8s7mFyPVei2Ywvm3uo8
   }
  },
  "published": "2026-12-04",
- "seq": 2026120403,
- "shared_codes": [
-  "BH62XGT6",
-  "JRDFLK6V",
-  "MYKWKGRS",
-  "N62HOTUI",
-  "NWQVMALR"
+ "seq": 2026120404,
+ "shared_code_hashes": [
+  "08139661d6d68afc34aaa5e189f38834",
+  "10a9edccf3637962530b6fe4cb8ee31f",
+  "b10a220b11e30010729106fdd09d005b",
+  "b92b63bb2814d318c586cc61843a16eb",
+  "e056eb4bbd99e4f8086093215d3e963f"
  ],
  "supporter_grant_hashes": {
   "*": [
@@ -3944,6 +3944,7 @@ gW27hapZmE5de37scBs5/vGX9XlgV1cyeoCjO1m5VjSmJbJJanxTzFXDAVNQd8s7mFyPVei2Ywvm3uo8
    "pa"
   ],
   "f3e7d74bd2436b6030e34c59d61b5f71": [
+   "cp",
    "pa"
   ],
   "f4573aa7f7ded3924aec01129428da59": [
@@ -4060,6 +4061,7 @@ gW27hapZmE5de37scBs5/vGX9XlgV1cyeoCjO1m5VjSmJbJJanxTzFXDAVNQd8s7mFyPVei2Ywvm3uo8
   "031b1a1f1aed58ac5255768ad3fe4374",
   "0396b46ea6da01381beb6905f3918d1f",
   "0414743770b9e25a2f2fff3e0fda4ced",
+  "07eb8b78f76e3783fcc7fb94232fbe46",
   "0ac3ab34527ba6c1232005f525253ffa",
   "0b78bbf7087bff21e5d5e2284fb0c5c2",
   "0cd91fa129b010d4cf4bf16fcee18b7d",
@@ -4172,10 +4174,12 @@ gW27hapZmE5de37scBs5/vGX9XlgV1cyeoCjO1m5VjSmJbJJanxTzFXDAVNQd8s7mFyPVei2Ywvm3uo8
   "d21745f4a0a76832a091e55665e0989e",
   "d33728cfd636cafe4ca4b1403acef98b",
   "d5529a43072490873d173d71ac6f7991",
+  "d71f32ed16d2edee4c7fc2d790ef91a4",
   "d86c66187d5b42e331adbe7bc698b012",
   "dbd52a5fcd9140ec0b1d405f4b7cc2fe",
   "ddf4230563a40d8bdccc90969aa8375d",
   "df19702a0931c87c19287cf9ef86c556",
+  "df364867987f3a33df9870fa7985fb6e",
   "e04d50bb32173147ee59027baff012a5",
   "e2368308e6dffc02455df801dccabbb5",
   "e268cd22ce2c37783cf8e7674050c15e",
