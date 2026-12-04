@@ -731,6 +731,11 @@
    "camp",
    "consent"
   ],
+  "MQ4HEV.KOR.0000.V038.001.260604": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "MQ4HEV.KOR.0000.V039.*": [
    "park"
   ],
@@ -2106,7 +2111,7 @@
   }
  },
  "published": "2026-12-04",
- "seq": 2026120402,
+ "seq": 2026120403,
  "shared_codes": [
   "BH62XGT6",
   "JRDFLK6V",
