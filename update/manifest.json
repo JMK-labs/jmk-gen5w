@@ -1123,11 +1123,11 @@
  "expiry": {
   "default_days": 183,
   "min_version": {
-   "jmk-ambient-sound": "2.7.8",
+   "jmk-ambient-sound": "3.0.0",
    "jmk-autoplay": "0.3.17",
    "jmk-autoplay-hud": "0.1.22",
    "jmk-map-menu": "3.6.0",
-   "jmk-wifi": "1.4.32"
+   "jmk-wifi": "2.0.0"
   },
   "pull": {
    "jmk-map-menu": {
@@ -1664,9 +1664,9 @@
  },
  "lp4_staged_packages": {
   "jmk-ambient-sound": {
-   "built": "2026-12-04",
+   "built": "2026-12-06",
    "depends": "jmk-map-menu,usb-handler@>=1.17.1",
-   "file": "update/files/jmk-ambient-sound-2.7.8.zip",
+   "file": "update/files/jmk-ambient-sound-3.0.0.zip",
    "groups": [
     "AEPEHEV.KOR.0000.V039.*",
     "AEPEPHEV.KOR.0000.V039.*",
@@ -1767,9 +1767,9 @@
    "min_nemesis": "1.17.1",
    "name": "Active Ambient",
    "pct": 100,
-   "sha256": "3c04581ea05434c36e66f643413c079c2f6ec14247202e4030fe847673832d66",
-   "size": 184960,
-   "version": "2.7.8"
+   "sha256": "e0c920ed6c43f04f0b47a05820132d797f2a59a7008517d70db87de93b462db6",
+   "size": 189172,
+   "version": "3.0.0"
   },
   "jmk-autoplay": {
    "built": "2026-12-02",
@@ -1951,9 +1951,9 @@
    "version": "0.3.19"
   },
   "jmk-wifi": {
-   "built": "2026-12-02",
+   "built": "2026-12-06",
    "depends": "jmk-map-menu,usb-handler@>=1.17.1,!jmk-autoplay@<=0.6.13",
-   "file": "update/files/jmk-wifi-1.7.2.zip",
+   "file": "update/files/jmk-wifi-2.0.0.zip",
    "groups": [
     "AEPEHEV.KOR.0000.V039.*",
     "AEPEPHEV.KOR.0000.V039.*",
@@ -2054,9 +2054,9 @@
    "min_nemesis": "1.17.1",
    "name": "Wi-Fi Driver",
    "pct": 100,
-   "sha256": "a30a821b3d77bddfb5c3312696033f87a0dae41cee6106232cc74c38902f3125",
-   "size": 3050097,
-   "version": "1.7.2"
+   "sha256": "6ec35e94a897193e7b564b130d2eb875db0c8bdf611123aeef872964ec0033a4",
+   "size": 3075795,
+   "version": "2.0.0"
   }
  },
  "packages": {
@@ -2111,7 +2111,7 @@
   }
  },
  "published": "2026-12-06",
- "seq": 2026120601,
+ "seq": 2026120602,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",

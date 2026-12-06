@@ -1,7 +1,21 @@
-uYUcPijC0TSm9If9KVc6PKFjLAZLCVfmW24ko2d75z+p4TJ6kaQXo9uKUv80apEIvKMwtwb2W51+DlMf1E5b/x8egCAWL7rp9sXpJqU3tUNAeGDS/Dozw5bHq3aLwzHepM/xSUCdQHJ30D6R+0ri0LQLvNY7ZpU0qAthOP/8+MiRmcQ8Kf/3gGBo2iH66BCL1Gn5HD3AEYIdVCs/jX9wLmU409xpK72ncb13ooNGEa1HjSYDxyrzJcwsx+jAb9X/9cyVDFFD2mc7Jk4mA9hRx7rxIl1c99weh1jp+oOGDBafUobulSxBRoVYVZy4jf+pOf3vyxJpIpAk19rPxs3bwLQ0k1GiNOT6g453OO0gBRrQN6pJpAU6shLuRrEo/IGYr0iPgfGfCVbFQj7tgNrDrZ3jifwNpK0gk0Y1jXHT9CyXtqJCsbimFZyxkOghB2j7UKCqn45OIZlv6+6t5+P2MXD4ChbXVL4Lm7he854eadA7+izlZ3p/BXi3TTHl4uvg
+bOuiXShM8AShGkLGbu1tYY5J5U3P3HhUU4QObjjVTeYGbkCvt5GnV5rjlm65YHiF5DoHdSH18abikmRyW6uwY+4Co+i8DOzUWWXD2akXz+IN166oDVAugd2roaep8INERHaR44J9jLR4D2apI5y0AMi/Qye8/GRaRUs5utC5ubjq5iMBAJqsfl5TKlAcwxdWmm50rAjRxThf2ag/LrhKBVtRQV9/Xlkkly/3Wd3afdnNH90oydGW1qfMAo0yMI2IkYbVwu2yNvl/6TwFmdBQAUF90CsHfbbuVlRk/BkL4o2iqJSmSqG9tjAqiMdthVx9Zj3ViCJFtECyDLyahfCZNlvCBXES0cP8xi+BDjS10bzw9AQYJYAsyP2shTC+b9KwHWQku4QCQfFCi4xKzAul3FEoOwbUmso0IUGLE+pbDQ3RHR5Y4bYjTtTDrOew/wGJPRMHvFtf0XMnjAdKzHnNOWZWBa9CzeLJYd7KKPVXZDqZSHhmWfTG1EcOYj3dsC78
 {
- "built": "2026-12-06T06:11:29Z",
+ "built": "2026-12-06T06:20:22Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-ambient-sound": {
+     "md": "# JMK 액티브 앰비언트 3.0.0 (필수)\n- 조명이 원래 색으로 돌아가는 중에 다른 동작과 겹치던 경우를 고쳤습니다.\n- 설치 전에 저장 공간과 설치 조건을 먼저 확인해, 설치 도중 실패하는 경우를 줄였습니다.\n- 업데이트 때 남던 임시 파일을 정리해 저장 공간을 확보합니다.\n- 다른 패키지와 함께 쓸 때의 안정성을 높였습니다.\n",
+     "version": "3.0.0"
+    },
+    "jmk-wifi": {
+     "md": "# Wi-Fi Driver 2.0.0 (필수)\n- 차 핫스팟이 일반 방식으로 켜져(Kia_Hotspot_… 등) CarPlay · Android Auto가 연결되지 않던 경우, 연결된 기기가 없을 때 무선 프로젝션용 방식으로 다시 켜서 연결되도록 고쳤습니다.\n- 동글을 쓰는 일부 차에서 부팅 때 차 핫스팟이 켜지지 않던 문제를 고쳤습니다.\n- 폰 핫스팟만 쓰려고 꺼 둔 차 핫스팟은 폰 연결이 끝나면 다시 켜집니다.\n- 호환성 모드를 직접 고르셨다면 다시 켜도 유지됩니다.\n- 안정성과 오류 기록을 개선했습니다.\n",
+     "version": "2.0.0"
+    }
+   },
+   "published": "2026-12-06",
+   "seq": 2026120602
+  },
   {
    "packages": {
     "jmk-map-menu": {
@@ -361,6 +375,6 @@ uYUcPijC0TSm9If9KVc6PKFjLAZLCVfmW24ko2d75z+p4TJ6kaQXo9uKUv80apEIvKMwtwb2W51+DlMf
    "seq": 2026112811
   }
  ],
- "rev": 25,
+ "rev": 26,
  "v": 1
 }
