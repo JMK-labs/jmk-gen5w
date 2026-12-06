@@ -1,7 +1,17 @@
-jp1UcjnEiZ9b+Mbk7Ou6WOfoInPdqALf1YfV7hiuOe+EDIuoBwqEwosasIcUzbpQUgpkc1xlRg51FfZRo/vdS5K1tL9cAmvKdDPBInO7m0vvGQ1Ef8k45pM5Cti6/ldGS1MRvKf/lZiUfQ5QThh4UuOfRvZe/mqoq317f34KuQQTrydYF4DOFDI2T/lyTyEFoXGF6UsgU6kurfeNN3pBGQzIpAOoHuUF9AwuRJoIdhXYNCNNVVFLxF+zJBo5oapY3Ersljdw51qN55sM5Lt7aM9ig4UG/JfwC/PHJ64FMZzUcpLC4Zo0esQjUmSb40SXe7DGZqxsJHd7pPCpo18XC2Gjmmo60V+eKnPX98ujgyqfdvOb8ZzPq3wwIm0pHM7B67zo1WerCIuRxEkknl6LmEcy9/VTbw6eEnTmLx7r8KyrCjtBUOwmKfHpEHXfD5jOjE6MLv+o+r9ioIqZ4mGg8VCmf0dMUHBEzMrYjFcqJSweAqMRaMkzMmBXdp++xLi2
+d4DoHKr1En6rMGErY9SOF4515gtrGVtYbGE/UE02dZ3DDERyl+Ku41q/NKRyQm7FIQ6wUN3lvHt2jHBfiR+XKPFiPkZQRV/bMXqwTfKXdX6UIBgJKpSyBhmysgH9kkyCP3F9Jo2C99Qn4LjzX3SB5RGBhL0gCvlDzOKWHsafT618uKgmeABgJYWucnEjuazK/EmSaWyABchSHLNyar7jOQ6MzWy+7iceOrJ+IosWIPWjUuZOgYyzr5fx+oDtIQNeVq8bmOXp8laleHKaShVFu9ZJwzXHRubrQ3NRzetRheJ0vglQyMCpirW6fdGwK0jxfX4r3UxHoITJJ4FuwNxnq+wgHdh4SUFS3ETJ940gLADBJmU3CwymgIwi9vTTzqpGb3zqGENbLgSOFwxmVdJVPLgE3sxNsB31QF/qiCfPMTsp40kcwQNA4tTIjHHLDR07RnaA15SNFk0ubmwjhaBDJngbK5+WjmI6LTdTnNmPruCDNb9/xFmWp593oAQSdu4b
 {
- "built": "2026-12-06T07:08:36Z",
+ "built": "2026-12-06T10:52:16Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-autoplay-hud": {
+     "md": "# HUD · 계기판 0.5.1\n- 예전 HUD를 쓰던 차에서 새 HUD가 설치되지 않던 문제를 고쳤습니다.\n",
+     "version": "0.5.1"
+    }
+   },
+   "published": "2026-12-06",
+   "seq": 2026120607
+  },
   {
    "packages": {
     "jmk-ambient-sound": {
@@ -377,6 +387,6 @@ jp1UcjnEiZ9b+Mbk7Ou6WOfoInPdqALf1YfV7hiuOe+EDIuoBwqEwosasIcUzbpQUgpkc1xlRg51FfZR
    "seq": 2026112811
   }
  ],
- "rev": 28,
+ "rev": 29,
  "v": 1
 }
