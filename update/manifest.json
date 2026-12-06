@@ -1207,6 +1207,7 @@
   "IGPE21.KOR.*": "V039",
   "IGPE21HEV.KOR.*": "V039",
   "IKFL.KOR.*": "V039",
+  "IKPE2.KOR.*": "V040",
   "JAPE2.KOR.*": "V040",
   "KA4.KOR.*": "V039",
   "KA422.KOR.*": "V039",
@@ -1887,6 +1888,7 @@
     "AEPEHEV.KOR.0000.V039.*",
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
+    "AX1EV.KOR.0000.V040.*",
     "CEEV.KOR.0000.V039.*",
     "CKPE.KOR.0000.V039.*",
     "CKPE22.KOR.0000.V039.*",
@@ -1914,6 +1916,7 @@
     "IGPE21.KOR.0000.V039.*",
     "IGPE21HEV.KOR.0000.V039.*",
     "IKFL.KOR.0000.V039.*",
+    "IKPE2.KOR.0000.V040.*",
     "JAPE2.KOR.0000.V040.*",
     "KA4.KOR.0000.V039.*",
     "KA422.KOR.0000.V039.*",
@@ -2111,7 +2114,7 @@
   }
  },
  "published": "2026-12-06",
- "seq": 2026120604,
+ "seq": 2026120605,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
