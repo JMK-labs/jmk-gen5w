@@ -14,14 +14,17 @@ USB 메모리 맨 위에 압축을 풉니다. 맨 위에 `NEMESIS.sh` 파일과 
 시동을 켜고 USB를 꽂습니다. NEMESIS 창에서 `NEMESIS.sh`를 실행합니다.
 
 ## 4. 기다리기
-아래 순서로 설치됩니다. 이미 있는 것은 업데이트됩니다.
+아래 순서로 설치됩니다. 이미 있는 것은 업데이트됩니다. NEMESIS가 하나씩 설치하니 몇 분 걸릴 수 있습니다. 끝날 때까지 USB를 빼지 마세요.
 
 1. JMK 런처 메뉴
-2. Active Ambient
-3. Wi-Fi Driver
-4. Wireless AutoPlay + HUD · 계기판 길안내
+2. Wireless AutoPlay
+3. HUD · 계기판 길안내
+4. Wi-Fi Driver
+5. Active Ambient
 
-다 끝나면 헤드유닛이 스스로 다시 시작합니다.
+다 끝나면 헤드유닛이 한 번 다시 시작합니다(NEMESIS가 25초 안내를 띄울 수 있습니다).
+
+- **NEMESIS 1.17.1 이상**이 필요합니다. 그보다 낮으면 런처 메뉴만 설치합니다. NEMESIS 1.17.2로 올린 뒤 USB로 다시 설치해 주세요.
 
 ## 5. USB 빼고 동글 꽂기
 USB 메모리를 빼고 Wi-Fi 동글을 꽂습니다. AX900급 동글은 꽂은 채로 헤드유닛을 켜야 잡힙니다. 켠 뒤에 꽂았으면 재부팅하세요.
@@ -45,6 +48,8 @@ USB 메모리를 빼고 Wi-Fi 동글을 꽂습니다. AX900급 동글은 꽂은 
 | Leafia · 단풍 · HMG-API 등 다른 무선 프로젝션 | Wireless AutoPlay · HUD |
 | 다른 USB Wi-Fi 패키지 | Wi-Fi Driver |
 | 한국 모드 앱 | Wi-Fi Driver · Wireless AutoPlay (런처 메뉴와 앰비언트만 설치) |
+
+옛 방식으로 설치된 프로그램과 아직 열리지 않은 차종의 프로그램도 건너뜁니다. 옛 방식으로 설치된 것은 **설정** → **업데이트**에서 마저 설치해 주세요.
 
 1. 그 앱을 먼저 제거하고 재부팅합니다.
 2. 다시 설치합니다.
