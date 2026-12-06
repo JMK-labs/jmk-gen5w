@@ -1849,6 +1849,7 @@
     "NEEV.KOR.0000.V040.*",
     "NQ5.KOR.0000.V039.*",
     "NQ5HEV.KOR.0000.V039.*",
+    "NQ5HEV.KOR.0000.V040.*",
     "NX4.KOR.0000.V036.*",
     "NX4.KOR.0000.V039.*",
     "NX4HEV.KOR.0000.V039.*",
@@ -1931,6 +1932,7 @@
     "NEEV.KOR.0000.V040.*",
     "NQ5.KOR.0000.V039.*",
     "NQ5HEV.KOR.0000.V039.*",
+    "NQ5HEV.KOR.0000.V040.*",
     "NX4.KOR.0000.V039.*",
     "NX4HEV.KOR.0000.V039.*",
     "OSPE.KOR.0000.V039.*",
@@ -2114,7 +2116,7 @@
   }
  },
  "published": "2026-12-06",
- "seq": 2026120605,
+ "seq": 2026120606,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
