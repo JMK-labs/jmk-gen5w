@@ -1,7 +1,21 @@
-bOuiXShM8AShGkLGbu1tYY5J5U3P3HhUU4QObjjVTeYGbkCvt5GnV5rjlm65YHiF5DoHdSH18abikmRyW6uwY+4Co+i8DOzUWWXD2akXz+IN166oDVAugd2roaep8INERHaR44J9jLR4D2apI5y0AMi/Qye8/GRaRUs5utC5ubjq5iMBAJqsfl5TKlAcwxdWmm50rAjRxThf2ag/LrhKBVtRQV9/Xlkkly/3Wd3afdnNH90oydGW1qfMAo0yMI2IkYbVwu2yNvl/6TwFmdBQAUF90CsHfbbuVlRk/BkL4o2iqJSmSqG9tjAqiMdthVx9Zj3ViCJFtECyDLyahfCZNlvCBXES0cP8xi+BDjS10bzw9AQYJYAsyP2shTC+b9KwHWQku4QCQfFCi4xKzAul3FEoOwbUmso0IUGLE+pbDQ3RHR5Y4bYjTtTDrOew/wGJPRMHvFtf0XMnjAdKzHnNOWZWBa9CzeLJYd7KKPVXZDqZSHhmWfTG1EcOYj3dsC78
+F87OFaNi5rr5b4uQUu+osiwm+z5vmOZJRNUuyM3CiGj5IAn3l29zsFNFuRBYV4XOp0D4+SWgdcVyHm9KWcarAYs7BP0KPwIXkOQEGvoNS0Jr02Pw4HTlmbGYjRZ+ryAA03iKzNjj2w47fqyajjV6zpFFWuxjSYsG4ZRfZqSz6El440Pv1uP/wZ3uQuX8zkWzJKU39QNx/ZJS3JB6aZdvRj4Sx9K58FsLvaSk/mxol9lFK/4C2ymalEh0R0iTOwJTlsHyCDbNWukjPPpGo+S/09u33T1kEqa8k7/A3JQphimlJ7/g6lKhS9C17IugtUfZhO0ZYantMOw4u943Q6j6WnwsoBJM5wYeoiLD1ZH8PbAaMBitKJcAE+PlCkHUOkt9QRCIUU8Bx3UrjYjM3WgER0r9UGEZkHjOzl9C7E3YiiHphY16KtKG4oGzqMT95f1QcWMrnclP+OYg8T6rJa43l7eJl37Lj6dWKxqxzX+5Eo+nf21CKRfHGsSiJ70IO80J
 {
- "built": "2026-12-06T06:20:22Z",
+ "built": "2026-12-06T06:53:49Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-autoplay": {
+     "md": "# Wireless AutoPlay 1.0.0 (필수)\n- CarPlay · Android Auto를 연결할 때 차 핫스팟이 준비될 때까지 잠시 기다린 뒤 연결해, 연결이 더 잘 됩니다.\n- AutoPlay를 지우거나 업데이트할 때 차 핫스팟 이름 · 비밀번호를 새로 만들지 않습니다. 쓰시던 설정이 그대로 남습니다.\n- 설치할 수 없을 때 원인과 조치 방법을 더 자세히 알려 줍니다.\n- 연결이 안 될 때 원인을 찾을 수 있도록 기록을 보강했습니다.\n- HUD · 계기판 0.5.0을 지원합니다.\n",
+     "version": "1.0.0"
+    },
+    "jmk-autoplay-hud": {
+     "md": "# HUD · 계기판 0.5.0 (필수)\n- 계기판과 HUD에 늘 같은 길안내가 나오도록 고쳤습니다.\n- 갈림길 · 진입로 화살표가 계기판과 HUD에서 같은 방향으로 나옵니다.\n- CarPlay에서 차선 안내를 지금 회전에 맞는 것만 보여 줍니다. 앞뒤 회전의 차선이 잘못 보이던 경우가 줄어듭니다.\n- CarPlay(네이버 지도 등)에서 길안내 그림이 멈추던 문제를 고쳤습니다.\n- 고가차도 옆길 등 시설 안내가 가까워져도 순정과 같은 그림으로 나옵니다.\n- 설치가 맞지 않는 차에서는 순정 그대로 두고, 옛 버전에서 옮길 때 더 안전하게 바꿉니다.\n- 설치 직후 잘못 나오던 오류 안내를 없앴습니다.\n- Wireless AutoPlay 1.0.0 이상이 필요합니다.\n",
+     "version": "0.5.0"
+    }
+   },
+   "published": "2026-12-06",
+   "seq": 2026120603
+  },
   {
    "packages": {
     "jmk-ambient-sound": {
@@ -375,6 +389,6 @@ bOuiXShM8AShGkLGbu1tYY5J5U3P3HhUU4QObjjVTeYGbkCvt5GnV5rjlm65YHiF5DoHdSH18abikmRy
    "seq": 2026112811
   }
  ],
- "rev": 26,
+ "rev": 27,
  "v": 1
 }

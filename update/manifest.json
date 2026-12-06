@@ -1124,8 +1124,8 @@
   "default_days": 183,
   "min_version": {
    "jmk-ambient-sound": "3.0.0",
-   "jmk-autoplay": "0.3.17",
-   "jmk-autoplay-hud": "0.1.22",
+   "jmk-autoplay": "1.0.0",
+   "jmk-autoplay-hud": "0.5.0",
    "jmk-map-menu": "3.6.0",
    "jmk-wifi": "2.0.0"
   },
@@ -1772,9 +1772,9 @@
    "version": "3.0.0"
   },
   "jmk-autoplay": {
-   "built": "2026-12-02",
+   "built": "2026-12-06",
    "depends": "jmk-map-menu,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa,!wireless.projection,!korea.projection,!hmgapi.wireless-carplay-aa,!wireless.cp.aa.neev.kor",
-   "file": "update/files/jmk-autoplay-0.6.17.zip",
+   "file": "update/files/jmk-autoplay-1.0.0.zip",
    "groups": [
     "AEPEHEV.KOR.0000.V039.*",
     "AEPEPHEV.KOR.0000.V039.*",
@@ -1875,14 +1875,14 @@
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "1ab5f3e35f5ebc761a005263925535f3df569f0295dbcf4d40be6d298767edc7",
-   "size": 165471,
-   "version": "0.6.17"
+   "sha256": "ff48475069c63e8b368413c558c0b2128e75b2adeaa9192bcc61d8e794c1b680",
+   "size": 191583,
+   "version": "1.0.0"
   },
   "jmk-autoplay-hud": {
-   "built": "2026-12-02",
-   "depends": "jmk-autoplay@>=0.6.15,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa",
-   "file": "update/files/jmk-autoplay-hud-0.3.19.zip",
+   "built": "2026-12-06",
+   "depends": "jmk-autoplay@>=1.0.0,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa",
+   "file": "update/files/jmk-autoplay-hud-0.5.0.zip",
    "groups": [
     "AEPEHEV.KOR.0000.V039.*",
     "AX1.KOR.0000.V039.*",
@@ -1946,9 +1946,9 @@
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
    "pct": 100,
-   "sha256": "781f35ca26240368e5d3385a0b6e1d3b78694670d00a08668848442f58cd3df7",
-   "size": 3820389,
-   "version": "0.3.19"
+   "sha256": "1ac1ba3a1b503dbd8ded8399cbb8d99909fc3fa903abc11f36d53f402bab8b40",
+   "size": 3870730,
+   "version": "0.5.0"
   },
   "jmk-wifi": {
    "built": "2026-12-06",
@@ -2111,7 +2111,7 @@
   }
  },
  "published": "2026-12-06",
- "seq": 2026120602,
+ "seq": 2026120603,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",

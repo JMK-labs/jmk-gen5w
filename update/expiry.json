@@ -6,8 +6,8 @@
   "jmk-ambient-sound": "3.0.0",
   "jmk-wifi": "2.0.0",
   "jmk-map-menu": "3.6.0",
-  "jmk-autoplay": "0.3.17",
-  "jmk-autoplay-hud": "0.1.22"
+  "jmk-autoplay": "1.0.0",
+  "jmk-autoplay-hud": "0.5.0"
  },
  "pull": {
   "jmk-map-menu": {
