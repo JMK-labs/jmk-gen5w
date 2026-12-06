@@ -1,4 +1,4 @@
-lZ3qMnSLTu6g6LbDD2QxwCSyRuolk/hjKwviGe8LeYnmW5Lvkde4ZV4OjhW8RmFjWlztlIFjMor6Se2Y9jmRotsbkV8vHUU1Ii9MKdHorkyZXUPsKx/Xs7QcdoZBEgZu+85TKii3S49dKOyafZePiKkf7g8W4H3/xVkNSfL25A1V712RDidDd4D4aZIPo3h+s0h3ZpzhA4V3KUtEyOmgirwdkVSd+Gvp5aFYrs4GvXlAzlXRghV2BHThZsu+qmJm7quubWoRtyG2YNkO6A4hgFQNlxvZN/Yuk+SHskhyZmbGFjfrwtZGhPjhDpG4A6CUem0Rld8POKtYEOWdQjwEI+1T86qGcGRQNn3jPjqF71EeYzmvTqElLZDx3p4m+4Vb4RmHUW6bfil4UPInH4ZkCUTouktj8qDvQVx76lJHq5UQ5lRuPc+jDekMbFo+eiDBEgfZxGmzoUgqmDJR3AG2A4o+EaZAkDt+tiwwisBCrjKuh8Mf8xQq5Hnc3+OEoISp
+NIg2gAbRa0CsdwtD1uen0G27dosGF7brsQy2mKWEggM65HClgkMS+B1Fu7Y2rM5XA0q3ktW4XIptgwumFPagw/4eNicmBwjKaR+Al4g9aWTTAFtCrf6bM5tUhlFO+QlRDL7sDW6ue6b5DxQlIHz9tgKu4SSW1BaGCsruddhtL4E6FomBTjCpwUtMnKXZ/j8/vWeSHIwRBeJJGyK6XI44Kzt0imJQdKiHEqfgT6Fpp3KT69Y8ma07TQFShc6oIz1F6jJwVNTWpCWdPzEc61TztmZbEPgQE3QPmmzlOwNznin/KDZJJObgFxQDQ4JFQH2sRZdEkQPXlQYgD1kWCsvX3Scvq5UGLpfjk5AVTcW6Yyeczr/6v6xuMUCVP9u/npGY2bey753bS+iqCImHQ/ZYwwv60qaybZB3HGgcnzJPxdSxkNv/4U54Aii08g2FW2QDTTyzlVOsLIRH/bBkQt/P11sNJf3q/plh5v7x6l4v/BBW21L+1yVgdwUEhtL9bjxE
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -1193,8 +1193,10 @@ lZ3qMnSLTu6g6LbDD2QxwCSyRuolk/hjKwviGe8LeYnmW5Lvkde4ZV4OjhW8RmFjWlztlIFjMor6Se2Y
   "CVEV.KOR.*": "V039",
   "DE22EV.KOR.*": "V039",
   "DEEVPBV.KOR.*": "V039",
+  "DEPEHEV.KOR.*": "V039",
   "DL3.KOR.*": "V039",
   "DL322.KOR.*": "V039",
+  "DL3HEV.KOR.*": "V039",
   "DL3HEV22.KOR.*": "V039",
   "DN8.KOR.*": "V039",
   "DN822.KOR.*": "V039",
@@ -1203,10 +1205,12 @@ lZ3qMnSLTu6g6LbDD2QxwCSyRuolk/hjKwviGe8LeYnmW5Lvkde4ZV4OjhW8RmFjWlztlIFjMor6Se2Y
   "GL3HEV.KOR.*": "V039",
   "HM21.KOR.*": "V039",
   "HM22.KOR.*": "V039",
+  "HMPE2.KOR.*": "V039",
   "HREV22.KOR.*": "V039",
   "IGPE.KOR.*": "V039",
   "IGPE21.KOR.*": "V039",
   "IGPE21HEV.KOR.*": "V039",
+  "IGPEHEV.KOR.*": "V039",
   "IKFL.KOR.*": "V039",
   "IKPE2.KOR.*": "V040",
   "JAPE2.KOR.*": "V040",
@@ -1230,8 +1234,10 @@ lZ3qMnSLTu6g6LbDD2QxwCSyRuolk/hjKwviGe8LeYnmW5Lvkde4ZV4OjhW8RmFjWlztlIFjMor6Se2Y
   "SG2HEV.KOR.*": "V039",
   "SP222.KOR.*": "V039",
   "SP2PE.KOR.*": "V039",
+  "TMHEV.KOR.*": "V039",
   "US4.KOR.*": "V039",
   "US424.KOR.*": "V039",
+  "YGPE.KOR.*": "V039",
   "YGPEHEV.KOR.*": "V039"
  },
  "integrity_lock": true,
@@ -1820,6 +1826,7 @@ lZ3qMnSLTu6g6LbDD2QxwCSyRuolk/hjKwviGe8LeYnmW5Lvkde4ZV4OjhW8RmFjWlztlIFjMor6Se2Y
     "GL3HEV.KOR.0000.V039.*",
     "HM21.KOR.0000.V039.*",
     "HM22.KOR.0000.V039.*",
+    "HMPE2.KOR.0000.V039.*",
     "HREV22.KOR.0000.V039.*",
     "IGPE.KOR.0000.V038.*",
     "IGPE.KOR.0000.V039.*",
@@ -1885,7 +1892,7 @@ lZ3qMnSLTu6g6LbDD2QxwCSyRuolk/hjKwviGe8LeYnmW5Lvkde4ZV4OjhW8RmFjWlztlIFjMor6Se2Y
   "jmk-autoplay-hud": {
    "built": "2026-12-06",
    "depends": "jmk-autoplay@>=1.0.0,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa",
-   "file": "update/files/jmk-autoplay-hud-0.5.0.zip",
+   "file": "update/files/jmk-autoplay-hud-0.5.1.zip",
    "groups": [
     "AEPEHEV.KOR.0000.V039.*",
     "AX1.KOR.0000.V039.*",
@@ -1903,8 +1910,10 @@ lZ3qMnSLTu6g6LbDD2QxwCSyRuolk/hjKwviGe8LeYnmW5Lvkde4ZV4OjhW8RmFjWlztlIFjMor6Se2Y
     "CVEV.KOR.0000.V040.*",
     "DE22EV.KOR.0000.V039.*",
     "DEEVPBV.KOR.0000.V039.*",
+    "DEPEHEV.KOR.0000.V039.*",
     "DL3.KOR.0000.V039.*",
     "DL322.KOR.0000.V039.*",
+    "DL3HEV.KOR.0000.V039.*",
     "DL3HEV22.KOR.0000.V039.*",
     "DN8.KOR.0000.V039.*",
     "DN822.KOR.0000.V039.*",
@@ -1913,10 +1922,12 @@ lZ3qMnSLTu6g6LbDD2QxwCSyRuolk/hjKwviGe8LeYnmW5Lvkde4ZV4OjhW8RmFjWlztlIFjMor6Se2Y
     "GL3HEV.KOR.0000.V039.*",
     "HM21.KOR.0000.V039.*",
     "HM22.KOR.0000.V039.*",
+    "HMPE2.KOR.0000.V039.*",
     "HREV22.KOR.0000.V039.*",
     "IGPE.KOR.0000.V039.*",
     "IGPE21.KOR.0000.V039.*",
     "IGPE21HEV.KOR.0000.V039.*",
+    "IGPEHEV.KOR.0000.V039.*",
     "IKFL.KOR.0000.V039.*",
     "IKPE2.KOR.0000.V040.*",
     "JAPE2.KOR.0000.V040.*",
@@ -1943,8 +1954,10 @@ lZ3qMnSLTu6g6LbDD2QxwCSyRuolk/hjKwviGe8LeYnmW5Lvkde4ZV4OjhW8RmFjWlztlIFjMor6Se2Y
     "SG2HEV.KOR.0000.V039.*",
     "SP222.KOR.0000.V039.*",
     "SP2PE.KOR.0000.V039.*",
+    "TMHEV.KOR.0000.V039.*",
     "US4.KOR.0000.V039.*",
     "US424.KOR.0000.V039.*",
+    "YGPE.KOR.0000.V039.*",
     "YGPEHEV.KOR.0000.V039.*"
    ],
    "icon": "🧭",
@@ -1952,9 +1965,9 @@ lZ3qMnSLTu6g6LbDD2QxwCSyRuolk/hjKwviGe8LeYnmW5Lvkde4ZV4OjhW8RmFjWlztlIFjMor6Se2Y
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
    "pct": 100,
-   "sha256": "1ac1ba3a1b503dbd8ded8399cbb8d99909fc3fa903abc11f36d53f402bab8b40",
-   "size": 3870730,
-   "version": "0.5.0"
+   "sha256": "e021e574995601abee32ac8fb8f94409456b279449efa0a37d24b66965968fe8",
+   "size": 3872022,
+   "version": "0.5.1"
   },
   "jmk-wifi": {
    "built": "2026-12-06",
@@ -2117,7 +2130,7 @@ lZ3qMnSLTu6g6LbDD2QxwCSyRuolk/hjKwviGe8LeYnmW5Lvkde4ZV4OjhW8RmFjWlztlIFjMor6Se2Y
   }
  },
  "published": "2026-12-06",
- "seq": 2026120606,
+ "seq": 2026120607,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
