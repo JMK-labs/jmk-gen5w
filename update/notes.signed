@@ -1,9 +1,13 @@
-F87OFaNi5rr5b4uQUu+osiwm+z5vmOZJRNUuyM3CiGj5IAn3l29zsFNFuRBYV4XOp0D4+SWgdcVyHm9KWcarAYs7BP0KPwIXkOQEGvoNS0Jr02Pw4HTlmbGYjRZ+ryAA03iKzNjj2w47fqyajjV6zpFFWuxjSYsG4ZRfZqSz6El440Pv1uP/wZ3uQuX8zkWzJKU39QNx/ZJS3JB6aZdvRj4Sx9K58FsLvaSk/mxol9lFK/4C2ymalEh0R0iTOwJTlsHyCDbNWukjPPpGo+S/09u33T1kEqa8k7/A3JQphimlJ7/g6lKhS9C17IugtUfZhO0ZYantMOw4u943Q6j6WnwsoBJM5wYeoiLD1ZH8PbAaMBitKJcAE+PlCkHUOkt9QRCIUU8Bx3UrjYjM3WgER0r9UGEZkHjOzl9C7E3YiiHphY16KtKG4oGzqMT95f1QcWMrnclP+OYg8T6rJa43l7eJl37Lj6dWKxqxzX+5Eo+nf21CKRfHGsSiJ70IO80J
+jp1UcjnEiZ9b+Mbk7Ou6WOfoInPdqALf1YfV7hiuOe+EDIuoBwqEwosasIcUzbpQUgpkc1xlRg51FfZRo/vdS5K1tL9cAmvKdDPBInO7m0vvGQ1Ef8k45pM5Cti6/ldGS1MRvKf/lZiUfQ5QThh4UuOfRvZe/mqoq317f34KuQQTrydYF4DOFDI2T/lyTyEFoXGF6UsgU6kurfeNN3pBGQzIpAOoHuUF9AwuRJoIdhXYNCNNVVFLxF+zJBo5oapY3Ersljdw51qN55sM5Lt7aM9ig4UG/JfwC/PHJ64FMZzUcpLC4Zo0esQjUmSb40SXe7DGZqxsJHd7pPCpo18XC2Gjmmo60V+eKnPX98ujgyqfdvOb8ZzPq3wwIm0pHM7B67zo1WerCIuRxEkknl6LmEcy9/VTbw6eEnTmLx7r8KyrCjtBUOwmKfHpEHXfD5jOjE6MLv+o+r9ioIqZ4mGg8VCmf0dMUHBEzMrYjFcqJSweAqMRaMkzMmBXdp++xLi2
 {
- "built": "2026-12-06T06:53:49Z",
+ "built": "2026-12-06T07:08:36Z",
  "releases": [
   {
    "packages": {
+    "jmk-ambient-sound": {
+     "md": "# JMK 액티브 앰비언트 3.0.0 (필수)\n- 조명이 원래 색으로 돌아가는 중에 다른 동작과 겹치던 경우를 고쳤습니다.\n- 설치 전에 저장 공간과 설치 조건을 먼저 확인해, 설치 도중 실패하는 경우를 줄였습니다.\n- 업데이트 때 남던 임시 파일을 정리해 저장 공간을 확보합니다.\n- 다른 패키지와 함께 쓸 때의 안정성을 높였습니다.\n",
+     "version": "3.0.0"
+    },
     "jmk-autoplay": {
      "md": "# Wireless AutoPlay 1.0.0 (필수)\n- CarPlay · Android Auto를 연결할 때 차 핫스팟이 준비될 때까지 잠시 기다린 뒤 연결해, 연결이 더 잘 됩니다.\n- AutoPlay를 지우거나 업데이트할 때 차 핫스팟 이름 · 비밀번호를 새로 만들지 않습니다. 쓰시던 설정이 그대로 남습니다.\n- 설치할 수 없을 때 원인과 조치 방법을 더 자세히 알려 줍니다.\n- 연결이 안 될 때 원인을 찾을 수 있도록 기록을 보강했습니다.\n- HUD · 계기판 0.5.0을 지원합니다.\n",
      "version": "1.0.0"
@@ -11,16 +15,10 @@ F87OFaNi5rr5b4uQUu+osiwm+z5vmOZJRNUuyM3CiGj5IAn3l29zsFNFuRBYV4XOp0D4+SWgdcVyHm9K
     "jmk-autoplay-hud": {
      "md": "# HUD · 계기판 0.5.0 (필수)\n- 계기판과 HUD에 늘 같은 길안내가 나오도록 고쳤습니다.\n- 갈림길 · 진입로 화살표가 계기판과 HUD에서 같은 방향으로 나옵니다.\n- CarPlay에서 차선 안내를 지금 회전에 맞는 것만 보여 줍니다. 앞뒤 회전의 차선이 잘못 보이던 경우가 줄어듭니다.\n- CarPlay(네이버 지도 등)에서 길안내 그림이 멈추던 문제를 고쳤습니다.\n- 고가차도 옆길 등 시설 안내가 가까워져도 순정과 같은 그림으로 나옵니다.\n- 설치가 맞지 않는 차에서는 순정 그대로 두고, 옛 버전에서 옮길 때 더 안전하게 바꿉니다.\n- 설치 직후 잘못 나오던 오류 안내를 없앴습니다.\n- Wireless AutoPlay 1.0.0 이상이 필요합니다.\n",
      "version": "0.5.0"
-    }
-   },
-   "published": "2026-12-06",
-   "seq": 2026120603
-  },
-  {
-   "packages": {
-    "jmk-ambient-sound": {
-     "md": "# JMK 액티브 앰비언트 3.0.0 (필수)\n- 조명이 원래 색으로 돌아가는 중에 다른 동작과 겹치던 경우를 고쳤습니다.\n- 설치 전에 저장 공간과 설치 조건을 먼저 확인해, 설치 도중 실패하는 경우를 줄였습니다.\n- 업데이트 때 남던 임시 파일을 정리해 저장 공간을 확보합니다.\n- 다른 패키지와 함께 쓸 때의 안정성을 높였습니다.\n",
-     "version": "3.0.0"
+    },
+    "jmk-map-menu": {
+     "md": "# JMK 런처 메뉴 3.6.0 (필수)\n\n## 새 기능\n- 미디어 팝업과 바로가기를 실험실에서 설정 › 메뉴로 옮겼습니다. 이제 모든 분이 쓸 수 있습니다.\n- 미디어 팝업 카드를 길게 누르면 위치 변경 · 잠깐 숨기기 · 설정 버튼이 나옵니다.\n- 미디어 팝업 크기는 설정에서 작게 · 중간 · 크게 중에 고릅니다. 팝업은 늘 마지막에 둔 자리에 뜹니다.\n- 실험실에 미디어 팝업 +를 추가했습니다. 화면별 크기 · 위치, 화면별 끄기, 화면 터치 시 잠깐 숨기기를 쓸 수 있습니다. 켜면 기본 미디어 팝업도 함께 켜집니다.\n- 커스텀 워머창 +를 실험실에서 설정 › 메뉴로 옮겼습니다.\n- 설정 › HUD의 모든 항목을 모든 차에서 바꿀 수 있습니다.\n- 와이드 화면 홈에 런처 기능 칸을 추가했습니다. 누르면 설정 › 메뉴로 갑니다. 차박 모드 칸은 절반 크기가 됩니다.\n\n## 개선\n- 공조 화면 등에서 미디어 팝업 버튼이 카드를 가리던 문제를 고쳤습니다.\n- 일시정지 뒤 재생 버튼이 바뀌지 않던 문제와, 긴 곡 제목이 다음 곡으로 바뀌지 않던 문제를 고쳤습니다.\n- Wi-Fi 화면에서 호환성 모드일 때 무선 CarPlay · Android Auto를 쓸 수 없다고 알려 줍니다.\n- NEMESIS 1.16을 쓰는 차에는 새 버전을 받으려면 NEMESIS 1.17.2로 업데이트하라고 알려 줍니다.\n- HUD 미리보기에서 차선이 계기판처럼 아래쪽에 보입니다.\n- 설치 · 업데이트 뒤의 저장과 기록을 보강했습니다.\n",
+     "version": "3.6.0"
     },
     "jmk-wifi": {
      "md": "# Wi-Fi Driver 2.0.0 (필수)\n- 차 핫스팟이 일반 방식으로 켜져(Kia_Hotspot_… 등) CarPlay · Android Auto가 연결되지 않던 경우, 연결된 기기가 없을 때 무선 프로젝션용 방식으로 다시 켜서 연결되도록 고쳤습니다.\n- 동글을 쓰는 일부 차에서 부팅 때 차 핫스팟이 켜지지 않던 문제를 고쳤습니다.\n- 폰 핫스팟만 쓰려고 꺼 둔 차 핫스팟은 폰 연결이 끝나면 다시 켜집니다.\n- 호환성 모드를 직접 고르셨다면 다시 켜도 유지됩니다.\n- 안정성과 오류 기록을 개선했습니다.\n",
@@ -28,17 +26,7 @@ F87OFaNi5rr5b4uQUu+osiwm+z5vmOZJRNUuyM3CiGj5IAn3l29zsFNFuRBYV4XOp0D4+SWgdcVyHm9K
     }
    },
    "published": "2026-12-06",
-   "seq": 2026120602
-  },
-  {
-   "packages": {
-    "jmk-map-menu": {
-     "md": "# JMK 런처 메뉴 3.6.0 (필수)\n\n## 새 기능\n- 미디어 팝업과 바로가기를 실험실에서 설정 › 메뉴로 옮겼습니다. 이제 모든 분이 쓸 수 있습니다.\n- 미디어 팝업 카드를 길게 누르면 위치 변경 · 잠깐 숨기기 · 설정 버튼이 나옵니다.\n- 미디어 팝업 크기는 설정에서 작게 · 중간 · 크게 중에 고릅니다. 팝업은 늘 마지막에 둔 자리에 뜹니다.\n- 실험실에 미디어 팝업 +를 추가했습니다. 화면별 크기 · 위치, 화면별 끄기, 화면 터치 시 잠깐 숨기기를 쓸 수 있습니다. 켜면 기본 미디어 팝업도 함께 켜집니다.\n- 커스텀 워머창 +를 실험실에서 설정 › 메뉴로 옮겼습니다.\n- 설정 › HUD의 모든 항목을 모든 차에서 바꿀 수 있습니다.\n- 와이드 화면 홈에 런처 기능 칸을 추가했습니다. 누르면 설정 › 메뉴로 갑니다. 차박 모드 칸은 절반 크기가 됩니다.\n\n## 개선\n- 공조 화면 등에서 미디어 팝업 버튼이 카드를 가리던 문제를 고쳤습니다.\n- 일시정지 뒤 재생 버튼이 바뀌지 않던 문제와, 긴 곡 제목이 다음 곡으로 바뀌지 않던 문제를 고쳤습니다.\n- Wi-Fi 화면에서 호환성 모드일 때 무선 CarPlay · Android Auto를 쓸 수 없다고 알려 줍니다.\n- NEMESIS 1.16을 쓰는 차에는 새 버전을 받으려면 NEMESIS 1.17.2로 업데이트하라고 알려 줍니다.\n- HUD 미리보기에서 차선이 계기판처럼 아래쪽에 보입니다.\n- 설치 · 업데이트 뒤의 저장과 기록을 보강했습니다.\n",
-     "version": "3.6.0"
-    }
-   },
-   "published": "2026-12-06",
-   "seq": 2026120601
+   "seq": 2026120603
   },
   {
    "packages": {
@@ -389,6 +377,6 @@ F87OFaNi5rr5b4uQUu+osiwm+z5vmOZJRNUuyM3CiGj5IAn3l29zsFNFuRBYV4XOp0D4+SWgdcVyHm9K
    "seq": 2026112811
   }
  ],
- "rev": 27,
+ "rev": 28,
  "v": 1
 }
