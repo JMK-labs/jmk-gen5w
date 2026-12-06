@@ -1,7 +1,17 @@
-G7BLSAw2Nh7hMFzsFIyf1iitPiejE7UvILINkT6vigXuSLnS0qtdfKMqNfPZRt2XxOZ6T8qOdzjQIVJEVQ91XGd0TmKYf7RBS/gZo5fJPm4VyzSHihbLhd3ugNv2O9vA+AA5hozhqkdVNjoCXyN5kY9xFWpokaV0mdkxzg2rx9XgFHDbCAsTHr/gXigQYKKsGfXpfGlmG8v5vBXLioifHnu/6cqQVnD4QszAeq9birEWBtZqEyO/EUGApoOvzdw/yNkik1+vl028VdQgbwV+j16vv/czdAnCBSFaDp7WfO5pS4w8qZCi/SWbs6Rvmn/hhPlLzvlPRPY2yEgOj26iYCo2Z+pFTkm0W5XXfS+AZQzzzsoF4REkCdqrlcIfrJM+FxVqKEYxImHUZ8cB1PNsnmjxFPqrn7bJqAuBYAUBJlNDFgSNQ1w4ViYeds1iumyuJstyYhjJ51ur2v96g7tvUWuAR7L1zlgGO81JReTsbolpXR8IcgpmeBaM+SYOHBrH
+uYUcPijC0TSm9If9KVc6PKFjLAZLCVfmW24ko2d75z+p4TJ6kaQXo9uKUv80apEIvKMwtwb2W51+DlMf1E5b/x8egCAWL7rp9sXpJqU3tUNAeGDS/Dozw5bHq3aLwzHepM/xSUCdQHJ30D6R+0ri0LQLvNY7ZpU0qAthOP/8+MiRmcQ8Kf/3gGBo2iH66BCL1Gn5HD3AEYIdVCs/jX9wLmU409xpK72ncb13ooNGEa1HjSYDxyrzJcwsx+jAb9X/9cyVDFFD2mc7Jk4mA9hRx7rxIl1c99weh1jp+oOGDBafUobulSxBRoVYVZy4jf+pOf3vyxJpIpAk19rPxs3bwLQ0k1GiNOT6g453OO0gBRrQN6pJpAU6shLuRrEo/IGYr0iPgfGfCVbFQj7tgNrDrZ3jifwNpK0gk0Y1jXHT9CyXtqJCsbimFZyxkOghB2j7UKCqn45OIZlv6+6t5+P2MXD4ChbXVL4Lm7he854eadA7+izlZ3p/BXi3TTHl4uvg
 {
- "built": "2026-12-03T18:17:59Z",
+ "built": "2026-12-06T06:11:29Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-map-menu": {
+     "md": "# JMK 런처 메뉴 3.6.0 (필수)\n\n## 새 기능\n- 미디어 팝업과 바로가기를 실험실에서 설정 › 메뉴로 옮겼습니다. 이제 모든 분이 쓸 수 있습니다.\n- 미디어 팝업 카드를 길게 누르면 위치 변경 · 잠깐 숨기기 · 설정 버튼이 나옵니다.\n- 미디어 팝업 크기는 설정에서 작게 · 중간 · 크게 중에 고릅니다. 팝업은 늘 마지막에 둔 자리에 뜹니다.\n- 실험실에 미디어 팝업 +를 추가했습니다. 화면별 크기 · 위치, 화면별 끄기, 화면 터치 시 잠깐 숨기기를 쓸 수 있습니다. 켜면 기본 미디어 팝업도 함께 켜집니다.\n- 커스텀 워머창 +를 실험실에서 설정 › 메뉴로 옮겼습니다.\n- 설정 › HUD의 모든 항목을 모든 차에서 바꿀 수 있습니다.\n- 와이드 화면 홈에 런처 기능 칸을 추가했습니다. 누르면 설정 › 메뉴로 갑니다. 차박 모드 칸은 절반 크기가 됩니다.\n\n## 개선\n- 공조 화면 등에서 미디어 팝업 버튼이 카드를 가리던 문제를 고쳤습니다.\n- 일시정지 뒤 재생 버튼이 바뀌지 않던 문제와, 긴 곡 제목이 다음 곡으로 바뀌지 않던 문제를 고쳤습니다.\n- Wi-Fi 화면에서 호환성 모드일 때 무선 CarPlay · Android Auto를 쓸 수 없다고 알려 줍니다.\n- NEMESIS 1.16을 쓰는 차에는 새 버전을 받으려면 NEMESIS 1.17.2로 업데이트하라고 알려 줍니다.\n- HUD 미리보기에서 차선이 계기판처럼 아래쪽에 보입니다.\n- 설치 · 업데이트 뒤의 저장과 기록을 보강했습니다.\n",
+     "version": "3.6.0"
+    }
+   },
+   "published": "2026-12-06",
+   "seq": 2026120601
+  },
   {
    "packages": {
     "jmk-map-menu": {
@@ -351,6 +361,6 @@ G7BLSAw2Nh7hMFzsFIyf1iitPiejE7UvILINkT6vigXuSLnS0qtdfKMqNfPZRt2XxOZ6T8qOdzjQIVJE
    "seq": 2026112811
   }
  ],
- "rev": 24,
+ "rev": 25,
  "v": 1
 }
