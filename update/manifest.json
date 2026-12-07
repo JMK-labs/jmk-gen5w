@@ -844,6 +844,10 @@
    "camp",
    "consent"
   ],
+  "NQ5.KOR.0000.V040.001.261103": [
+   "camp",
+   "consent"
+  ],
   "NQ5HEV.KOR.0000.V038.001.260604": [
    "ambient",
    "camp",
@@ -2367,8 +2371,8 @@
    "version": "1.5.6"
   }
  },
- "published": "2026-12-07",
- "seq": 2026120708,
+ "published": "2026-12-08",
+ "seq": 2026120801,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
