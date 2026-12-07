@@ -4,8 +4,8 @@
  "versions": {},
  "min_version": {
   "jmk-ambient-sound": "3.0.0",
-  "jmk-wifi": "2.0.0",
-  "jmk-map-menu": "3.6.0",
+  "jmk-wifi": "2.0.1",
+  "jmk-map-menu": "3.7.1",
   "jmk-autoplay": "1.0.0",
   "jmk-autoplay-hud": "0.5.0"
  },
