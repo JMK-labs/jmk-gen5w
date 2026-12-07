@@ -1,4 +1,4 @@
-GIrMWGKtJGtURiqTLc7bSbCp3DHzsH04JVKs1712SaYGUw+LViL/EwLQbaeejWtfpH9sQx1u3DcAE0vWZejVbjRFw4xXRE9m3/bEsyrJl5W6Z9IKulVuWcGkF2qgPH0L4U37cbOZxIttwYSOkxp3LGcj+0nkYtQt/crlDZ8O6gBphgHeng9fELw6JbbttuMHa/IDXyIWyiuOWvBr03jJDq3NjETFoERNJ8uUWATy5+m49Wykn+vDO7sq+WfOJQAStMggehnbAaevbRY4dngWxSd2g8x1EajAOBA6I3mtGHPl/IlaChyjbUEJWM0lRq0ipsBzCv9PGDQYC1G1B2Zz0hDN8eXIPkG/tiv10Vz7+1dKNbWD19ewotb8iGnf8jkuhShk/GqjWvfwn6MQ7e/9hf5BVp2CYdnQjGX4vK63hqNikH3gNt66qD494dvouozdipcc8LAiriWbp1h8tZetiPnbTjaws2HDYZWgac1H/KbM3IhQVfErIxdGnMlBB6aA
+yI91BcQ7/3ZFNcIobnL4j5l2S40Whvqr9f2QMc4hrV8DEoroW1Wst5CGlpbd37SJEQT5fIIOBz9nzh41GLHeBCDyi3k517ywEmUskbvC1Rugwx4cFEaeC75+z7lY0dZ84VU8ypXjts8feA72i6Cl5WL+IoIotNeIMrt3JZOJUSbyL/bCZu8HUjbLnP6/CpW6B0I8CITw+E4UnERF2qgvabix8IqveNT5nX3SXYFU7wwWTwmkqkLHzWrczh/u/dFx3qIkUeGxGS4dWb85xCtveCfInLVS246+e0m5Alt1qFdDlCUxo45GDjIzyGZ2B2UOSX6NhfSLNBl5tjPTK2cXO03q6y7zDI3p1qi5Sp/kLR+xhTQXWSVEZTVO+1CUfD3RT4NbRFlR6Qs0hn5BTwCwz0gGuFAV5U2Dsb2jvaruodGlB452PTis7mTe99aT6oe+IZNTBQ3SdLNGBrEKvW3dWNwrEHoY0e47Z/lb7UZQnD86FmtYJwGAgIztv3i9limO
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -1316,24 +1316,6 @@ GIrMWGKtJGtURiqTLc7bSbCp3DHzsH04JVKs1712SaYGUw+LViL/EwLQbaeejWtfpH9sQx1u3DcAE0vW
    "size": 94939,
    "version": "0.5.1"
   },
-  "jmk-autoplay-hud": {
-   "built": "2026-11-28",
-   "file": "update/files/jmk-autoplay-hud-0.3.3.zip",
-   "groups": [
-    "CEEV.KOR.0000.V039.*",
-    "CVEV.KOR.0000.V039.*",
-    "GL3HEV.KOR.0000.V039.*",
-    "NEEV.KOR.0000.V039.*"
-   ],
-   "icon": "🧭",
-   "livepatch": true,
-   "min_nemesis": "1.17.1",
-   "name": "HUD · 계기판 길안내",
-   "pct": 50,
-   "sha256": "df9a2a0157e5d29c665d4a8d5b5e8797faa2d688eee6edb1f8605a550bf64751",
-   "size": 8067284,
-   "version": "0.3.3"
-  },
   "jmk-wifi": {
    "built": "2026-11-28",
    "file": "update/files/jmk-wifi-1.6.1.zip",
@@ -2387,7 +2369,7 @@ GIrMWGKtJGtURiqTLc7bSbCp3DHzsH04JVKs1712SaYGUw+LViL/EwLQbaeejWtfpH9sQx1u3DcAE0vW
   }
  },
  "published": "2026-12-07",
- "seq": 2026120703,
+ "seq": 2026120704,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
