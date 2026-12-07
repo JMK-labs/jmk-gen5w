@@ -1,4 +1,4 @@
-KZDay6Aeay3UvtfIQMidIjeXE8iujadm+G6/PJshocaSEiJP5KUzhKxrqktJyi9wTo/lvcHm2czvK77QGayw0ukXmepdxUz9JVcKh8aiCQjW+mjMcrf7VrBW57CWXdBrj+IIX7qAxXjc7oYhnWxORJginzZ6cg4/AsCGanOERQTN61ASSdEwFe16CusTQUVAcACOQ5q73TeO/Y+aPsint2ZyomnsBFPq3jD6aK8RgU7F1VDPCAK1rEBRgvkYtQs2EvmNEKYudeLHj/cTbN+EdDsdvE8Q3NGCj4HmK+iOMkoJcCr6DW2SWvF/scQwfSOgr6wnaCIhlFh8MFUSG8GjV5dDerB3RGJX4e20/VX7gp085xcwrSE0X1ECHoxIBejvmHzde8ScRGwrmlcm0jlhSlyXRN406dqJ4BrdlofYJnNXv3K1JXo4CkzbLjVzoYkiGrWT8Lu4OT4ZfcNAyLinDuow5C3bBeKYTZMZ2zsqkA0EZ6kD0o6lAKEGyYz+mx+E
+2Bwqnn4RN2qAoYPJNZ8q2MxhQl2Pjf+MUHQDN44Rrx4/80rwFOBVxzeZrJLpxlUeHQ0L1eMfO86NofzvWq80d87BYnZtKCWRcVU2S69o3h/1EngFZGH7LZ3n19L5sHCgTfWI7uy1zY89kkBCmZCW0CPkruufCXNxjYcDz88zX2YbXeMxlU0ClwwDK8xv8oH0lOgcaG4NIQhORwbuWMl6M0ONQlfOtaRQz7PSRx/AmoAsLNADMlqHRn2WQlfaGEEnOX6oQIKGdvzUclGlqdUOi2mlmhfV3qcGOaBqBaQ8+i8t6wPdboho3YlFCZFQv7YztxvaV+cKyO4Eff28OhPaMYnppCwoCYsfLUZx9KL3mexAsTz+7HhbXXOB/znvzESOyPuD61WuKBjpyh5U71oIwodF+f+RQgqwuR0lKg7sPHnwVB8CKa5nDofNemeNzsYtGT7BZpu21Y62m1WCn/BPrr7/c66QmleBbxdToFAoST6RYE7Etcr/NJiXdGOmeNDN
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -1936,7 +1936,7 @@ KZDay6Aeay3UvtfIQMidIjeXE8iujadm+G6/PJshocaSEiJP5KUzhKxrqktJyi9wTo/lvcHm2czvK77Q
   "jmk-autoplay": {
    "built": "2026-12-07",
    "depends": "jmk-map-menu,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa,!wireless.projection,!korea.projection,!hmgapi.wireless-carplay-aa,!wireless.cp.aa.neev.kor",
-   "file": "update/files/jmk-autoplay-1.1.0.zip",
+   "file": "update/files/jmk-autoplay-1.1.1.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -2082,9 +2082,9 @@ KZDay6Aeay3UvtfIQMidIjeXE8iujadm+G6/PJshocaSEiJP5KUzhKxrqktJyi9wTo/lvcHm2czvK77Q
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "3be352f76091c94abd4f755ac264e0d0b2c3a1853f793543c7f133a33ca56a09",
-   "size": 252022,
-   "version": "1.1.0"
+   "sha256": "da068d1ca03ba3c6378c51a6544c05d316c7e56030c2c622490247c558943fb3",
+   "size": 252563,
+   "version": "1.1.1"
   },
   "jmk-autoplay-hud": {
    "built": "2026-12-07",
@@ -2096,7 +2096,9 @@ KZDay6Aeay3UvtfIQMidIjeXE8iujadm+G6/PJshocaSEiJP5KUzhKxrqktJyi9wTo/lvcHm2czvK77Q
     "AEPEPHEV.KOR.0000.V039.*",
     "AX1.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V039.*",
+    "AX1EV.KOR.0000.V040.*",
     "BDPE.KOR.0000.V039.*",
+    "CEEV.KOR.0000.V039.*",
     "CKPE.KOR.0000.V039.*",
     "CKPE22.KOR.0000.V039.*",
     "CN7.KOR.0000.V039.*",
@@ -2106,7 +2108,11 @@ KZDay6Aeay3UvtfIQMidIjeXE8iujadm+G6/PJshocaSEiJP5KUzhKxrqktJyi9wTo/lvcHm2czvK77Q
     "CN7HEVPE.KOR.0000.V039.*",
     "CN7N.KOR.0000.V039.*",
     "CN7NPE.KOR.0000.V039.*",
+    "CN7NPE.KOR.0000.V040.*",
     "CN7PE.KOR.0000.V039.*",
+    "CVEV.KOR.0000.V038.*",
+    "CVEV.KOR.0000.V039.*",
+    "CVEV.KOR.0000.V040.*",
     "DE22EV.KOR.0000.V039.*",
     "DE22HEV.KOR.0000.V039.*",
     "DEEVPBV.KOR.0000.V039.*",
@@ -2142,12 +2148,15 @@ KZDay6Aeay3UvtfIQMidIjeXE8iujadm+G6/PJshocaSEiJP5KUzhKxrqktJyi9wTo/lvcHm2czvK77Q
     "IGPE21HEV.KOR.0000.V039.*",
     "IGPEHEV.KOR.0000.V039.*",
     "IKFL.KOR.0000.V039.*",
+    "IKPE2.KOR.0000.V040.*",
+    "JAPE2.KOR.0000.V040.*",
     "JSN.KOR.0000.V039.*",
     "KA4.KOR.0000.V039.*",
     "KA422.KOR.0000.V039.*",
     "LX2.KOR.0000.V038.*",
     "LX2.KOR.0000.V039.*",
     "LX2PE.KOR.0000.V039.*",
+    "LX2PE.KOR.0000.V040.*",
     "MQ4.KOR.0000.V039.*",
     "MQ422.KOR.0000.V039.*",
     "MQ422HEV.KOR.0000.V039.*",
@@ -2159,8 +2168,10 @@ KZDay6Aeay3UvtfIQMidIjeXE8iujadm+G6/PJshocaSEiJP5KUzhKxrqktJyi9wTo/lvcHm2czvK77Q
     "NEEV.KOR.0000.V037.*",
     "NEEV.KOR.0000.V038.*",
     "NEEV.KOR.0000.V039.*",
+    "NEEV.KOR.0000.V040.*",
     "NQ5.KOR.0000.V039.*",
     "NQ5HEV.KOR.0000.V039.*",
+    "NQ5HEV.KOR.0000.V040.*",
     "NX4.KOR.0000.V036.*",
     "NX4.KOR.0000.V039.*",
     "NX4HEV.KOR.0000.V039.*",
@@ -2182,6 +2193,7 @@ KZDay6Aeay3UvtfIQMidIjeXE8iujadm+G6/PJshocaSEiJP5KUzhKxrqktJyi9wTo/lvcHm2czvK77Q
     "TMFL.KOR.0000.V039.*",
     "TMHEV.KOR.0000.V037.*",
     "TMHEV.KOR.0000.V039.*",
+    "TMHEV.KOR.0000.V040.*",
     "US4.KOR.0000.V039.*",
     "US424.KOR.0000.V039.*",
     "YGPE.KOR.0000.V039.*",
@@ -2357,7 +2369,7 @@ KZDay6Aeay3UvtfIQMidIjeXE8iujadm+G6/PJshocaSEiJP5KUzhKxrqktJyi9wTo/lvcHm2czvK77Q
   }
  },
  "published": "2026-12-07",
- "seq": 2026120705,
+ "seq": 2026120706,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",

@@ -1,7 +1,17 @@
-gfbF6YXv98IGYyF+BGX572AxliU03yck0yKqLEzue4o330pkWs/vGDWfsJdWVNsFnJByKr7efJZVE2X59957tL2iyRoPhAwfQhzC2Nm/cBjmwQCyZWtFIj9ubD3N2Cvm4XSJb0nGHrfNUdkmX/p3ED30lVbU/jJwyEGopUwC0Vgu3nJWo2JjLPPfFRl6XOeSqid1vCAP/+RDdlZ3QRuS7iVPJCwJoY5FrlhgpZlFV8Id+bprsxTm7KyjIvHbW/DWGnlffAJ8F8uKkuHV/8W/lZI0MBPBa8ST2O0Vo2wg57qYFgvxMZYhjGaA78eDlJsOzyJGQyiv+YAuPKq/0s6SpYVnKNRGOicfoU/GafBIK9BqoV92FJNwvhNkEJbwFeFXsg4INjgxQzW0hYGmtWAqoLBZEbShMSOtyf2Cu0PEgwejGRqJVz4gQsAUHr6d30DjjMDQ/qe49UdDTD9yjhC6zFervq2XR08QMe/RF0vbtLexz7PWOhs6LkGyLpAhR+U5
+SYzJBRxP5uT8Ft5cPdwBDM3XKeZPHUkXb1k987IQ0feKSeLpHLiKsS1h5Mx+fFS8bpK3dc5VwLHSlTWmH26LmnWGA+6Rmch533UMBnJo1D1jaezBJ6o76qtueMlzx60yR5iVCZCk4Fp/EmDxV+KqD2Gohw1DN/VOh5VRJ/Tqwvk+1gBsxseLL+3IIDuLLixlsHK4otF33D/2zUT+UP71NdHqSlqIvOFs+qzadwFSzAC0Hyn+8sXTcRqupFdWIMsEqSxzn5m1UgQyKWcGBxuSwKOL9fGJFhoVw9/873nmLhiboRVfXZcUDsKASoNPowdFdNmjxOeWyvqA4CknhXkvyN7iRRrKWs8vZTvGI/EPhW7USepP+Sy/qYbi/Jwad3HF7M5dg2twxkV4LoNlVW1iWB0cwj64T+Rt3HouWuW5c3hFzZ5fHwvRRTh0ggaFKRbrDHQGhrDNvdAtNoSYwgm0Gttay6fOM2DdLSzD43+idcmjs8s5iiJlzT9Cabj2nFhc
 {
- "built": "2026-12-07T12:49:32Z",
+ "built": "2026-12-07T13:18:28Z",
  "releases": [
+  {
+   "packages": {
+    "jmk-autoplay": {
+     "md": "# Wireless AutoPlay 1.1.1\n- 일부 차종에서 HUD · 계기판 설정이 적용되지 않고 상태가 '실패'로 보이던 문제를 고쳤습니다.\n",
+     "version": "1.1.1"
+    }
+   },
+   "published": "2026-12-07",
+   "seq": 2026120706
+  },
   {
    "packages": {
     "jmk-ambient-sound": {
@@ -413,6 +423,6 @@ gfbF6YXv98IGYyF+BGX572AxliU03yck0yKqLEzue4o330pkWs/vGDWfsJdWVNsFnJByKr7efJZVE2X5
    "seq": 2026112811
   }
  ],
- "rev": 30,
+ "rev": 31,
  "v": 1
 }
