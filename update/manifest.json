@@ -227,6 +227,11 @@
    "camp",
    "consent"
   ],
+  "CN7PE.KOR.0000.V040.001.261103": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "CVEV.CAN.0000.V015.011.260206": [
    "ambient",
    "camp",
@@ -2527,7 +2532,7 @@
   }
  },
  "published": "2026-12-10",
- "seq": 2026121001,
+ "seq": 2026121002,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
