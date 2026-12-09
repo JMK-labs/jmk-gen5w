@@ -1,8 +1,34 @@
-NbeBrTcVXcuXY/A9OXGhR2YTmIY1Z5FwkGhzvX6wuoSYJV4T6e7lyjXVmMXEIWB0GMnWppF7MP/pQZhoyf+HIlETUuDXCHj6gevJlQp0L3tHr5tLJuO73hLK6J1Z1IZtVt6KWyfcxb42o7eaJ3VLnkyvHCfQ20zNDsWLKkffapEnVfsLs7jKfIeHZ03DeCm43CXm6wxbtK+j2K/eXpBHgvj2Q2Uqzc0kFsOL9mfbnQo0gHFjtNGoUW+yTQYJYEJeAIatEIXyitEW6d9p3+JyUjb4sCkmGryhxmdARLqP3k4E+zCQULh53zV01Nyk8gixRzqToDNowXnoWPKWrF1KOSuwBNIosxsw2l8wp4bAYi5cgXo9yLiF2ww6JE3j3eiBLr4ojd06iVm258UNisvEtrfS0Whqy2ng6JRSh8oEVdorE/C2YvJy1ZRemJDM5/3svGdEo8+idIdotQI5hHrNtYscxTbkucDI7copKKVDt0G4h07TiRYI0bgVL9TNQ8G9
+xnBDa4nWc1MLzpg/1fpzgvlCtHFKFmKa0d0N4E0lNXmE0fEL/yDD468DxWjzchbzLP7UpV7xWGbFLjlq8TnoQZKUmibN0FwtrOVOBo7KsMmPQGgGG6Yir7W7cyLY5sYAemC53qup2LZHTW1MdBGlw8DAKTc15xN++OcE7tg5hc9HocSvx+JPEbREk3B6WkZ+IGvfi4oOBdyyklojYtrFBzh4nd606RM4GGGtQ5znmJu2BLsrFESJWw9mkcR4fqBKmc6fDEjc+Ghk7wyCKgoQIHN9quuYw7VtvBVZq/iRuBCm9iOOEdDM2wvsDaVOpi3bXUUPqAQqY8Yu6Hy1bhcl9rnDKw34hlO/qqGk1pIKcl7c4LEZdQ7+dkosqx6PaCPDEG6Ad+DzuRRU5U7/qMwiz6tqzQLJAZv8Pjh0DjN0SDOo7KuySjn6piO2fzDB/pJXfsREByQvbPas+rOodgIvswWWA2M+8/+BJ4rtl4zjsyGY6IIle1Ekb9h2G9ot7HAR
 {
- "built": "2026-12-09T17:37:15Z",
- "list_seq": 2026121002,
+ "built": "2026-12-09T23:41:24Z",
+ "list_seq": 2026121003,
  "releases": [
+  {
+   "packages": {
+    "jmk-ambient-sound": {
+     "md": "# JMK 액티브 앰비언트 3.0.2\n- 앰비언트를 끄거나 삭제할 때 순정 조명 설정을 더 안정적으로 되돌립니다.\n- 켤 때 순정 조명의 원래 색을 읽지 못하면, 읽을 때까지 조명을 바꾸지 않습니다.\n- 일부 차에서 페이드와 조명이 원래대로 돌아가지 않던 문제를 고쳤습니다.\n- JMK 런처 메뉴 3.7.3 이상과 함께 쓰입니다.\n",
+     "version": "3.0.2"
+    },
+    "jmk-autoplay": {
+     "md": "# Wireless AutoPlay 1.2.0\n- 아이오닉 5 · EV6 · 캐스퍼 일렉트릭 V040 펌웨어에서도 HUD · 계기판 길안내와 함께 무선 CarPlay를 쓸 수 있게 넓혔습니다.\n- 삭제할 때 안정성을 높였습니다.\n- 안드로이드 오토 중 다른 폰 연결 막기를 켜도 카플레이가 붙던 문제를 고쳤습니다.\n",
+     "version": "1.2.0"
+    },
+    "jmk-autoplay-hud": {
+     "md": "# HUD · 계기판 0.6.3\n- 삭제할 때 안정성을 높였습니다.\n- MAP 메뉴가 없어도 기본 설정으로 동작합니다.\n- 안드로이드 오토 길안내에서 회전교차로가 가까울 때 시계 방향 그림이 나오던 것을 반시계 방향 그림으로 고쳤습니다.\n- Wireless AutoPlay 1.2.0 이상이 필요합니다.\n",
+     "version": "0.6.3"
+    },
+    "jmk-map-menu": {
+     "md": "# JMK 런처 메뉴 3.7.3\n\n## 새 기능\n- 설정 › Wi-Fi에서 Wi-Fi Driver 부팅 설정(차 핫스팟 · 폰 핫스팟 접속)을 고를 수 있습니다. Wi-Fi Driver 2.1.0 이상과 함께 씁니다.\n- 순정 미디어 알림 끄기는 스위치를 누를 때만 설치합니다. 설치하는 동안 진행 표시가 나오고, 받는 중에는 취소할 수 있습니다.\n\n## 개선\n- 알림이 모든 화면에서 제목 줄 자리에 상자로 뜹니다. 화면을 한 번 누르면 알림만 닫힙니다.\n- 업데이트에서 런처 메뉴를 먼저 새로 받아야 하는 패키지도, 전체 설치하기 한 번으로 끝까지 설치합니다.\n- 설치된 것보다 낮은 버전은 설치하지 않습니다.\n- 재시작 직후 NEMESIS 버전을 아직 읽지 못했을 때 \"NEMESIS 1.17.2 필요\"가 잘못 뜨던 경우를 고쳤습니다.\n- 경고 표시 옆에 깨진 글자가 보이던 경우를 고쳤습니다.\n- 서버가 바쁠 때 기록 보내기가 정해진 시간만큼 기다렸다가 보냅니다.\n",
+     "version": "3.7.3"
+    },
+    "jmk-wifi": {
+     "md": "# Wi-Fi Driver 2.1.0\n- 설정 › Wi-Fi에서 부팅할 때 차 핫스팟과 폰 핫스팟을 켤지 각각 고를 수 있습니다. 고른 값은 다시 시작한 뒤에도 그대로입니다.\n- 둘 다 끄면 Wi-Fi Driver가 동글과 USB 포트를 쓰지 않습니다.\n- Wi-Fi 화면에서 직접 켜면 이 설정과 상관없이 켜집니다.\n- 호환성 모드를 고르면 다시 시작한 뒤에도 유지됩니다.\n- JMK 런처 메뉴 없이도 설치할 수 있습니다. 런처 메뉴를 함께 쓰면 3.7.3 이상이 필요합니다.\n- 삭제할 때 안정성을 높였습니다.\n- 예전 버전(1.x)을 쓰던 차에서 업데이트가 거절되어 Wi-Fi Driver가 없어지던 문제를 고쳤습니다. 이런 차도 이제 그대로 설치됩니다.\n",
+     "version": "2.1.0"
+    }
+   },
+   "published": "2026-12-10",
+   "seq": 2026121003
+  },
   {
    "packages": {
     "jmk-ambient-sound": {
@@ -414,6 +440,6 @@ NbeBrTcVXcuXY/A9OXGhR2YTmIY1Z5FwkGhzvX6wuoSYJV4T6e7lyjXVmMXEIWB0GMnWppF7MP/pQZho
    "seq": 2026112811
   }
  ],
- "rev": 41,
+ "rev": 42,
  "v": 1
 }
