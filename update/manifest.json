@@ -1324,10 +1324,10 @@
   }
  },
  "flags": {
-  "dongle_rest": {
+  "w1": {
    "default": true
   },
-  "module_rest": {
+  "w2": {
    "default": true
   }
  },
@@ -2517,7 +2517,7 @@
   }
  },
  "published": "2026-12-09",
- "seq": 2026120905,
+ "seq": 2026120906,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
