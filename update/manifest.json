@@ -29,6 +29,16 @@
   "AEPEPHEV.KOR.0000.V039.*": [
    "park"
   ],
+  "AEPEPHEV.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "AX1.KOR.0000.V038.001.260604": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "AX1.KOR.0000.V039.*": [
    "park"
   ],
@@ -91,12 +101,22 @@
    "camp",
    "consent"
   ],
+  "CEEV.KOR.0000.V040.001.261103": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "CEEV.USA.0000.V015.012.260507": [
    "ambient",
    "camp",
    "consent"
   ],
   "CEEV.USA.0000.V016.010.260903": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "CKPE.KOR.0000.V035.001.250507": [
    "ambient",
    "camp",
    "consent"
@@ -247,6 +267,11 @@
    "camp",
    "consent"
   ],
+  "DE22EV.KOR.0000.V037.001.260319": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "DE22EV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
@@ -275,7 +300,16 @@
    "camp",
    "consent"
   ],
+  "DEPEHEV.KOR.0000.V035.001.250507": [
+   "camp",
+   "consent"
+  ],
   "DEPEHEV.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "DL3.KOR.0000.V034.001.240821": [
    "ambient",
    "camp",
    "consent"
@@ -361,6 +395,11 @@
    "camp",
    "consent"
   ],
+  "DN8.KOR.0000.V038.001.260604": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "DN8.KOR.0000.V039.*": [
    "park"
   ],
@@ -416,6 +455,11 @@
    "camp",
    "consent"
   ],
+  "DN8HEV.KOR.0000.V035.001.250507": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "DN8HEV.KOR.0000.V039.*": [
    "park"
   ],
@@ -433,6 +477,11 @@
    "consent"
   ],
   "GL3HEV.KOR.0000.V037.001.260319": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "GL3HEV.KOR.0000.V038.001.260604": [
    "ambient",
    "camp",
    "consent"
@@ -539,6 +588,11 @@
    "camp",
    "consent"
   ],
+  "IGPEHEV.KOR.0000.V035.001.250305": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "IGPEHEV.KOR.0000.V036.001.251027": [
    "ambient",
    "camp",
@@ -621,8 +675,16 @@
    "camp",
    "consent"
   ],
+  "KA422.KOR.0000.V040.001.261103": [
+   "camp",
+   "consent"
+  ],
   "KA423.CAN.0000.V015.011.260206": [
    "ambient",
+   "camp",
+   "consent"
+  ],
+  "LX2.KOR.0000.V034.001.240821": [
    "camp",
    "consent"
   ],
@@ -664,6 +726,10 @@
   ],
   "LX2PE.KOR.0000.V039.001.260902": [
    "ambient",
+   "camp",
+   "consent"
+  ],
+  "LX2PE.KOR.0000.V040.001.261103": [
    "camp",
    "consent"
   ],
@@ -876,6 +942,11 @@
    "camp",
    "consent"
   ],
+  "NX4.KOR.0000.V036.001.251027": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "NX4.KOR.0000.V039.*": [
    "park"
   ],
@@ -942,6 +1013,11 @@
   "SG225HEV.KOR.0000.V039.*": [
    "park"
   ],
+  "SG225HEV.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "SG2EV.KOR.0000.V039.*": [
    "park"
   ],
@@ -986,6 +1062,11 @@
    "camp",
    "consent"
   ],
+  "SP2.KOR.0000.V037.001.260319": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "SP2.KOR.0000.V038.001.260604": [
    "ambient",
    "camp",
@@ -996,7 +1077,17 @@
    "camp",
    "consent"
   ],
+  "SP221.KOR.0000.V035.001.250507": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "SP221.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "SP222.KOR.0000.V038.001.260604": [
    "ambient",
    "camp",
    "consent"
@@ -1022,7 +1113,17 @@
    "camp",
    "consent"
   ],
+  "TAM.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "TAM22.KOR.0000.V038.001.260604": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "TAM22.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
@@ -1112,6 +1213,11 @@
    "camp",
    "consent"
   ],
+  "YGPE.KOR.0000.V037.001.260319": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "YGPE.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
@@ -1124,6 +1230,11 @@
   ],
   "YGPEHEV.KOR.0000.V038.*": [
    "park"
+  ],
+  "YGPEHEV.KOR.0000.V038.001.260604": [
+   "ambient",
+   "camp",
+   "consent"
   ],
   "YGPEHEV.KOR.0000.V039.*": [
    "park"
@@ -2385,7 +2496,7 @@
   }
  },
  "published": "2026-12-09",
- "seq": 2026120902,
+ "seq": 2026120903,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",

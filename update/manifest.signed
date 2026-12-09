@@ -1,4 +1,4 @@
-nGLVHNeWpI5nUnDkZbqZG+t5LxHomb0jfOnCPKMymSzvgjx719dMAONRwdOdCFb2afBQ4OA0IFwRkRAPOC4yc/gc8OU2ELkNMHsYz330mTqJUQJGVpkg6DAwjV7ifNmJwZyCurd5Mj84DceVhBzTlSCp1zaos9e6QX0FWCgUTWrS/MCkx1HJig6CtNaDQvM4x4JaW8aOeHMkGTYozVX8dC4+zECBZMClSN5118MjL8D35tjRhgjHWUaEDbyRf65N81fWYxIl9h78wPgryGuFHIx4fIX0ePx0vlFkiIaDddK8MSWoYbh3VzIHYkIxJ8zlE13EzARTV+FespPkCGJfOkJS0fFRq3BbHJs7w23MWcLmRGHkdoKzh5QV6Zu/8hAX+6ebj9Bh3xIU2RJ5Z02f65+FUtpRKQwtoFDmtAWa0J4sWuJ8BcKdLk9GrLrbrxkN3P1+K2CV26EsOPh5f1cyEuJtbtWJh7snkmctAUuRhkc0haQ2ORVqhBe+JMwRRpQZ
+uexbh7Au/CAjhGlDYmO1863AvdZUjjkEpzIhNRn8Mdb5REppfnwyW+TO1WwyiedjEyfnoMHxn/SC0y3Etsjb58E/wdz7MgGlX71AFslfb1Z6papIjaCBeV/gmmFXUEM9vSxkdPesLpNcdYgpKNY8kksPcARwZnRLEa/XPm5eSjwoZ1+wKdu74SFPTzIbhaUqGjLrceBAqKjenhymPMgITeC0mbZ5mdhBSCoSFS3gh2TaU7FYT2x1fmRgM2WL+6su1V4kQrbxBp1xYrPzTj2jIIzUw8OMNDR1Ogf8QMpqTf4aiJfs0CwN7nVvSeQCyiqNR6gCMdsFcS5oqZmJPV21/IEZgjP4aw+ZAVzBrDOM4yisEKvulVvHz15Syn7rTO0IsMe1iC6JbtmlVCvKr2in5bZxVqaGd8dFlNEHHuyTX2sU66xTkGPaMOK+vZCSPCUoscjRF58wzC7e3tinInQR2gzlh+yF6YWBab+dW1nxHxM8ngIfM2c6ePjWF/bRciiV
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -29,6 +29,16 @@ nGLVHNeWpI5nUnDkZbqZG+t5LxHomb0jfOnCPKMymSzvgjx719dMAONRwdOdCFb2afBQ4OA0IFwRkRAP
   ],
   "AEPEPHEV.KOR.0000.V039.*": [
    "park"
+  ],
+  "AEPEPHEV.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "AX1.KOR.0000.V038.001.260604": [
+   "ambient",
+   "camp",
+   "consent"
   ],
   "AX1.KOR.0000.V039.*": [
    "park"
@@ -92,12 +102,22 @@ nGLVHNeWpI5nUnDkZbqZG+t5LxHomb0jfOnCPKMymSzvgjx719dMAONRwdOdCFb2afBQ4OA0IFwRkRAP
    "camp",
    "consent"
   ],
+  "CEEV.KOR.0000.V040.001.261103": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "CEEV.USA.0000.V015.012.260507": [
    "ambient",
    "camp",
    "consent"
   ],
   "CEEV.USA.0000.V016.010.260903": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "CKPE.KOR.0000.V035.001.250507": [
    "ambient",
    "camp",
    "consent"
@@ -248,6 +268,11 @@ nGLVHNeWpI5nUnDkZbqZG+t5LxHomb0jfOnCPKMymSzvgjx719dMAONRwdOdCFb2afBQ4OA0IFwRkRAP
    "camp",
    "consent"
   ],
+  "DE22EV.KOR.0000.V037.001.260319": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "DE22EV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
@@ -276,7 +301,16 @@ nGLVHNeWpI5nUnDkZbqZG+t5LxHomb0jfOnCPKMymSzvgjx719dMAONRwdOdCFb2afBQ4OA0IFwRkRAP
    "camp",
    "consent"
   ],
+  "DEPEHEV.KOR.0000.V035.001.250507": [
+   "camp",
+   "consent"
+  ],
   "DEPEHEV.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "DL3.KOR.0000.V034.001.240821": [
    "ambient",
    "camp",
    "consent"
@@ -362,6 +396,11 @@ nGLVHNeWpI5nUnDkZbqZG+t5LxHomb0jfOnCPKMymSzvgjx719dMAONRwdOdCFb2afBQ4OA0IFwRkRAP
    "camp",
    "consent"
   ],
+  "DN8.KOR.0000.V038.001.260604": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "DN8.KOR.0000.V039.*": [
    "park"
   ],
@@ -417,6 +456,11 @@ nGLVHNeWpI5nUnDkZbqZG+t5LxHomb0jfOnCPKMymSzvgjx719dMAONRwdOdCFb2afBQ4OA0IFwRkRAP
    "camp",
    "consent"
   ],
+  "DN8HEV.KOR.0000.V035.001.250507": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "DN8HEV.KOR.0000.V039.*": [
    "park"
   ],
@@ -434,6 +478,11 @@ nGLVHNeWpI5nUnDkZbqZG+t5LxHomb0jfOnCPKMymSzvgjx719dMAONRwdOdCFb2afBQ4OA0IFwRkRAP
    "consent"
   ],
   "GL3HEV.KOR.0000.V037.001.260319": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "GL3HEV.KOR.0000.V038.001.260604": [
    "ambient",
    "camp",
    "consent"
@@ -540,6 +589,11 @@ nGLVHNeWpI5nUnDkZbqZG+t5LxHomb0jfOnCPKMymSzvgjx719dMAONRwdOdCFb2afBQ4OA0IFwRkRAP
    "camp",
    "consent"
   ],
+  "IGPEHEV.KOR.0000.V035.001.250305": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "IGPEHEV.KOR.0000.V036.001.251027": [
    "ambient",
    "camp",
@@ -622,8 +676,16 @@ nGLVHNeWpI5nUnDkZbqZG+t5LxHomb0jfOnCPKMymSzvgjx719dMAONRwdOdCFb2afBQ4OA0IFwRkRAP
    "camp",
    "consent"
   ],
+  "KA422.KOR.0000.V040.001.261103": [
+   "camp",
+   "consent"
+  ],
   "KA423.CAN.0000.V015.011.260206": [
    "ambient",
+   "camp",
+   "consent"
+  ],
+  "LX2.KOR.0000.V034.001.240821": [
    "camp",
    "consent"
   ],
@@ -665,6 +727,10 @@ nGLVHNeWpI5nUnDkZbqZG+t5LxHomb0jfOnCPKMymSzvgjx719dMAONRwdOdCFb2afBQ4OA0IFwRkRAP
   ],
   "LX2PE.KOR.0000.V039.001.260902": [
    "ambient",
+   "camp",
+   "consent"
+  ],
+  "LX2PE.KOR.0000.V040.001.261103": [
    "camp",
    "consent"
   ],
@@ -877,6 +943,11 @@ nGLVHNeWpI5nUnDkZbqZG+t5LxHomb0jfOnCPKMymSzvgjx719dMAONRwdOdCFb2afBQ4OA0IFwRkRAP
    "camp",
    "consent"
   ],
+  "NX4.KOR.0000.V036.001.251027": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "NX4.KOR.0000.V039.*": [
    "park"
   ],
@@ -943,6 +1014,11 @@ nGLVHNeWpI5nUnDkZbqZG+t5LxHomb0jfOnCPKMymSzvgjx719dMAONRwdOdCFb2afBQ4OA0IFwRkRAP
   "SG225HEV.KOR.0000.V039.*": [
    "park"
   ],
+  "SG225HEV.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "SG2EV.KOR.0000.V039.*": [
    "park"
   ],
@@ -987,6 +1063,11 @@ nGLVHNeWpI5nUnDkZbqZG+t5LxHomb0jfOnCPKMymSzvgjx719dMAONRwdOdCFb2afBQ4OA0IFwRkRAP
    "camp",
    "consent"
   ],
+  "SP2.KOR.0000.V037.001.260319": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "SP2.KOR.0000.V038.001.260604": [
    "ambient",
    "camp",
@@ -997,7 +1078,17 @@ nGLVHNeWpI5nUnDkZbqZG+t5LxHomb0jfOnCPKMymSzvgjx719dMAONRwdOdCFb2afBQ4OA0IFwRkRAP
    "camp",
    "consent"
   ],
+  "SP221.KOR.0000.V035.001.250507": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "SP221.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "SP222.KOR.0000.V038.001.260604": [
    "ambient",
    "camp",
    "consent"
@@ -1023,7 +1114,17 @@ nGLVHNeWpI5nUnDkZbqZG+t5LxHomb0jfOnCPKMymSzvgjx719dMAONRwdOdCFb2afBQ4OA0IFwRkRAP
    "camp",
    "consent"
   ],
+  "TAM.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "TAM22.KOR.0000.V038.001.260604": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "TAM22.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
@@ -1113,6 +1214,11 @@ nGLVHNeWpI5nUnDkZbqZG+t5LxHomb0jfOnCPKMymSzvgjx719dMAONRwdOdCFb2afBQ4OA0IFwRkRAP
    "camp",
    "consent"
   ],
+  "YGPE.KOR.0000.V037.001.260319": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "YGPE.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
@@ -1125,6 +1231,11 @@ nGLVHNeWpI5nUnDkZbqZG+t5LxHomb0jfOnCPKMymSzvgjx719dMAONRwdOdCFb2afBQ4OA0IFwRkRAP
   ],
   "YGPEHEV.KOR.0000.V038.*": [
    "park"
+  ],
+  "YGPEHEV.KOR.0000.V038.001.260604": [
+   "ambient",
+   "camp",
+   "consent"
   ],
   "YGPEHEV.KOR.0000.V039.*": [
    "park"
@@ -2386,7 +2497,7 @@ nGLVHNeWpI5nUnDkZbqZG+t5LxHomb0jfOnCPKMymSzvgjx719dMAONRwdOdCFb2afBQ4OA0IFwRkRAP
   }
  },
  "published": "2026-12-09",
- "seq": 2026120902,
+ "seq": 2026120903,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
