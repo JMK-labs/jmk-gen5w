@@ -932,6 +932,11 @@
    "camp",
    "consent"
   ],
+  "NQ5HEV.KOR.0000.V040.001.261103": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "NX4.KOR.0000.V034.003.250117": [
    "ambient",
    "camp",
@@ -1022,6 +1027,11 @@
    "park"
   ],
   "SG2EV.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "SG2EV.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
@@ -1174,6 +1184,11 @@
   ],
   "TMHEV.KOR.0000.V040.*": [
    "park"
+  ],
+  "TMHEV.KOR.0000.V040.001.261103": [
+   "ambient",
+   "camp",
+   "consent"
   ],
   "US4.KOR.0000.V037.001.260319": [
    "ambient",
@@ -2496,7 +2511,7 @@
   }
  },
  "published": "2026-12-09",
- "seq": 2026120903,
+ "seq": 2026120904,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
