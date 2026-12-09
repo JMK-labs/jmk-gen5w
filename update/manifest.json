@@ -158,7 +158,8 @@
   "CN7.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
-   "consent"
+   "consent",
+   "pa"
   ],
   "CN7HEV.KOR.0000.V036.001.251027": [
    "ambient",
@@ -199,7 +200,8 @@
   "CN7N.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
-   "consent"
+   "consent",
+   "pa"
   ],
   "CN7NPE.KOR.0000.V039.*": [
    "park"
@@ -731,7 +733,8 @@
   "LX2PE.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
-   "consent"
+   "consent",
+   "pa"
   ],
   "LX2PE.KOR.0000.V040.001.261103": [
    "ambient",
@@ -918,7 +921,8 @@
   "NQ5.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
-   "consent"
+   "consent",
+   "pa"
   ],
   "NQ5.KOR.0000.V040.001.261103": [
    "ambient",
@@ -1035,7 +1039,8 @@
   "SG2EV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
-   "consent"
+   "consent",
+   "pa"
   ],
   "SG2EV.KOR.0000.V040.001.261103": [
    "ambient",
@@ -2517,7 +2522,7 @@
   }
  },
  "published": "2026-12-09",
- "seq": 2026120906,
+ "seq": 2026120907,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
