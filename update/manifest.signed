@@ -1,4 +1,4 @@
-rq3fszqjE6cXqIGUJRpNK0arDMebV7MThTx4zrc9kZG2deKVhOfx22qlvnASshiJi3lTYdmaIH4zXNJCR1ULD6zxkAPnr2ZXVa+3KS9n8q/Giez1BhDwE2F264itzgKLV8ksKANKctQLZkINd0q9+tIk4VZKbjssKgCIpIugPA84iCka6iDn4vlNX0VVJSVPf+ApGNuwcmeBbw3LyJ2XHooePh3siet+PhiodIf7IPpXIaijM0eXb4oRS6lChGkXx1AxlmPqSZpsdx/G8niCA2a3eRc5SgacQ0yJln3Qv//6bwfB4F9csjasrq7RNdrp4IcVTiRQOo5Mkc4hoPXcHAH5b77c+H7TlcPo0R3kI5ioa5VIVYSbfGQKO71yBYo/z/QSDa6HfUy9axdKGNuE0V/Hft54xDXA3UAPLeTCaeoupagU6N2eZFjEdUOrFDBz9+zTr92MK/ZeUGCmof+aaryVnm6eAomJQ9vMSTr8DWlocGjYuyQlkqzWCZ0wh2ua
+sJwWe/OzYhvBfNr7oYSHhfVn4ftZrYuI5aMv6TD/EqHveRb2c0kBDxLb70H9P+aXvaxT4/s+FteMMJW4x3MZMURbqaUPcTSHBGHvZ4wHdq2a3hT133joOC/Vvhx+3TfM9m3arREjTDAp960THIDXWkIdCQ1fageeWbS7xt7EceTDyXqM0gnE7RnOb1pEjgxEHqlwgxa1cF/MDbncQQZEYZ/KWDZgE85BMk4EJIh+lZ261Djm2UO8KGMab3NRmRzfGuOPvQlnEy0uBO7rtokvSHuL4DW5dn5DZBH1RBkaUunGvz/daF+GioB8XxC5OOmRoKJbnMRcWqbNbsp5t+EFUIwfrNeiimtT+hgMGgUIfK7e6FwPhnJNhuBZy87qSj6skvW/pKHKapQ+VjaXp9H5LTN8kGv2XHWV9fUth3odMBhbd9goXbF/RcmvWrDxvd7Uio5kdCKaRYl47l9rt9N0oFEIPiTxKhkrCtmu4lH2P67BVQ4XsbSAW8TeDGzXl7oa
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -214,6 +214,7 @@ rq3fszqjE6cXqIGUJRpNK0arDMebV7MThTx4zrc9kZG2deKVhOfx22qlvnASshiJi3lTYdmaIH4zXNJC
    "park"
   ],
   "CN7NPE.KOR.0000.V040.001.261103": [
+   "ambient",
    "camp",
    "consent"
   ],
@@ -621,6 +622,7 @@ rq3fszqjE6cXqIGUJRpNK0arDMebV7MThTx4zrc9kZG2deKVhOfx22qlvnASshiJi3lTYdmaIH4zXNJC
    "park"
   ],
   "IKPE2.KOR.0000.V040.001.261103": [
+   "ambient",
    "camp",
    "consent"
   ],
@@ -633,6 +635,7 @@ rq3fszqjE6cXqIGUJRpNK0arDMebV7MThTx4zrc9kZG2deKVhOfx22qlvnASshiJi3lTYdmaIH4zXNJC
    "park"
   ],
   "JAPE2.KOR.0000.V040.001.261103": [
+   "ambient",
    "camp",
    "consent"
   ],
@@ -677,6 +680,7 @@ rq3fszqjE6cXqIGUJRpNK0arDMebV7MThTx4zrc9kZG2deKVhOfx22qlvnASshiJi3lTYdmaIH4zXNJC
    "consent"
   ],
   "KA422.KOR.0000.V040.001.261103": [
+   "ambient",
    "camp",
    "consent"
   ],
@@ -731,6 +735,7 @@ rq3fszqjE6cXqIGUJRpNK0arDMebV7MThTx4zrc9kZG2deKVhOfx22qlvnASshiJi3lTYdmaIH4zXNJC
    "consent"
   ],
   "LX2PE.KOR.0000.V040.001.261103": [
+   "ambient",
    "camp",
    "consent"
   ],
@@ -917,6 +922,7 @@ rq3fszqjE6cXqIGUJRpNK0arDMebV7MThTx4zrc9kZG2deKVhOfx22qlvnASshiJi3lTYdmaIH4zXNJC
    "consent"
   ],
   "NQ5.KOR.0000.V040.001.261103": [
+   "ambient",
    "camp",
    "consent"
   ],
@@ -2512,7 +2518,7 @@ rq3fszqjE6cXqIGUJRpNK0arDMebV7MThTx4zrc9kZG2deKVhOfx22qlvnASshiJi3lTYdmaIH4zXNJC
   }
  },
  "published": "2026-12-09",
- "seq": 2026120904,
+ "seq": 2026120905,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
