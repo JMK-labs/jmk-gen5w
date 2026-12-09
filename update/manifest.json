@@ -1191,6 +1191,14 @@
    }
   }
  },
+ "flags": {
+  "dongle_rest": {
+   "default": true
+  },
+  "module_rest": {
+   "default": true
+  }
+ },
  "hud_min_fw": {
   "AEPEEV.KOR.*": "V039",
   "AEPEHEV.KOR.*": "V039",
@@ -2377,7 +2385,7 @@
   }
  },
  "published": "2026-12-09",
- "seq": 2026120901,
+ "seq": 2026120902,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
