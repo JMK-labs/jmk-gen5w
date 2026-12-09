@@ -621,6 +621,11 @@
    "camp",
    "consent"
   ],
+  "KA423.CAN.0000.V015.011.260206": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "LX2.KOR.0000.V034.003.250117": [
    "ambient",
    "camp",
@@ -2371,8 +2376,8 @@
    "version": "1.5.6"
   }
  },
- "published": "2026-12-08",
- "seq": 2026120801,
+ "published": "2026-12-09",
+ "seq": 2026120901,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
