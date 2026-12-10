@@ -73,6 +73,10 @@
    "camp",
    "consent"
   ],
+  "BDPE.KOR.0000.V030.001.230809": [
+   "camp",
+   "consent"
+  ],
   "BDPE.KOR.0000.V036.001.251027": [
    "ambient",
    "camp",
@@ -2632,7 +2636,7 @@
   "products": []
  },
  "published": "2026-12-10",
- "seq": 2026121003,
+ "seq": 2026121004,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
