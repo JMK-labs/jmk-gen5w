@@ -1882,7 +1882,7 @@
  },
  "lp4_hidden_packages": {
   "jmk-split": {
-   "built": "2026-12-11",
+   "built": "2026-12-12",
    "depends": "usb-handler@>=1.17.2",
    "file": "update/files/jmk-split-1.0.1.zip",
    "groups": [
@@ -2089,6 +2089,7 @@
     "GL3.KOR.0000.V040.*",
     "GL3HEV.KOR.0000.V038.*",
     "GL3HEV.KOR.0000.V039.*",
+    "GL3HEV.KOR.0000.V040.*",
     "HM21.KOR.0000.V039.*",
     "HM22.KOR.0000.V039.*",
     "HMPE2.KOR.0000.V039.*",
@@ -2257,6 +2258,7 @@
     "GL3.KOR.0000.V040.*",
     "GL3HEV.KOR.0000.V038.*",
     "GL3HEV.KOR.0000.V039.*",
+    "GL3HEV.KOR.0000.V040.*",
     "HM21.KOR.0000.V039.*",
     "HM22.KOR.0000.V039.*",
     "HMPE2.KOR.0000.V039.*",
@@ -2676,7 +2678,7 @@
   "products": []
  },
  "published": "2026-12-12",
- "seq": 2026121201,
+ "seq": 2026121202,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
