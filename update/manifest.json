@@ -511,6 +511,11 @@
    "camp",
    "consent"
   ],
+  "GL3HEV.KOR.0000.V040.001.261103": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "HM21.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
@@ -761,6 +766,11 @@
    "consent"
   ],
   "LX2PE.USA.0000.V014.011.251120": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "MQ4.KOR.0000.V034.001.240821": [
    "ambient",
    "camp",
    "consent"
@@ -2631,7 +2641,7 @@
   "products": []
  },
  "published": "2026-12-11",
- "seq": 2026121101,
+ "seq": 2026121102,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
