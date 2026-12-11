@@ -2648,12 +2648,17 @@
      "NX4HEV.KOR.0000.V035.*",
      "TAM.KOR.0000.V035.*"
     ]
+   },
+   "libautoreceiver_infobank.so": {
+    "products": [
+     "LX2PE.KOR.0000.V040.*"
+    ]
    }
   },
   "products": []
  },
  "published": "2026-12-11",
- "seq": 2026121104,
+ "seq": 2026121105,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
