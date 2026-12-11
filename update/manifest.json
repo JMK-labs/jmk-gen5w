@@ -103,7 +103,8 @@
   "CEEV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
-   "consent"
+   "consent",
+   "warmer"
   ],
   "CEEV.KOR.0000.V040.*": [
    "park"
@@ -111,7 +112,8 @@
   "CEEV.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
-   "consent"
+   "consent",
+   "warmer"
   ],
   "CEEV.USA.0000.V015.012.260507": [
    "ambient",
@@ -2651,7 +2653,7 @@
   "products": []
  },
  "published": "2026-12-11",
- "seq": 2026121103,
+ "seq": 2026121104,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
