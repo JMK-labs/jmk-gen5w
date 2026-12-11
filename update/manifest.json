@@ -236,6 +236,9 @@
    "camp",
    "consent"
   ],
+  "CN7PE.KOR.0000.V040.*": [
+   "park"
+  ],
   "CN7PE.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
@@ -494,6 +497,9 @@
    "camp",
    "consent"
   ],
+  "GL3.KOR.0000.V040.*": [
+   "park"
+  ],
   "GL3.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
@@ -516,6 +522,9 @@
    "ambient",
    "camp",
    "consent"
+  ],
+  "GL3HEV.KOR.0000.V040.*": [
+   "park"
   ],
   "GL3HEV.KOR.0000.V040.001.261103": [
    "ambient",
@@ -705,6 +714,9 @@
    "camp",
    "consent"
   ],
+  "KA422.KOR.0000.V040.*": [
+   "park"
+  ],
   "KA422.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
@@ -767,7 +779,8 @@
   "LX2PE.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
-   "consent"
+   "consent",
+   "pa"
   ],
   "LX2PE.USA.0000.V014.010.250818": [
    "ambient",
@@ -960,7 +973,8 @@
   "NQ5.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
-   "consent"
+   "consent",
+   "pa"
   ],
   "NQ5HEV.KOR.0000.V038.001.260604": [
    "ambient",
@@ -1078,10 +1092,14 @@
    "consent",
    "pa"
   ],
+  "SG2EV.KOR.0000.V040.*": [
+   "park"
+  ],
   "SG2EV.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
-   "consent"
+   "consent",
+   "pa"
   ],
   "SG2HEV.KOR.0000.V039.*": [
    "park"
@@ -2657,8 +2675,8 @@
   },
   "products": []
  },
- "published": "2026-12-11",
- "seq": 2026121105,
+ "published": "2026-12-12",
+ "seq": 2026121201,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",

@@ -1135,7 +1135,8 @@
  "NQ5.KOR.0000.V040.001.261103": [
   "consent",
   "ambient",
-  "camp"
+  "camp",
+  "pa"
  ],
  "KA423.CAN.0000.V015.011.260206": [
   "consent",
@@ -1209,7 +1210,8 @@
  "LX2PE.KOR.0000.V040.001.261103": [
   "consent",
   "ambient",
-  "camp"
+  "camp",
+  "pa"
  ],
  "NX4.KOR.0000.V036.001.251027": [
   "consent",
@@ -1264,7 +1266,8 @@
  "SG2EV.KOR.0000.V040.001.261103": [
   "consent",
   "ambient",
-  "camp"
+  "camp",
+  "pa"
  ],
  "TMHEV.KOR.0000.V040.001.261103": [
   "consent",
@@ -1302,6 +1305,21 @@
   "park"
  ],
  "NQ5HEV.KOR.0000.V040.*": [
+  "park"
+ ],
+ "CN7PE.KOR.0000.V040.*": [
+  "park"
+ ],
+ "GL3.KOR.0000.V040.*": [
+  "park"
+ ],
+ "GL3HEV.KOR.0000.V040.*": [
+  "park"
+ ],
+ "KA422.KOR.0000.V040.*": [
+  "park"
+ ],
+ "SG2EV.KOR.0000.V040.*": [
   "park"
  ]
 }
