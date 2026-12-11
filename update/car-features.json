@@ -732,7 +732,8 @@
  "CVEV.KOR.0000.V040.001.261103": [
   "consent",
   "ambient",
-  "camp"
+  "camp",
+  "lab"
  ],
  "NEEV.KOR.0000.V040.001.261103": [
   "consent",
@@ -1291,5 +1292,14 @@
   "consent",
   "ambient",
   "camp"
+ ],
+ "CEEV.KOR.0000.V040.*": [
+  "park"
+ ],
+ "LX2PE.KOR.0000.V040.*": [
+  "park"
+ ],
+ "NQ5HEV.KOR.0000.V040.*": [
+  "park"
  ]
 }

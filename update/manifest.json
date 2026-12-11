@@ -105,6 +105,9 @@
    "camp",
    "consent"
   ],
+  "CEEV.KOR.0000.V040.*": [
+   "park"
+  ],
   "CEEV.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
@@ -267,7 +270,8 @@
   "CVEV.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
-   "consent"
+   "consent",
+   "lab"
   ],
   "CVEV.USA.0000.V015.011.260206": [
    "ambient",
@@ -755,6 +759,9 @@
    "consent",
    "pa"
   ],
+  "LX2PE.KOR.0000.V040.*": [
+   "park"
+  ],
   "LX2PE.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
@@ -965,6 +972,9 @@
    "ambient",
    "camp",
    "consent"
+  ],
+  "NQ5HEV.KOR.0000.V040.*": [
+   "park"
   ],
   "NQ5HEV.KOR.0000.V040.001.261103": [
    "ambient",
@@ -2641,7 +2651,7 @@
   "products": []
  },
  "published": "2026-12-11",
- "seq": 2026121102,
+ "seq": 2026121103,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
