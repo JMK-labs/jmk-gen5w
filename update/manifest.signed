@@ -1,4 +1,4 @@
-CodHEjURFDEyTMutJYHQVyzJCrR33SMMgKOb2ZDIP2/57pXBg/37RLfA55C91PMZxThEj5JBDYThqF6+2dLja2u3EgpMhww0IauioNxwj+VdAWt9FxYchjno2kd56zRwrbTLi4MQ1wPfKQEz5zGqXNn7DdMgUbdDwP7uHc6tDndP1oywcaH5ZyWYVoaoOmDuicQBnBwTvI7pUU0SgxVIKM0JzXfRxUwSyMqdyJAHX/Zu7rmHc/u1AsNXz+0XCpI1A1NabBlnjQfqHXqOhbu2eQHU9nu+OOscG8o1Dy3Pyt0z9302iuebGUVZQ1Va8F0ujlO0hge7heWBFPcuajxtXdUSxomn84i0Cy9dMfyIG9q67kGNqHPM2OrGfYRuUNrjOjqjvU8ssMuAAGMNwILK/YYGmSYOTmBsc+Gf4Ba1Yemp4w9c/ifbCEs92kcEPgQTR4U4u/Dg+kCHLNbOG6XDOpVJbr2Tq1fYSqrVgTeigkyg00Y5mvr+rKL2qM/OS1hd
+Pze38wtlIPptwRpDcdB8rvJuTdAjwO4DDXTfdnzgMvDrzISLqcSZdqiVr7n+eRw5svSkPCbtjThU3nLEtv9Wage2r84bMZ6NLGxGRoYga6r7JZ6qnOGfP8Fo+S27ywmHCheyN+HFb+gmmbIwEYFIKbLMLee3NzBEVjjJUPGJhfZVPLYEaoG6WQFvSN8ljZaZRSBurUuWNpROG76TPhX5QMMKEYLIwmVk9cNAAf95Y6y8JgEOqeKI6QTVlfbUmLEjQURYnwUUKOiau1kNVJ9FAV65J+PGnYRhmgnDc4HuTn+xUktto7wI/18clHZej80qXdGErEQp2qVWjp74jEc1Edjkt3RIHS8G92ulWMDfTFerjTdQWUvrY7VDtE2yyNpYL1niaNnyfC82fVKLkKrBU4q7v5u57kFkDXqhGglaM1yeCAvI2g91zWOsMgVrdkHn61cldJjkibu4LYBj2qqFPgS1j8f6K7g2c/VySeEjLR0N3NTp52xV5kyPHd11j5KC
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -656,6 +656,11 @@ CodHEjURFDEyTMutJYHQVyzJCrR33SMMgKOb2ZDIP2/57pXBg/37RLfA55C91PMZxThEj5JBDYThqF6+
    "warmer"
   ],
   "DN823.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "DN823.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
@@ -3221,7 +3226,7 @@ CodHEjURFDEyTMutJYHQVyzJCrR33SMMgKOb2ZDIP2/57pXBg/37RLfA55C91PMZxThEj5JBDYThqF6+
   "products": []
  },
  "published": "2026-12-12",
- "seq": 2026121208,
+ "seq": 2026121209,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
