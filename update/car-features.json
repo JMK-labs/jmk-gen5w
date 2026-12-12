@@ -1852,5 +1852,15 @@
  "IGPE21HEV.KOR.0000.V040.*": [
   "park",
   "warmer"
+ ],
+ "CN7HEVPE.KOR.0000.V040.001.261103": [
+  "consent",
+  "ambient",
+  "camp"
+ ],
+ "KA4.KOR.0000.V040.001.261103": [
+  "consent",
+  "ambient",
+  "camp"
  ]
 }

@@ -270,6 +270,11 @@
    "camp",
    "consent"
   ],
+  "CN7HEVPE.KOR.0000.V040.001.261103": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "CN7N.KOR.0000.V037.*": [
    "warmer"
   ],
@@ -996,6 +1001,11 @@
    "warmer"
   ],
   "KA4.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "KA4.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
@@ -3242,7 +3252,7 @@
   "products": []
  },
  "published": "2026-12-12",
- "seq": 2026121213,
+ "seq": 2026121214,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
