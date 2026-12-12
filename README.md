@@ -6,11 +6,11 @@
 
 | 패키지 | 버전 | 하는 일 |
 |---|---|---|
-| **jmk-map-menu** | 3.7.5 | MAP 버튼 1.5초 → JMK 런처 메뉴: Wi-Fi, Active Ambient, 차박 모드, 커스텀 워머창, 미디어 팝업, 바로가기, 실험실, NEMESIS, USB 모드, 재부팅 |
-| **jmk-ambient-sound** | 3.0.5 | 음악·통화에 맞춰 실내 앰비언트 라이트를 움직입니다(인공지능 DJ / 무드 / 비트 / 단색 / 커스텀). 블루투스·USB·안드로이드 오토·애플 카플레이 |
-| **jmk-wifi** | 2.1.4 | USB Wi-Fi 동글을 **순정 Wi-Fi 모듈처럼** 동작시킵니다. 순정 핫스팟으로 무선 안드로이드 오토·카플레이, 동시에 폰 핫스팟 접속 |
-| **jmk-autoplay** | 1.2.7 | **Wireless AutoPlay**: 무선 카플레이 · 안드로이드 오토 |
-| **jmk-autoplay-hud** | 0.6.4 | **HUD · 계기판 길안내** (Wireless AutoPlay의 확장, 공개 소스 AGPL-3.0): 폰 지도 길안내를 계기판·HUD에. 소스: [jmk-autoplay-hud](https://gen5w.jmkim.dev/download/jmk-autoplay-hud/) |
+| **jmk-map-menu** | 3.7.7 | MAP 버튼 1.5초 → JMK 런처 메뉴: Wi-Fi, Active Ambient, 차박 모드, 커스텀 워머창, 미디어 팝업, 바로가기, 실험실, NEMESIS, USB 모드, 재부팅 |
+| **jmk-ambient-sound** | 3.1.0 | 음악·통화에 맞춰 실내 앰비언트 라이트를 움직입니다(인공지능 DJ / 무드 / 비트 / 단색 / 커스텀). 블루투스·USB·안드로이드 오토·애플 카플레이 |
+| **jmk-wifi** | 2.1.8 | USB Wi-Fi 동글을 **순정 Wi-Fi 모듈처럼** 동작시킵니다. 순정 핫스팟으로 무선 안드로이드 오토·카플레이, 동시에 폰 핫스팟 접속 |
+| **jmk-autoplay** | 1.3.1 | **Wireless AutoPlay**: 무선 카플레이 · 안드로이드 오토 |
+| **jmk-autoplay-hud** | 0.6.6 | **HUD · 계기판 길안내** (Wireless AutoPlay의 확장, 공개 소스 AGPL-3.0): 폰 지도 길안내를 계기판·HUD에. 소스: [jmk-autoplay-hud](https://gen5w.jmkim.dev/download/jmk-autoplay-hud/) |
 
 **설치 파일(USB 메모리용, 항상 최신판): [JMK-Gen5W-USB.zip 받기](https://github.com/JMK-labs/jmk-gen5w/releases/latest/download/JMK-Gen5W-USB.zip)** — 다섯 개를 한 번에 설치합니다.
 
@@ -19,7 +19,7 @@
 - 국내형 Gen5W 헤드유닛 (기준: 아이오닉 5, 펌웨어 NEEV.KOR.0000.V039.001.260902). 다른 차종은 [지원 차종](#지원-차종) 참고
 - **NEMESIS** 루팅, **1.17.1 이상** (1.17.2 권장). 그보다 낮으면 런처 메뉴만 설치되고, 나머지는 NEMESIS를 올린 뒤 설치할 수 있습니다
 - Wi-Fi Driver를 쓰려면: **RTL88x2BU USB 동글** (확인된 제품: ipTIME A3000MINI). AX900급 **RTL8851BU 동글**(ipTIME AX900MINI 등)도 지원합니다(1.4.0부터)
-- 앰비언트 · Wi-Fi Driver · Wireless AutoPlay는 JMK 런처 메뉴 3.7.3 이상이 먼저 설치되어 있어야 합니다. HUD · 계기판 길안내는 Wireless AutoPlay 1.2.7 이상이 필요합니다.
+- 앰비언트 · Wi-Fi Driver · Wireless AutoPlay는 JMK 런처 메뉴 3.7.3 이상이 먼저 설치되어 있어야 합니다. HUD · 계기판 길안내는 Wireless AutoPlay 1.3.1 이상이 필요합니다.
 
 ## 지원 차종
 
