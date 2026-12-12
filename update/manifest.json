@@ -3251,6 +3251,11 @@
      "TAM.KOR.0000.V035.*"
     ]
    },
+   "PhoneProjection": {
+    "products": [
+     "NQ5.KOR.0000.V040.*"
+    ]
+   },
    "libautoreceiver_infobank.so": {
     "products": [
      "LX2PE.KOR.0000.V040.*"
@@ -3260,7 +3265,7 @@
   "products": []
  },
  "published": "2026-12-12",
- "seq": 2026121215,
+ "seq": 2026121216,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
@@ -5233,6 +5238,7 @@
   "7fb808f4eb2316ca2bf9b94e41d9903c",
   "7feb36c5c06a65b83bfd0b1f6f32cbd6",
   "7fee1909a8719e2a2ebaf417dfc4fb22",
+  "80bc5043dc7fa3dda30ab5c0c5ab412d",
   "80fb912deb3a40cd2e7ea642a8812071",
   "817637f6325ba24c5e4a34a02b1bf269",
   "820c69a0793b398ac9178c76e8ec72fd",

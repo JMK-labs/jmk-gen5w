@@ -1,4 +1,4 @@
-G0NUzR341N1cKAg8ogoAR4Fy9YfErM8unzwPfvp8oL94dQOJNodbzlryHg8z+a/ME3gAeeHYMs6bsi7tFZAdSdBCtT6HGncQ9LzCfshyPcLj5K96+a4BE4yMzUTrypZPZm5BKYvmwXxnvzsVjwKY+Ah2dxXf7Nk5zFgDORUvSk6VIv40sMdjqo+J7D4DdfZXQczIUyLkLv8ydznZIi8lhtp+UnrzQTpIDc952ssHtRcVv+mXcsV39XbUXaJ+sYsTgA7L2CfoZMNDzf60gwPfHX31JTZf5xwJjC6d2X72vKYrsyUrskXiuEMNWuj6lr3N6Y7+LDE7+ey2jy00ob+Rf0ILcHIpIME559346XYBWftDBnIDKRoIq/twhUsH8zeJxiEeJYHs3gLRau09morX4+Nl3SzIDgCjpnbVMNYMkJuArqu5DEOWyuKVvQgreWvdxJ7jvGS5GWBdtzIRzG+OS6mwmEwm+BLodG2EtuGNA9ztuG9UTMIHxONHkaQgpi3g
+L4fgO2lPIQwMJwVcLbUHwsxVtm+MZeD+/ix8ug9eVTP0H+z5iQ7tQ9Jk/EEJIuLTCl77Xx8eYTub80E3TGx80otCawpm1oKjx/UNM/ecdbhn1N2mv4+Q/JwXhWegCIDcga+4Imb0ZggoBm3NAJyMgVotwg6/m9mBqelVyKppFN2V/WHWiqzVboTrUbwIzA8gyOoWW3t4CWPQIbhlE6D/pe/sJsZpXIJQNFuKPtvLRYB6BH71dFq6Gt0UFu5PzRlM8dHdoy2L7dM7CTm871/EqrZmQ8ELRXVozNagX+MHqJ5XLUlUe28Kyhzy8k3UZnNUJmKixSdks/SPf3VdCguW2+C0hgMv4XdDICJQTPaekNC7ju5huiBKQr/K1ijNLDHno79987DX8PavS15HxeWl0X93WmiOehPjFNmyDY/QaT+yaVWvpi6QyEmWpg6vvR72Y+YU+e6dEZ9dhtEkRCofF8uB+r3fnd5PMLfBJrIMa0W/B0JXzWZrHNVZYSGCrbaG
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -3252,6 +3252,11 @@ G0NUzR341N1cKAg8ogoAR4Fy9YfErM8unzwPfvp8oL94dQOJNodbzlryHg8z+a/ME3gAeeHYMs6bsi7t
      "TAM.KOR.0000.V035.*"
     ]
    },
+   "PhoneProjection": {
+    "products": [
+     "NQ5.KOR.0000.V040.*"
+    ]
+   },
    "libautoreceiver_infobank.so": {
     "products": [
      "LX2PE.KOR.0000.V040.*"
@@ -3261,7 +3266,7 @@ G0NUzR341N1cKAg8ogoAR4Fy9YfErM8unzwPfvp8oL94dQOJNodbzlryHg8z+a/ME3gAeeHYMs6bsi7t
   "products": []
  },
  "published": "2026-12-12",
- "seq": 2026121215,
+ "seq": 2026121216,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
@@ -5234,6 +5239,7 @@ G0NUzR341N1cKAg8ogoAR4Fy9YfErM8unzwPfvp8oL94dQOJNodbzlryHg8z+a/ME3gAeeHYMs6bsi7t
   "7fb808f4eb2316ca2bf9b94e41d9903c",
   "7feb36c5c06a65b83bfd0b1f6f32cbd6",
   "7fee1909a8719e2a2ebaf417dfc4fb22",
+  "80bc5043dc7fa3dda30ab5c0c5ab412d",
   "80fb912deb3a40cd2e7ea642a8812071",
   "817637f6325ba24c5e4a34a02b1bf269",
   "820c69a0793b398ac9178c76e8ec72fd",
