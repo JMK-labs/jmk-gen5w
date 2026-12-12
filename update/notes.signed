@@ -1,8 +1,34 @@
-rnp7j05iVdeTDjZcryhtrvMrzsUPy0pOpC+qnr76h8JC2RSbUuYa0t00oBgGEYMB8r7s4vSlPDrvdacoTo7zyeqZAzJGCRGqOeixZP/GSHqJhryF6EhJg+DjcBh0Exs4vUqUIojC7qq447iWl2WCgr+GwN2hlK8FM1aQI0cWZJDJU4B2FtATilD0Bqh4o7lTViPBwlofLI+mdi4H7xn6W1ohlhzyQ2g3FkHfnWxLsDpNrwscR/wyGBS4n6JIEFFDsVxRFfwEi4ovwuZvUtQSsJLzXQqnP+hXRfKSF2qjZSebaXXz1R5CHgP4d4GScJQVDuABo0vT70cMLYp0VB4d+w2o7pLyBkudrpzbkrLr8MT4ILYy/6Dxzp2QZEUaHJTUxw4VCWtySj5xZ41CVediVgRF7od7qGRF2kIFyJ5PJoZ5It50HRiKYcvn+E/qZXFk9ruZgB0hmojMs6B0eYiVIjKvFvB6OhQ2kfx7d7jmQHH+DlyUQBewabbEQ5NTf+8R
+tqrkt03pkeLtVX6g4S8XrmU6QCXAf/5nz/RqxaTTNf2YIGOP3ugHpsrAfHvZnnNyQF8laDJBnUvRrjtDaJoB5/r0ByU6DdBegaXt3GX9AvUly69oMG8zpNUc8gydPak6Jpc5N2wJoXdOegG3TpTIJNfX1tAgWPwPH1Jz3z8RQSHb+9/27GFEc1b/UMck3eJZW7Gj+6AQpsgBq1qcFvwZxq2G4ANjbYYqYzSZYIMvrh/fVTvXVuLTbsQZcEey7mfP0DU5wkNjTD7kRss//Fxf3FCbtrV0kZyzRwhhsO5wI8I1QFiqg5NTDcks6ZVFnVDMFHfLnS6upzCbtGMiHkJt4W5APBUTs3Ljxm1OQ9YeztypL83mVzIf7/MRFCtOGeGeCYZAGfT6Phg/ePOdX5EtfRS/k5MsVomzDjcWlMdBYnvbfDRWm435souHzP5fn3tbiJ5JjuhH3B/T7o2pG3+OkdwY8WjoOCgQlcQtSz1VsQUQaWvcCndh1S1N8iKvykak
 {
- "built": "2026-12-12T06:01:29Z",
- "list_seq": 2026121205,
+ "built": "2026-12-12T06:05:04Z",
+ "list_seq": 2026121206,
  "releases": [
+  {
+   "packages": {
+    "jmk-ambient-sound": {
+     "md": "# JMK 액티브 앰비언트 3.1.0\n- 노래 분위기가 바뀌는 순간에 맞춰 조명 색이 바뀝니다.\n- 똑딱이는 소리처럼 단순한 소리에서는 조명이 요란하지 않고 차분하게 움직입니다.\n- 소리가 띄엄띄엄 나는 노래에서도 조명이 꺼지지 않고 노래를 따라 바뀝니다.\n",
+     "version": "3.1.0"
+    },
+    "jmk-autoplay": {
+     "md": "# Wireless AutoPlay 1.3.1\n- Active Ambient 3.1.0과 함께 씁니다.\n",
+     "version": "1.3.1"
+    },
+    "jmk-autoplay-hud": {
+     "md": "# HUD · 계기판 0.6.6\n- 안드로이드 오토에서 회전을 지난 뒤 다음 안내가 오기 전까지 계기판과 HUD에 직진 안내와 남은 거리가 나옵니다.\n- Wireless AutoPlay 1.3.1 이상이 필요합니다.\n",
+     "version": "0.6.6"
+    },
+    "jmk-map-menu": {
+     "md": "# JMK 런처 메뉴 3.7.7\n\n## 새 기능\n- 설정 › 메뉴 › 커스텀 워머창 +에 시트 시험이 생겼습니다. 시트 · 등받이 · 통풍 · 열선을 차례로 시험하고, 예라고 답한 조수석 시트 조절만 워머창에서 쓸 수 있습니다. 통풍 시트가 없으면 앞좌석 통풍 버튼을 숨깁니다. 워머창이 있는 차라면 누구나 쓸 수 있습니다.\n- 화면 맨 아래에서 위로 밀어 워머창을 열 수 있습니다. 설정 › 메뉴 › 커스텀 워머창 +의 '아래에서 밀어 워머창 열기'를 켜면 됩니다(기본은 꺼짐).\n- 워머창을 여는 버튼을 고를 수 있습니다. 핸들 ☆ 같은 버튼은 한 번, 다른 버튼은 1.5초 누르면 열립니다. 메뉴를 여는 버튼은 고를 수 없습니다.\n- 앰비언트 › 음악 재생 중 세부 설정에 '조명 타이밍'이 생겼습니다. 조명이 박자보다 늦으면 −, 빠르면 +로 맞춥니다. Active Ambient 3.1.0과 함께 씁니다.\n\n## 개선\n- 조수석 이지억세스가 P단이 아니어도 문이 열리면 시트를 뒤로, 닫히면 앞으로 움직입니다. 시험은 전처럼 P단에서만 합니다.\n- 워머창 시트 시험을 마치면 결과와 함께 이 차의 순정 시트 관련 파일과 열선 · 통풍 · 핸들 열선 상태 값이 서버로 갑니다. 오류 보고가 켜져 있고 폰 핫스팟에 연결되었을 때 한 번만 보냅니다.\n",
+     "version": "3.7.7"
+    },
+    "jmk-wifi": {
+     "md": "# Wi-Fi Driver 2.1.8\n- 드라이버 설치 실패로 꺼진 AX900 동글을 한 번 더 켜 볼 수 있습니다. 차를 P에 두고 Wi-Fi 화면에서 켜기를 누르세요(JMK 런처 메뉴 3.7.7 이상).\n- Wi-Fi Driver를 지웠다가 다시 설치하면 꺼졌던 AX900 동글을 처음부터 다시 켜 봅니다.\n",
+     "version": "2.1.8"
+    }
+   },
+   "published": "2026-12-12",
+   "seq": 2026121205
+  },
   {
    "packages": {
     "jmk-ambient-sound": {
@@ -466,6 +492,6 @@ rnp7j05iVdeTDjZcryhtrvMrzsUPy0pOpC+qnr76h8JC2RSbUuYa0t00oBgGEYMB8r7s4vSlPDrvdaco
    "seq": 2026112811
   }
  ],
- "rev": 56,
+ "rev": 57,
  "v": 1
 }
