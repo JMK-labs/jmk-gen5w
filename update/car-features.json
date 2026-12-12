@@ -1879,5 +1879,14 @@
  "DL3.KOR.0000.V040.*": [
   "park",
   "warmer"
+ ],
+ "LX2.KOR.0000.V040.001.261103": [
+  "consent",
+  "ambient",
+  "camp"
+ ],
+ "LX2.KOR.0000.V040.*": [
+  "park",
+  "warmer"
  ]
 }
