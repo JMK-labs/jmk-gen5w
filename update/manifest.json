@@ -876,6 +876,11 @@
    "camp",
    "consent"
   ],
+  "IGPE21HEV.KOR.0000.V040.001.261103": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "IGPEHEV.KOR.0000.V035.*": [
    "warmer"
   ],
@@ -3228,7 +3233,7 @@
   "products": []
  },
  "published": "2026-12-12",
- "seq": 2026121210,
+ "seq": 2026121211,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
