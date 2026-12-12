@@ -1,4 +1,4 @@
-1eSi7NyWW1G0ulXneNxB6UQcjo851YhQTcw8W+k5rZc4XUyGRVwj+YHDR96jY5+NMvLCaqcdDJsiM+g5ZTWVg1W1+KsPZ1hWg6XLo2cdPvbMKF6xzMH1Hp4FqdoAdsu+ZTYvJZ2P3P4v1gsKU+Ha1cFMnDVrylyZ8GwJdx8ayN2G+RH5YSmVDmO0N5nw5bNDA437R+WV4sZicMUUZkZptoGWxZbivQsKTJTU94A8y/OFsbQXIByNhpl/fjC3zPQQ2sSAT6n+xd6rt+HPzsXPiZ/R5fga24BTYx9j9Q1xgsBX7rcKhdIuywfYxk7YrY5JQbMSC3J6mJAmYSQNBjnSWVczprUoKaXp3TkYh6OVkjGP/Mc9jib62Lqgtv2bou6YnGMQsSt+X/gHkQk3URxadNcmmdXik+3QMEyuB5X7rxpqjaJSguBl7u80UWjlbSxUEC4uQaQRfXxugRX1WvhS4SiQyZY1BsWaeu0fX1mrq1CDLXyTuHJppwltuUvmRMeq
+YBRYkzPTUo9uI36I8mQ9A3tgtB2xZUQDv8jcoI7x7xjqPg3VWQmJTV4nAkO4tczMyLVPT7wQ267P/o9j8Nw+0sXoNuEWCoDchQa2pGGrLRnFY1eSP7sWkrOgKkS5V2q1aU3SnzxAyfgcMfS1xLrl7udlf//2m+iJTXiShk22j8EvozAhIuHJjenaBdxkl7ZyE9waDpm1CnBqauAa8Az4cYZHnDureclO+yreo323jqDCcQ4lb/sBSbHXoBiWHprneyhc/KjEu4UuArjIiT3Z/YMWC9FgZdp6HmSVg/BRnc0uW2lEkD8yDhiKjUnHkgVxL9hDl5wSswLi2Y1mPsIAXZIc8zViO4DqEdmfzhRcOgtVPGXQDPVo/CtW3fpoXnJWz3FBZpAIsouM2CW6g8F55USI4uTYoxeu4CwraRVNJq+6fs1/ESMoa/zIxC7Yrl8ExnlNnyAah12Rj+RBUXYb3QvLjS5lhOMP9gSs9D/PMmIobljQ9RBo9BYB5pUT7qOC
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -501,6 +501,11 @@
    "warmer"
   ],
   "DL3.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "DL3.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
@@ -3266,8 +3271,8 @@
   },
   "products": []
  },
- "published": "2026-12-12",
- "seq": 2026121217,
+ "published": "2026-12-13",
+ "seq": 2026121301,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
