@@ -1,7 +1,7 @@
-oxdPv0qmVjWrjl8QjtC2WUCMls897odaC1XANFuO75/pZkdU6Qv0+x2rGOrlDMKQBqg3E3FhNnLsr02Q8PUXhpXj4OtQg+H/OINBVT5Ooc+/E0A03uJpok5wc6aYwwarf0g/O2Q909aF3B7SqmTDBOXRqzuZU47l9d1LzUIb86wy5cqAjXpYpV0G/8QaxeUShbZcU1Be4Lg4ymUCba+gxhs86APyY9NigLWWod/vg/9T4s9VZuze8ohsTnrR/4T8USgbFvSWAoP/a0TWwx5LHJo2aZQMv6iGzwg5g3ZD7bSBfzJgPNDEY/3DpWLJDjqujdn+MO9+sWEzMcjoJpM1kYxuF0wkZRF67xRJs/FBImYWnOzkVfmXhfogJDn7Tr5zS36ySiglDChNXhRO5ncCGjyLHaZLg0HnW/UZMOJpkou1CraguyMNR2dBlNwEqrEXr7M9Dq1eySltOj/tWJNPVFpL0vGNxUUvZYZXlYkiGSnY9y6R6xRTxpgqfzgRCoXF
+ZYHVggRjkdO45BQ9qP5FO1j9IgtQ+E4xr4Kb3i6CepHjxcM4pls+/dxCphkwRPEpQKyG3n0C7MXrC5qnI94dMHY650zyigYVCgPqqyQoEQ2krDGKEd9cS+1Qg/R5z7BuA69huDmQyR1cDlWgpTVVkRuz/Qj+lbm3975dowuZr64LWJ0wW6dSmRXRMlyeR6jp/Di/I+nduSA0aHRam0R2UW5N/eDwJKyVYjbRqSKpWOX0xEv/UBzaZmXdgTtEdLv2MHi5Zsp3RPLdD+Nut28tlmawsSPzkhfWGAvmOnprOb3pkmP/htCC5tNDUgoqo4raoinvIHqL+mb/tIGvonE0PTYBHr34h9JtsIdiBqXYvMX1hnWLXKa4zZfwX6nfJGZqpAIhoRK/Ccm9awuFTCFRLzLwHhauQT7miQhIeXx6IXTGaDvraCRncllN4rDWoP9d8L26GPuWMed4PNCBhDo2IHPxqPhNCQMks7uBYY/pg9pIbjtxIFkJahWIB/Nu11vB
 {
- "built": "2026-12-12T08:38:17Z",
- "list_seq": 2026121209,
+ "built": "2026-12-12T08:44:12Z",
+ "list_seq": 2026121210,
  "releases": [
   {
    "packages": {
@@ -492,6 +492,6 @@ oxdPv0qmVjWrjl8QjtC2WUCMls897odaC1XANFuO75/pZkdU6Qv0+x2rGOrlDMKQBqg3E3FhNnLsr02Q
    "seq": 2026112811
   }
  ],
- "rev": 60,
+ "rev": 61,
  "v": 1
 }
