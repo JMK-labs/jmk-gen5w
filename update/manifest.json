@@ -6,20 +6,32 @@
    "keepbtoff",
    "projection"
   ],
+  "AEPEEV.KOR.0000.V039.*": [
+   "warmer"
+  ],
   "AEPEEV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "AEPEEV.USA.0000.V015.*": [
+   "warmer"
   ],
   "AEPEEV.USA.0000.V015.012.260507": [
    "ambient",
    "camp",
    "consent"
   ],
+  "AEPEHEV.KOR.0000.V037.*": [
+   "warmer"
+  ],
   "AEPEHEV.KOR.0000.V037.001.260319": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "AEPEHEV.KOR.0000.V039.*": [
+   "warmer"
   ],
   "AEPEHEV.KOR.0000.V039.001.260902": [
    "ambient",
@@ -27,12 +39,16 @@
    "consent"
   ],
   "AEPEPHEV.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "AEPEPHEV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "AX1.KOR.0000.V038.*": [
+   "warmer"
   ],
   "AX1.KOR.0000.V038.001.260604": [
    "ambient",
@@ -40,7 +56,8 @@
    "consent"
   ],
   "AX1.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "AX1.KOR.0000.V039.001.260902": [
    "ambient",
@@ -71,29 +88,47 @@
    "consent",
    "warmer"
   ],
+  "AX1PE.KOR.0000.V039.*": [
+   "warmer"
+  ],
   "AX1PE.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "BDPE.KOR.0000.V030.*": [
+   "warmer"
+  ],
   "BDPE.KOR.0000.V030.001.230809": [
    "camp",
    "consent"
+  ],
+  "BDPE.KOR.0000.V036.*": [
+   "warmer"
   ],
   "BDPE.KOR.0000.V036.001.251027": [
    "ambient",
    "camp",
    "consent"
   ],
+  "BDPE.KOR.0000.V039.*": [
+   "warmer"
+  ],
   "BDPE.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "CEEV.CAN.0000.V015.*": [
+   "warmer"
+  ],
   "CEEV.CAN.0000.V015.011.260206": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "CEEV.CAN.0000.V016.*": [
+   "warmer"
   ],
   "CEEV.CAN.0000.V016.010.260903": [
    "ambient",
@@ -118,15 +153,24 @@
    "consent",
    "warmer"
   ],
+  "CEEV.USA.0000.V015.*": [
+   "warmer"
+  ],
   "CEEV.USA.0000.V015.012.260507": [
    "ambient",
    "camp",
    "consent"
   ],
+  "CEEV.USA.0000.V016.*": [
+   "warmer"
+  ],
   "CEEV.USA.0000.V016.010.260903": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "CKPE.KOR.0000.V035.*": [
+   "warmer"
   ],
   "CKPE.KOR.0000.V035.001.250507": [
    "ambient",
@@ -134,7 +178,8 @@
    "consent"
   ],
   "CKPE.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "CKPE.KOR.0000.V039.001.260902": [
    "ambient",
@@ -142,22 +187,32 @@
    "consent"
   ],
   "CKPE22.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "CKPE22.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "CN7.KOR.0000.V034.*": [
+   "warmer"
+  ],
   "CN7.KOR.0000.V034.003.250117": [
    "ambient",
    "camp",
    "consent"
   ],
+  "CN7.KOR.0000.V035.*": [
+   "warmer"
+  ],
   "CN7.KOR.0000.V035.001.250507": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "CN7.KOR.0000.V038.*": [
+   "warmer"
   ],
   "CN7.KOR.0000.V038.001.260604": [
    "ambient",
@@ -165,7 +220,8 @@
    "consent"
   ],
   "CN7.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "CN7.KOR.0000.V039.001.260902": [
    "ambient",
@@ -173,20 +229,32 @@
    "consent",
    "pa"
   ],
+  "CN7HEV.KOR.0000.V036.*": [
+   "warmer"
+  ],
   "CN7HEV.KOR.0000.V036.001.251027": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "CN7HEV.KOR.0000.V037.*": [
+   "warmer"
   ],
   "CN7HEV.KOR.0000.V037.001.260319": [
    "ambient",
    "camp",
    "consent"
   ],
+  "CN7HEV.KOR.0000.V039.*": [
+   "warmer"
+  ],
   "CN7HEV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "CN7HEV22.KOR.0000.V039.*": [
+   "warmer"
   ],
   "CN7HEV22.KOR.0000.V039.001.260902": [
    "ambient",
@@ -194,12 +262,16 @@
    "consent"
   ],
   "CN7HEVPE.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "CN7HEVPE.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "CN7N.KOR.0000.V037.*": [
+   "warmer"
   ],
   "CN7N.KOR.0000.V037.001.260319": [
    "ambient",
@@ -207,7 +279,8 @@
    "consent"
   ],
   "CN7N.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "CN7N.KOR.0000.V039.001.260902": [
    "ambient",
@@ -216,7 +289,8 @@
    "pa"
   ],
   "CN7NPE.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "CN7NPE.KOR.0000.V039.001.260902": [
    "ambient",
@@ -224,7 +298,8 @@
    "consent"
   ],
   "CN7NPE.KOR.0000.V040.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "CN7NPE.KOR.0000.V040.001.261103": [
    "ambient",
@@ -232,7 +307,8 @@
    "consent"
   ],
   "CN7PE.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "CN7PE.KOR.0000.V039.001.260902": [
    "ambient",
@@ -240,22 +316,32 @@
    "consent"
   ],
   "CN7PE.KOR.0000.V040.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "CN7PE.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
   ],
+  "CVEV.CAN.0000.V015.*": [
+   "warmer"
+  ],
   "CVEV.CAN.0000.V015.011.260206": [
    "ambient",
    "camp",
    "consent"
   ],
+  "CVEV.KOR.0000.V036.*": [
+   "warmer"
+  ],
   "CVEV.KOR.0000.V036.001.251027": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "CVEV.KOR.0000.V038.*": [
+   "warmer"
   ],
   "CVEV.KOR.0000.V038.001.260604": [
    "ambient",
@@ -264,7 +350,8 @@
    "lab"
   ],
   "CVEV.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "CVEV.KOR.0000.V039.001.260902": [
    "ambient",
@@ -273,13 +360,17 @@
    "lab"
   ],
   "CVEV.KOR.0000.V040.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "CVEV.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent",
    "lab"
+  ],
+  "CVEV.USA.0000.V015.*": [
+   "warmer"
   ],
   "CVEV.USA.0000.V015.011.260206": [
    "ambient",
@@ -291,20 +382,32 @@
    "camp",
    "consent"
   ],
+  "DE22EV.KOR.0000.V037.*": [
+   "warmer"
+  ],
   "DE22EV.KOR.0000.V037.001.260319": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "DE22EV.KOR.0000.V039.*": [
+   "warmer"
   ],
   "DE22EV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "DE22EV.USA.0000.V015.*": [
+   "warmer"
+  ],
   "DE22EV.USA.0000.V015.012.260507": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "DE22HEV.KOR.0000.V039.*": [
+   "warmer"
   ],
   "DE22HEV.KOR.0000.V039.001.260902": [
    "ambient",
@@ -312,46 +415,71 @@
    "consent"
   ],
   "DEEVPBV.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "DEEVPBV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "DEPEHEV.KOR.0000.V034.*": [
+   "warmer"
+  ],
   "DEPEHEV.KOR.0000.V034.001.240821": [
    "ambient",
    "camp",
    "consent"
   ],
+  "DEPEHEV.KOR.0000.V035.*": [
+   "warmer"
+  ],
   "DEPEHEV.KOR.0000.V035.001.250507": [
    "camp",
    "consent"
+  ],
+  "DEPEHEV.KOR.0000.V039.*": [
+   "warmer"
   ],
   "DEPEHEV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "DL3.KOR.0000.V034.*": [
+   "warmer"
+  ],
   "DL3.KOR.0000.V034.001.240821": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "DL3.KOR.0000.V035.*": [
+   "warmer"
   ],
   "DL3.KOR.0000.V035.001.250507": [
    "ambient",
    "camp",
    "consent"
   ],
+  "DL3.KOR.0000.V036.*": [
+   "warmer"
+  ],
   "DL3.KOR.0000.V036.001.251027": [
    "ambient",
    "camp",
    "consent"
   ],
+  "DL3.KOR.0000.V037.*": [
+   "warmer"
+  ],
   "DL3.KOR.0000.V037.001.260319": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "DL3.KOR.0000.V038.*": [
+   "warmer"
   ],
   "DL3.KOR.0000.V038.001.260604": [
    "ambient",
@@ -359,12 +487,16 @@
    "consent"
   ],
   "DL3.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "DL3.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "DL322.KOR.0000.V038.*": [
+   "warmer"
   ],
   "DL322.KOR.0000.V038.001.260604": [
    "ambient",
@@ -372,17 +504,24 @@
    "consent"
   ],
   "DL322.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "DL322.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "DL3HEV.KOR.0000.V035.*": [
+   "warmer"
+  ],
   "DL3HEV.KOR.0000.V035.001.250507": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "DL3HEV.KOR.0000.V036.*": [
+   "warmer"
   ],
   "DL3HEV.KOR.0000.V036.001.251027": [
    "ambient",
@@ -390,7 +529,8 @@
    "consent"
   ],
   "DL3HEV.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "DL3HEV.KOR.0000.V039.001.260902": [
    "ambient",
@@ -398,7 +538,8 @@
    "consent"
   ],
   "DL3HEV.KOR.0000.V040.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "DL3HEV.KOR.0000.V040.001.261103": [
    "ambient",
@@ -406,26 +547,39 @@
    "consent"
   ],
   "DL3HEV22.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "DL3HEV22.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "DN8.KOR.0000.V031.*": [
+   "warmer"
+  ],
   "DN8.KOR.0000.V031.002.231212": [
    "camp",
    "consent"
+  ],
+  "DN8.KOR.0000.V035.*": [
+   "warmer"
   ],
   "DN8.KOR.0000.V035.001.250507": [
    "ambient",
    "camp",
    "consent"
   ],
+  "DN8.KOR.0000.V037.*": [
+   "warmer"
+  ],
   "DN8.KOR.0000.V037.001.260319": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "DN8.KOR.0000.V038.*": [
+   "warmer"
   ],
   "DN8.KOR.0000.V038.001.260604": [
    "ambient",
@@ -433,31 +587,47 @@
    "consent"
   ],
   "DN8.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "DN8.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "DN8.USA.0000.V014.*": [
+   "warmer"
+  ],
   "DN8.USA.0000.V014.010.250818": [
    "ambient",
    "camp",
    "consent"
   ],
+  "DN822.KOR.0000.V035.*": [
+   "warmer"
+  ],
   "DN822.KOR.0000.V035.001.250507": [
    "camp",
    "consent"
+  ],
+  "DN822.KOR.0000.V036.*": [
+   "warmer"
   ],
   "DN822.KOR.0000.V036.001.251027": [
    "ambient",
    "camp",
    "consent"
   ],
+  "DN822.KOR.0000.V037.*": [
+   "warmer"
+  ],
   "DN822.KOR.0000.V037.001.260319": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "DN822.KOR.0000.V038.*": [
+   "warmer"
   ],
   "DN822.KOR.0000.V038.001.260604": [
    "ambient",
@@ -465,27 +635,40 @@
    "consent"
   ],
   "DN822.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "DN822.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "DN822HEV.KOR.0000.V039.*": [
+   "warmer"
+  ],
   "DN822HEV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "DN823.KOR.0000.V039.*": [
+   "warmer"
   ],
   "DN823.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "DN823HEV.KOR.0000.V039.*": [
+   "warmer"
+  ],
   "DN823HEV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "DN8HEV.KOR.0000.V035.*": [
+   "warmer"
   ],
   "DN8HEV.KOR.0000.V035.001.250507": [
    "ambient",
@@ -493,7 +676,8 @@
    "consent"
   ],
   "DN8HEV.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "DN8HEV.KOR.0000.V039.001.260902": [
    "ambient",
@@ -501,7 +685,8 @@
    "consent"
   ],
   "GL3.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "GL3.KOR.0000.V039.001.260902": [
    "ambient",
@@ -509,17 +694,24 @@
    "consent"
   ],
   "GL3.KOR.0000.V040.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "GL3.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
   ],
+  "GL3HEV.KOR.0000.V037.*": [
+   "warmer"
+  ],
   "GL3HEV.KOR.0000.V037.001.260319": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "GL3HEV.KOR.0000.V038.*": [
+   "warmer"
   ],
   "GL3HEV.KOR.0000.V038.001.260604": [
    "ambient",
@@ -527,7 +719,8 @@
    "consent"
   ],
   "GL3HEV.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "GL3HEV.KOR.0000.V039.001.260902": [
    "ambient",
@@ -535,12 +728,16 @@
    "consent"
   ],
   "GL3HEV.KOR.0000.V040.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "GL3HEV.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "HM21.KOR.0000.V039.*": [
+   "warmer"
   ],
   "HM21.KOR.0000.V039.001.260902": [
    "ambient",
@@ -548,17 +745,24 @@
    "consent"
   ],
   "HM22.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "HM22.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "HMPE2.KOR.0000.V039.*": [
+   "warmer"
+  ],
   "HMPE2.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "HREV22.KOR.0000.V039.*": [
+   "warmer"
   ],
   "HREV22.KOR.0000.V039.001.260902": [
    "ambient",
@@ -566,27 +770,40 @@
    "consent"
   ],
   "HREV24.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "HREV24.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "IGPE.KOR.0000.V034.*": [
+   "warmer"
+  ],
   "IGPE.KOR.0000.V034.001.240821": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "IGPE.KOR.0000.V035.*": [
+   "warmer"
   ],
   "IGPE.KOR.0000.V035.001.250305": [
    "ambient",
    "camp",
    "consent"
   ],
+  "IGPE.KOR.0000.V037.*": [
+   "warmer"
+  ],
   "IGPE.KOR.0000.V037.001.260319": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "IGPE.KOR.0000.V038.*": [
+   "warmer"
   ],
   "IGPE.KOR.0000.V038.001.260604": [
    "ambient",
@@ -594,16 +811,23 @@
    "consent"
   ],
   "IGPE.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "IGPE.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "IGPE21.KOR.0000.V031.*": [
+   "warmer"
+  ],
   "IGPE21.KOR.0000.V031.001.230911": [
    "camp",
    "consent"
+  ],
+  "IGPE21.KOR.0000.V037.*": [
+   "warmer"
   ],
   "IGPE21.KOR.0000.V037.001.260319": [
    "ambient",
@@ -611,17 +835,24 @@
    "consent"
   ],
   "IGPE21.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "IGPE21.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "IGPE21HEV.KOR.0000.V036.*": [
+   "warmer"
+  ],
   "IGPE21HEV.KOR.0000.V036.001.251027": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "IGPE21HEV.KOR.0000.V037.*": [
+   "warmer"
   ],
   "IGPE21HEV.KOR.0000.V037.001.260319": [
    "ambient",
@@ -629,17 +860,24 @@
    "consent"
   ],
   "IGPE21HEV.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "IGPE21HEV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "IGPEHEV.KOR.0000.V035.*": [
+   "warmer"
+  ],
   "IGPEHEV.KOR.0000.V035.001.250305": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "IGPEHEV.KOR.0000.V036.*": [
+   "warmer"
   ],
   "IGPEHEV.KOR.0000.V036.001.251027": [
    "ambient",
@@ -647,17 +885,24 @@
    "consent"
   ],
   "IGPEHEV.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "IGPEHEV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "IKFL.KOR.0000.V037.*": [
+   "warmer"
+  ],
   "IKFL.KOR.0000.V037.001.260319": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "IKFL.KOR.0000.V039.*": [
+   "warmer"
   ],
   "IKFL.KOR.0000.V039.001.260902": [
    "ambient",
@@ -665,12 +910,16 @@
    "consent"
   ],
   "IKPE2.KOR.0000.V040.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "IKPE2.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "JAPE2.KOR.0000.V039.*": [
+   "warmer"
   ],
   "JAPE2.KOR.0000.V039.001.260902": [
    "ambient",
@@ -678,31 +927,47 @@
    "consent"
   ],
   "JAPE2.KOR.0000.V040.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "JAPE2.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
   ],
+  "JSN.KOR.0000.V035.*": [
+   "warmer"
+  ],
   "JSN.KOR.0000.V035.001.250507": [
    "camp",
    "consent"
+  ],
+  "JSN.KOR.0000.V039.*": [
+   "warmer"
   ],
   "JSN.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "KA4.KOR.0000.V035.*": [
+   "warmer"
+  ],
   "KA4.KOR.0000.V035.001.250507": [
    "ambient",
    "camp",
    "consent"
   ],
+  "KA4.KOR.0000.V036.*": [
+   "warmer"
+  ],
   "KA4.KOR.0000.V036.001.251027": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "KA4.KOR.0000.V037.*": [
+   "warmer"
   ],
   "KA4.KOR.0000.V037.001.260319": [
    "ambient",
@@ -710,7 +975,8 @@
    "consent"
   ],
   "KA4.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "KA4.KOR.0000.V039.001.260902": [
    "ambient",
@@ -718,7 +984,8 @@
    "consent"
   ],
   "KA422.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "KA422.KOR.0000.V039.001.260902": [
    "ambient",
@@ -726,17 +993,24 @@
    "consent"
   ],
   "KA422.KOR.0000.V040.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "KA422.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
   ],
+  "KA423.CAN.0000.V015.*": [
+   "warmer"
+  ],
   "KA423.CAN.0000.V015.011.260206": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "LX2.KOR.0000.V034.*": [
+   "warmer"
   ],
   "LX2.KOR.0000.V034.001.240821": [
    "camp",
@@ -747,20 +1021,32 @@
    "camp",
    "consent"
   ],
+  "LX2.KOR.0000.V035.*": [
+   "warmer"
+  ],
   "LX2.KOR.0000.V035.001.250507": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "LX2.KOR.0000.V036.*": [
+   "warmer"
   ],
   "LX2.KOR.0000.V036.001.251027": [
    "ambient",
    "camp",
    "consent"
   ],
+  "LX2.KOR.0000.V037.*": [
+   "warmer"
+  ],
   "LX2.KOR.0000.V037.001.260319": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "LX2.KOR.0000.V038.*": [
+   "warmer"
   ],
   "LX2.KOR.0000.V038.001.260604": [
    "ambient",
@@ -768,7 +1054,8 @@
    "consent"
   ],
   "LX2.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "LX2.KOR.0000.V039.001.260902": [
    "ambient",
@@ -776,7 +1063,8 @@
    "consent"
   ],
   "LX2PE.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "LX2PE.KOR.0000.V039.001.260902": [
    "ambient",
@@ -785,13 +1073,17 @@
    "pa"
   ],
   "LX2PE.KOR.0000.V040.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "LX2PE.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent",
    "pa"
+  ],
+  "LX2PE.USA.0000.V014.*": [
+   "warmer"
   ],
   "LX2PE.USA.0000.V014.010.250818": [
    "ambient",
@@ -803,25 +1095,40 @@
    "camp",
    "consent"
   ],
+  "MQ4.KOR.0000.V034.*": [
+   "warmer"
+  ],
   "MQ4.KOR.0000.V034.001.240821": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "MQ4.KOR.0000.V035.*": [
+   "warmer"
   ],
   "MQ4.KOR.0000.V035.001.250507": [
    "ambient",
    "camp",
    "consent"
   ],
+  "MQ4.KOR.0000.V037.*": [
+   "warmer"
+  ],
   "MQ4.KOR.0000.V037.001.260319": [
    "ambient",
    "camp",
    "consent"
   ],
+  "MQ4.KOR.0000.V039.*": [
+   "warmer"
+  ],
   "MQ4.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "MQ422.KOR.0000.V038.*": [
+   "warmer"
   ],
   "MQ422.KOR.0000.V038.001.260604": [
    "ambient",
@@ -829,12 +1136,16 @@
    "consent"
   ],
   "MQ422.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "MQ422.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "MQ422HEV.KOR.0000.V037.*": [
+   "warmer"
   ],
   "MQ422HEV.KOR.0000.V037.001.260319": [
    "ambient",
@@ -842,12 +1153,16 @@
    "consent"
   ],
   "MQ422HEV.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "MQ422HEV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "MQ4HEV.KOR.0000.V034.*": [
+   "warmer"
   ],
   "MQ4HEV.KOR.0000.V034.003.250117": [
    "ambient",
@@ -855,22 +1170,32 @@
    "consent"
   ],
   "MQ4HEV.KOR.0000.V035.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "MQ4HEV.KOR.0000.V035.001.250507": [
    "ambient",
    "camp",
    "consent"
   ],
+  "MQ4HEV.KOR.0000.V036.*": [
+   "warmer"
+  ],
   "MQ4HEV.KOR.0000.V036.001.251027": [
    "ambient",
    "camp",
    "consent"
   ],
+  "MQ4HEV.KOR.0000.V037.*": [
+   "warmer"
+  ],
   "MQ4HEV.KOR.0000.V037.001.260319": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "MQ4HEV.KOR.0000.V038.*": [
+   "warmer"
   ],
   "MQ4HEV.KOR.0000.V038.001.260604": [
    "ambient",
@@ -878,17 +1203,24 @@
    "consent"
   ],
   "MQ4HEV.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "MQ4HEV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "NEEV.CAN.0000.V014.*": [
+   "warmer"
+  ],
   "NEEV.CAN.0000.V014.010.250818": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "NEEV.CAN.0000.V016.*": [
+   "warmer"
   ],
   "NEEV.CAN.0000.V016.010.260903": [
    "ambient",
@@ -899,6 +1231,9 @@
    "ambient",
    "camp",
    "consent",
+   "warmer"
+  ],
+  "NEEV.IDN.0000.V005.*": [
    "warmer"
   ],
   "NEEV.IDN.0000.V005.001.260907": [
@@ -935,15 +1270,24 @@
    "lab",
    "warmer"
   ],
+  "NEEV.USA.0000.V014.*": [
+   "warmer"
+  ],
   "NEEV.USA.0000.V014.011.251120": [
    "ambient",
    "camp",
    "consent"
   ],
+  "NEEV.USA.0000.V016.*": [
+   "warmer"
+  ],
   "NEEV.USA.0000.V016.010.260903": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "NEEV23.USA.0000.V014.*": [
+   "warmer"
   ],
   "NEEV23.USA.0000.V014.010.250818": [
    "ambient",
@@ -955,25 +1299,40 @@
    "camp",
    "consent"
   ],
+  "NEEV23.USA.0000.V015.*": [
+   "warmer"
+  ],
   "NEEV23.USA.0000.V015.011.260206": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "NEEV23.USA.0000.V016.*": [
+   "warmer"
   ],
   "NEEV23.USA.0000.V016.010.260903": [
    "ambient",
    "camp",
    "consent"
   ],
+  "NQ5.KOR.0000.V035.*": [
+   "warmer"
+  ],
   "NQ5.KOR.0000.V035.001.250507": [
    "ambient",
    "camp",
    "consent"
   ],
+  "NQ5.KOR.0000.V038.*": [
+   "warmer"
+  ],
   "NQ5.KOR.0000.V038.001.260604": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "NQ5.KOR.0000.V039.*": [
+   "warmer"
   ],
   "NQ5.KOR.0000.V039.001.260902": [
    "ambient",
@@ -981,11 +1340,17 @@
    "consent",
    "pa"
   ],
+  "NQ5.KOR.0000.V040.*": [
+   "warmer"
+  ],
   "NQ5.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent",
    "pa"
+  ],
+  "NQ5HEV.KOR.0000.V038.*": [
+   "warmer"
   ],
   "NQ5HEV.KOR.0000.V038.001.260604": [
    "ambient",
@@ -993,7 +1358,8 @@
    "consent"
   ],
   "NQ5HEV.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "NQ5HEV.KOR.0000.V039.001.260902": [
    "ambient",
@@ -1001,22 +1367,32 @@
    "consent"
   ],
   "NQ5HEV.KOR.0000.V040.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "NQ5HEV.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
   ],
+  "NX4.KOR.0000.V034.*": [
+   "warmer"
+  ],
   "NX4.KOR.0000.V034.003.250117": [
    "ambient",
    "camp",
    "consent"
   ],
+  "NX4.KOR.0000.V035.*": [
+   "warmer"
+  ],
   "NX4.KOR.0000.V035.001.250507": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "NX4.KOR.0000.V036.*": [
+   "warmer"
   ],
   "NX4.KOR.0000.V036.001.251027": [
    "ambient",
@@ -1024,17 +1400,24 @@
    "consent"
   ],
   "NX4.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "NX4.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "NX4HEV.KOR.0000.V035.*": [
+   "warmer"
+  ],
   "NX4HEV.KOR.0000.V035.001.250507": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "NX4HEV.KOR.0000.V036.*": [
+   "warmer"
   ],
   "NX4HEV.KOR.0000.V036.001.251027": [
    "ambient",
@@ -1042,36 +1425,55 @@
    "consent"
   ],
   "NX4HEV.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "NX4HEV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "ONPE.USA.0000.V015.*": [
+   "warmer"
+  ],
   "ONPE.USA.0000.V015.012.260507": [
    "ambient",
    "camp",
    "consent"
   ],
+  "OSEV.KOR.0000.V035.*": [
+   "warmer"
+  ],
   "OSEV.KOR.0000.V035.001.250507": [
    "camp",
    "consent"
+  ],
+  "OSEV.KOR.0000.V039.*": [
+   "warmer"
   ],
   "OSEV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "OSHEV.KOR.0000.V039.*": [
+   "warmer"
+  ],
   "OSHEV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "OSPE.KOR.0000.V039.*": [
+   "warmer"
+  ],
   "OSPE.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "PUEV22.KOR.0000.V039.*": [
+   "warmer"
   ],
   "PUEV22.KOR.0000.V039.001.260902": [
    "ambient",
@@ -1079,7 +1481,8 @@
    "consent"
   ],
   "QX23.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "QX23.KOR.0000.V039.001.260902": [
    "ambient",
@@ -1087,7 +1490,8 @@
    "consent"
   ],
   "SG225HEV.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "SG225HEV.KOR.0000.V039.001.260902": [
    "ambient",
@@ -1095,7 +1499,8 @@
    "consent"
   ],
   "SG2EV.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "SG2EV.KOR.0000.V039.001.260902": [
    "ambient",
@@ -1104,7 +1509,8 @@
    "pa"
   ],
   "SG2EV.KOR.0000.V040.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "SG2EV.KOR.0000.V040.001.261103": [
    "ambient",
@@ -1113,65 +1519,102 @@
    "pa"
   ],
   "SG2HEV.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "SG2HEV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "SK3.KOR.0000.V035.*": [
+   "warmer"
+  ],
   "SK3.KOR.0000.V035.001.250507": [
    "camp",
    "consent"
+  ],
+  "SK3.KOR.0000.V039.*": [
+   "warmer"
   ],
   "SK3.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "SK3EV.KOR.0000.V037.*": [
+   "warmer"
+  ],
   "SK3EV.KOR.0000.V037.001.260319": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "SK3EV.KOR.0000.V039.*": [
+   "warmer"
   ],
   "SK3EV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "SK3EV21.KOR.0000.V039.*": [
+   "warmer"
+  ],
   "SK3EV21.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "SP2.KOR.0000.V034.*": [
+   "warmer"
+  ],
   "SP2.KOR.0000.V034.001.240821": [
    "camp",
    "consent"
+  ],
+  "SP2.KOR.0000.V037.*": [
+   "warmer"
   ],
   "SP2.KOR.0000.V037.001.260319": [
    "ambient",
    "camp",
    "consent"
   ],
+  "SP2.KOR.0000.V038.*": [
+   "warmer"
+  ],
   "SP2.KOR.0000.V038.001.260604": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "SP2.KOR.0000.V039.*": [
+   "warmer"
   ],
   "SP2.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "SP221.KOR.0000.V035.*": [
+   "warmer"
+  ],
   "SP221.KOR.0000.V035.001.250507": [
    "ambient",
    "camp",
    "consent"
   ],
+  "SP221.KOR.0000.V039.*": [
+   "warmer"
+  ],
   "SP221.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "SP222.KOR.0000.V038.*": [
+   "warmer"
   ],
   "SP222.KOR.0000.V038.001.260604": [
    "ambient",
@@ -1179,7 +1622,8 @@
    "consent"
   ],
   "SP222.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "SP222.KOR.0000.V039.001.260902": [
    "ambient",
@@ -1187,32 +1631,48 @@
    "consent"
   ],
   "SP2PE.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "SP2PE.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "TAM.KOR.0000.V035.*": [
+   "warmer"
+  ],
   "TAM.KOR.0000.V035.001.250305": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "TAM.KOR.0000.V039.*": [
+   "warmer"
   ],
   "TAM.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "TAM22.KOR.0000.V038.*": [
+   "warmer"
+  ],
   "TAM22.KOR.0000.V038.001.260604": [
    "ambient",
    "camp",
    "consent"
   ],
+  "TAM22.KOR.0000.V039.*": [
+   "warmer"
+  ],
   "TAM22.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "TAM24.KOR.0000.V039.*": [
+   "warmer"
   ],
   "TAM24.KOR.0000.V039.001.260902": [
    "ambient",
@@ -1220,22 +1680,32 @@
    "consent"
   ],
   "TAMEV.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "TAMEV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "TAMPE.KOR.0000.V039.*": [
+   "warmer"
+  ],
   "TAMPE.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "TM23.USA.0000.V016.*": [
+   "warmer"
+  ],
   "TM23.USA.0000.V016.010.260903": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "TMFL.KOR.0000.V039.*": [
+   "warmer"
   ],
   "TMFL.KOR.0000.V039.001.260902": [
    "ambient",
@@ -1243,7 +1713,8 @@
    "consent"
   ],
   "TMHEV.KOR.0000.V037.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "TMHEV.KOR.0000.V037.001.260319": [
    "ambient",
@@ -1251,7 +1722,8 @@
    "consent"
   ],
   "TMHEV.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "TMHEV.KOR.0000.V039.001.260902": [
    "ambient",
@@ -1259,22 +1731,32 @@
    "consent"
   ],
   "TMHEV.KOR.0000.V040.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "TMHEV.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
   ],
+  "US4.KOR.0000.V037.*": [
+   "warmer"
+  ],
   "US4.KOR.0000.V037.001.260319": [
    "ambient",
    "camp",
    "consent"
   ],
+  "US4.KOR.0000.V038.*": [
+   "warmer"
+  ],
   "US4.KOR.0000.V038.001.260604": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "US4.KOR.0000.V039.*": [
+   "warmer"
   ],
   "US4.KOR.0000.V039.001.260902": [
    "ambient",
@@ -1282,37 +1764,56 @@
    "consent"
   ],
   "US424.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "US424.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
   ],
+  "US4HEV.KOR.0000.V039.*": [
+   "warmer"
+  ],
   "US4HEV.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "YGPE.KOR.0000.V035.*": [
+   "warmer"
   ],
   "YGPE.KOR.0000.V035.001.250507": [
    "ambient",
    "camp",
    "consent"
   ],
+  "YGPE.KOR.0000.V036.*": [
+   "warmer"
+  ],
   "YGPE.KOR.0000.V036.001.251027": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "YGPE.KOR.0000.V037.*": [
+   "warmer"
   ],
   "YGPE.KOR.0000.V037.001.260319": [
    "ambient",
    "camp",
    "consent"
   ],
+  "YGPE.KOR.0000.V039.*": [
+   "warmer"
+  ],
   "YGPE.KOR.0000.V039.001.260902": [
    "ambient",
    "camp",
    "consent"
+  ],
+  "YGPEHEV.KOR.0000.V036.*": [
+   "warmer"
   ],
   "YGPEHEV.KOR.0000.V036.001.251027": [
    "ambient",
@@ -1320,7 +1821,8 @@
    "consent"
   ],
   "YGPEHEV.KOR.0000.V038.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "YGPEHEV.KOR.0000.V038.001.260604": [
    "ambient",
@@ -1328,7 +1830,8 @@
    "consent"
   ],
   "YGPEHEV.KOR.0000.V039.*": [
-   "park"
+   "park",
+   "warmer"
   ],
   "YGPEHEV.KOR.0000.V039.001.260902": [
    "ambient",
@@ -2717,7 +3220,7 @@
   "products": []
  },
  "published": "2026-12-12",
- "seq": 2026121207,
+ "seq": 2026121208,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
