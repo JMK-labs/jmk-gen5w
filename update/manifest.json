@@ -2605,9 +2605,9 @@
  },
  "lp4_staged_packages": {
   "jmk-ambient-sound": {
-   "built": "2026-12-12",
+   "built": "2026-12-13",
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1",
-   "file": "update/files/jmk-ambient-sound-3.1.0.zip",
+   "file": "update/files/jmk-ambient-sound-3.2.0.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -2617,6 +2617,7 @@
     "AX1EV.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V040.*",
     "AX1PE.KOR.0000.V039.*",
+    "BDPE.KOR.0000.V035.*",
     "BDPE.KOR.0000.V039.*",
     "CEEV.KOR.0000.V039.*",
     "CEEV.KOR.0000.V040.*",
@@ -2641,6 +2642,7 @@
     "CVEV.KOR.0000.V038.*",
     "CVEV.KOR.0000.V039.*",
     "CVEV.KOR.0000.V040.*",
+    "CVEV.MES.0000.V015.*",
     "CVEV.USA.0000.V015.*",
     "DE22EV.KOR.0000.V037.*",
     "DE22EV.KOR.0000.V039.*",
@@ -2784,14 +2786,14 @@
    "min_nemesis": "1.17.1",
    "name": "Active Ambient",
    "pct": 100,
-   "sha256": "3211f9df989610189e89c30c1dabf6b656c3ce412256272350785b11f68d131d",
-   "size": 207316,
-   "version": "3.1.0"
+   "sha256": "a398303d741d2eb58cb06b311dba934fbc02c1ce989e44c16f61bb355cb73b03",
+   "size": 208328,
+   "version": "3.2.0"
   },
   "jmk-autoplay": {
-   "built": "2026-12-12",
+   "built": "2026-12-13",
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa,!wireless.projection,!korea.projection,!hmgapi.wireless-carplay-aa,!wireless.cp.aa.neev.kor",
-   "file": "update/files/jmk-autoplay-1.3.1.zip",
+   "file": "update/files/jmk-autoplay-1.3.2.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -2800,6 +2802,7 @@
     "AX1EV.JPN.0000.V006.*",
     "AX1EV.KOR.0000.V039.*",
     "AX1EV.KOR.0000.V040.*",
+    "BDPE.KOR.0000.V035.*",
     "BDPE.KOR.0000.V039.*",
     "CEEV.KOR.0000.V039.*",
     "CEEV.KOR.0000.V040.*",
@@ -2822,6 +2825,7 @@
     "CVEV.KOR.0000.V038.*",
     "CVEV.KOR.0000.V039.*",
     "CVEV.KOR.0000.V040.*",
+    "CVEV.MES.0000.V015.*",
     "CVEV.USA.0000.V015.*",
     "DE22EV.KOR.0000.V037.*",
     "DE22EV.KOR.0000.V039.*",
@@ -2952,6 +2956,7 @@
     "US424.KOR.0000.V039.*",
     "YGPE.KOR.0000.V037.*",
     "YGPE.KOR.0000.V039.*",
+    "YGPEHEV.KOR.0000.V036.*",
     "YGPEHEV.KOR.0000.V039.*"
    ],
    "icon": "🚗",
@@ -2959,14 +2964,14 @@
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "b8dad98066f0a1aed15c5db7087da81e169809b1ba1ae3746172663a0a032d80",
-   "size": 324634,
-   "version": "1.3.1"
+   "sha256": "2818b3afc8b997235406fc5fffff29213ecb00bfcc62588b1ef93e0ea1a690ec",
+   "size": 356823,
+   "version": "1.3.2"
   },
   "jmk-autoplay-hud": {
-   "built": "2026-12-12",
-   "depends": "jmk-autoplay@>=1.3.1,usb-handler@>=1.17.1,!jmk-map-menu@<=3.7.3,!danpung,!enhanced.projection,!wireless.carplay.aa",
-   "file": "update/files/jmk-autoplay-hud-0.6.6.zip",
+   "built": "2026-12-13",
+   "depends": "jmk-autoplay@>=1.3.2,usb-handler@>=1.17.1,!jmk-map-menu@<=3.7.3,!danpung,!enhanced.projection,!wireless.carplay.aa",
+   "file": "update/files/jmk-autoplay-hud-0.6.7.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -3099,14 +3104,14 @@
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
    "pct": 100,
-   "sha256": "db4685c317e8c74a0c1da86bbbd27b1cfb18edf86fbcc8f262795f035bfacf9e",
-   "size": 9170595,
-   "version": "0.6.6"
+   "sha256": "32db748d78829b6820c363bcc650b0540b07932d8e8fcf3b14e8e4aa2d41fefb",
+   "size": 10761553,
+   "version": "0.6.7"
   },
   "jmk-wifi": {
-   "built": "2026-12-12",
+   "built": "2026-12-13",
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1,!jmk-autoplay@<=0.6.13,!korea.projection,!wireless.projection,!wireless.projection.legacy,!enhanced.projection,!projection.carplay-aa,!projection.wifi-recovery,!usbwifi.hotspot,!niro.carplay.hotspot,!aa.usbwifi",
-   "file": "update/files/jmk-wifi-2.1.8.zip",
+   "file": "update/files/jmk-wifi-2.1.9.zip",
    "groups": [
     "AEPEHEV.KOR.0000.V039.*",
     "AEPEPHEV.KOR.0000.V039.*",
@@ -3143,6 +3148,7 @@
     "DL3.KOR.0000.V039.*",
     "DL322.KOR.0000.V039.*",
     "DL3HEV.KOR.0000.V039.*",
+    "DL3HEV.KOR.0000.V040.*",
     "DL3HEV22.KOR.0000.V039.*",
     "DN8.KOR.0000.V037.*",
     "DN8.KOR.0000.V038.*",
@@ -3168,6 +3174,7 @@
     "IGPE21.KOR.0000.V039.*",
     "IGPE21HEV.KOR.0000.V037.*",
     "IGPE21HEV.KOR.0000.V039.*",
+    "IGPE21HEV.KOR.0000.V040.*",
     "IGPEHEV.KOR.0000.V039.*",
     "IKFL.KOR.0000.V039.*",
     "IKFL.KOR.0000.V040.*",
@@ -3184,6 +3191,7 @@
     "LX2.KOR.0000.V040.*",
     "LX2PE.KOR.0000.V039.*",
     "LX2PE.KOR.0000.V040.*",
+    "MQ4.KOR.0000.V034.*",
     "MQ4.KOR.0000.V039.*",
     "MQ422.KOR.0000.V039.*",
     "MQ422HEV.KOR.0000.V039.*",
@@ -3235,9 +3243,9 @@
    "min_nemesis": "1.17.1",
    "name": "Wi-Fi Driver",
    "pct": 100,
-   "sha256": "952689b5572256ccef4524263f9d7d0f8faa0742f503a53147c253252cd60039",
-   "size": 3108759,
-   "version": "2.1.8"
+   "sha256": "1d9e2eb4caaa5fd1de81f3b2fe27db58a15c1ee03ffc41cc9c72907c5a128583",
+   "size": 3109949,
+   "version": "2.1.9"
   }
  },
  "packages": {
@@ -3262,13 +3270,13 @@
    "version": "0.2.6"
   },
   "jmk-map-menu": {
-   "built": "2026-12-12",
-   "file": "update/files/jmk-map-menu-3.7.7.zip",
+   "built": "2026-12-13",
+   "file": "update/files/jmk-map-menu-3.7.8.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
-   "sha256": "1612d47038a86147969eaed7b1918b6df2f19950bcb48fe32311f8c1d3d76973",
-   "size": 776566,
-   "version": "3.7.7"
+   "sha256": "311d8b97b5886b4e3797c45c1279ab02d8c7e32b57a178a067ed1a7cc531e751",
+   "size": 788990,
+   "version": "3.7.8"
   },
   "jmk-wifi": {
    "built": "2026-11-28",
@@ -3293,24 +3301,12 @@
      "NX4HEV.KOR.0000.V035.*",
      "TAM.KOR.0000.V035.*"
     ]
-   },
-   "PhoneProjection": {
-    "products": [
-     "GL3HEV.KOR.0000.V040.*",
-     "NQ5.KOR.0000.V040.*",
-     "NQ5HEV.KOR.0000.V040.*"
-    ]
-   },
-   "libautoreceiver_infobank.so": {
-    "products": [
-     "LX2PE.KOR.0000.V040.*"
-    ]
    }
   },
   "products": []
  },
  "published": "2026-12-13",
- "seq": 2026121309,
+ "seq": 2026121310,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",

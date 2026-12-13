@@ -1,8 +1,34 @@
-3XMs6w5O7L4W7+B4hePyH1TsoRwiXaOTKULeQxanjPpKTgd7sM0nc+MdbXumuZ9yjxlPCkAIqqT0pWVcuuGs10Gq+4zgmQlWFsIexwzJ05wFmeFUtX/qgcQPjZv5dO2rr8ZdSk1uG7+ww1pI8sw1ueryxkx5jG8Uo0QU+6ZijF+N5uEsC+b7UvkWccEuWjPXKyPj84ZOrvfjrJPFWtpohz2GqV6VkdhkmytbQEWYkAK9r2axyQZ5UdWhDqWHVtibHfVG8fZh26/oVGdSp3XG4zxxmGwuaa/2ORlqrF4uvG5AU4dBbjwh1K+9eBHeQHtyM2p18es963U9gOY5MVsmgKQddmOFux832VcTRj94PJZv45AcuRh0LUvO4CSXP3Mt+1fN8GYv8gkMS9tWBAN5NofLGODCL+4FAS5hE3XJMDj3tyBtaFDRzWigjfHtbBmsPoKCQTpkR7kzLgp3qnpqeWTfMzSjRvjCCkbKPD18fdi/5vneIaPHA+Pl6kOEzZpV
+QECiTwnMAC6teMhCqyTfwhFEOB99g5YxClR/SV0+UBmabtQOWUsCAullFYXPhu42xPornrr7JGqn3qMSmFV20fk/yye04Z0yecaBjOC4R/WyNNsATWoLvoxeMRxq0tei13k6Tn+HUJTPQNRC08ccpujYV+ofa0JYW73Pk7nshQXXE3/A9/RMfVlCXxhqDwsvLJHIyBU3u38JS9y/C9sHQM0WfcU/KBGmaM9CutAq6UfoX0N0jtpseTqlUk/6XivHQFF6iQTsNkplmPVaDiy+KQ7u7ZMCdj6KFCAOhPkU0XXgjqJMzZkxJgaxtxQJFlLKbd/Ww5ztI+P6e0kFGF7BavMkmbRgVtqTVMOPAkJ4SIHFEyidG3OXuD9ZuiOON/gyBcVdFgqhQlHGCWWrvZ3j5XGpNkSV6FHRB5hOeqZgJ1KCPGMSmmbqbECPH1Oy2a/tGeuiANztq17LNtvcKloSlE0+TXzNqlH2peEQq8QQq7Cqb9BqoYKyJNNqzXiIZDWC
 {
- "built": "2026-12-13T08:38:58Z",
- "list_seq": 2026121309,
+ "built": "2026-12-13T11:01:10Z",
+ "list_seq": 2026121310,
  "releases": [
+  {
+   "packages": {
+    "jmk-ambient-sound": {
+     "md": "# JMK 액티브 앰비언트 3.2.0\n- 노래 소리를 조명 밝기로 표현하는 옵션이 생겼습니다(기본 보통).\n- 발라드에서 조명이 차분하게 움직입니다.\n- 조용하게 시작하는 노래도 일찍 리듬에 맞춰 바뀝니다.\n",
+     "version": "3.2.0"
+    },
+    "jmk-autoplay": {
+     "md": "# Wireless AutoPlay 1.3.2\n- 안드로이드 오토 버전을 고를 수 있습니다(HUD · 계기판이 깔린 차).\n- 카플레이를 쓴 뒤에도 안드로이드 오토가 다시 잘 붙습니다.\n- HUD 설치가 더 안정적입니다.\n",
+     "version": "1.3.2"
+    },
+    "jmk-autoplay-hud": {
+     "md": "# HUD · 계기판 0.6.7\n- 회전을 지난 뒤 다음 안내가 없으면 계기판과 HUD의 안내 칸을 비웁니다.\n- 안드로이드 오토 버전 설정을 따릅니다.\n- 설치가 더 빠르고 안정적입니다.\n- Wireless AutoPlay 1.3.2 이상이 필요합니다.\n",
+     "version": "0.6.7"
+    },
+    "jmk-map-menu": {
+     "md": "# JMK 런처 메뉴 3.7.8\n- 설정 › AutoPlay › 안드로이드 오토에서 안드로이드 오토 버전(1.6 · 6.1)을 고를 수 있습니다. 기본은 1.6입니다.\n- 앰비언트 › 음악 재생 중 세부 설정에 '밝기로 음악 표현'이 생겼습니다. '암전 리듬'은 '꺼짐으로 리듬 표현'으로 이름이 바뀌었고, 둘 중 하나만 켤 수 있습니다.\n- 아이오닉 5가 아닌 차는 시트 시험을 마치면 워머창이 열리고, 시험에서 '예'라고 답한 버튼만 보입니다.\n- 시트 시험에 후석 열선이 더해졌습니다.\n- 업데이트 중에 메뉴가 저절로 닫히면 다시 열립니다. 업데이트가 끝날 때까지 P단에 두세요.\n",
+     "version": "3.7.8"
+    },
+    "jmk-wifi": {
+     "md": "# Wi-Fi Driver 2.1.9\n- AX900 동글을 꽂은 차에서 부팅 화면이 끝난 뒤 동글을 켭니다. 핫스팟은 몇 초 늦게 켜집니다.\n",
+     "version": "2.1.9"
+    }
+   },
+   "published": "2026-12-13",
+   "seq": 2026121310
+  },
   {
    "packages": {
     "jmk-ambient-sound": {
@@ -492,6 +518,6 @@
    "seq": 2026112811
   }
  ],
- "rev": 77,
+ "rev": 78,
  "v": 1
 }
