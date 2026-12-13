@@ -1,4 +1,4 @@
-kWStCJQJqe78o+6B60H8ehFK+cZzT8gPPni3XASJarneAwiPgEANjRLZSK+2yQ9CdwezQF63VMeClVmXEfXUPCKPtl6998gdvbKANdzuK8rSQzn+khU3l6wmiWH3fL0FPRv4S1g/LuPvAAak34pE+BFwNuNgb03ilP6FT7U7zeisN8oO64/raw1vb0eoeEAAVn57rEzlTcbB//vD/vF8guooWX3wzcPUZ3JhJL9QdmGmi3uFT8W8Xur2nTz7SO5Ccy+PqiW8RyZmcdHOb59abPIoxsiKyeTyA/MKz7AacZ4ItQKSl0U8g1ap6FMsy5Jd1xE6hd3mJhWdFAX6z0eQKur8byWelzBaEQOQ/BP9meY2ZmgN3T+wa50OZqHUjBge3Z7E9WT5/LX/PS5ARcguufSLKVA+oU0CmXt5xeReulSE3wrh9VxH+mZg1Gh5ER107U4488O+jWwQ/X6+sqOtoCfU5ta65FvPDAbZdzJx6u392FYcQKD8WDUkUI01Eo8H
+4Ah9XQuaxE1z6W5+y4JWnVwOWFSktcBJd9yHFDZJ2j76D3Pq0zqsfEMRk1U3HL2AjQf1jzT6ucL1Dzhvo0nPS62lFh9UKwFMKL9kB95RgwAhhHTbA/AA3vI+NDhjJThpjZDBr5vrA3rUhvn8tfYzQwvWdTfKLzIhtOfCj6ltrVr3jMHuXcmFigrih0jtRBl2GiI9M4eIhTW9CVzq3930Alb7IkeMaaw48Gh4xw0RoF2MoZji/xQHB4XLZeB7/kWQPkYNbrj4S4fNVCRq4n1Px8sLpI7PHm5p8to2MUiwJJkSwEQKEZu044FzFMAExL7Zt62suql/gii34aqzsF0D0/oad/B1g9SXgFgOmIEp8JgbueOw14xv3shYtJenNbMb+2EDIukTdZ9Gj6phqf5wXE9owgOv7++gRjH191TlynGWytN01SYfqFBqYDpReRrqhzYhiIEp/Y0u/k574OM7fHBffiJb4/58exbAlkFb0PKtgsARxIhfmghTJb3+2pTk
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -2458,7 +2458,7 @@ kWStCJQJqe78o+6B60H8ehFK+cZzT8gPPni3XASJarneAwiPgEANjRLZSK+2yQ9CdwezQF63VMeClVmX
  },
  "lp4_hidden_packages": {
   "jmk-split": {
-   "built": "2026-12-12",
+   "built": "2026-12-13",
    "depends": "usb-handler@>=1.17.2",
    "file": "update/files/jmk-split-1.0.1.zip",
    "groups": [
@@ -3281,7 +3281,8 @@ kWStCJQJqe78o+6B60H8ehFK+cZzT8gPPni3XASJarneAwiPgEANjRLZSK+2yQ9CdwezQF63VMeClVmX
    "PhoneProjection": {
     "products": [
      "GL3HEV.KOR.0000.V040.*",
-     "NQ5.KOR.0000.V040.*"
+     "NQ5.KOR.0000.V040.*",
+     "NQ5HEV.KOR.0000.V040.*"
     ]
    },
    "libautoreceiver_infobank.so": {
@@ -3293,7 +3294,7 @@ kWStCJQJqe78o+6B60H8ehFK+cZzT8gPPni3XASJarneAwiPgEANjRLZSK+2yQ9CdwezQF63VMeClVmX
   "products": []
  },
  "published": "2026-12-13",
- "seq": 2026121305,
+ "seq": 2026121306,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",

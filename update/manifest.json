@@ -2457,7 +2457,7 @@
  },
  "lp4_hidden_packages": {
   "jmk-split": {
-   "built": "2026-12-12",
+   "built": "2026-12-13",
    "depends": "usb-handler@>=1.17.2",
    "file": "update/files/jmk-split-1.0.1.zip",
    "groups": [
@@ -3280,7 +3280,8 @@
    "PhoneProjection": {
     "products": [
      "GL3HEV.KOR.0000.V040.*",
-     "NQ5.KOR.0000.V040.*"
+     "NQ5.KOR.0000.V040.*",
+     "NQ5HEV.KOR.0000.V040.*"
     ]
    },
    "libautoreceiver_infobank.so": {
@@ -3292,7 +3293,7 @@
   "products": []
  },
  "published": "2026-12-13",
- "seq": 2026121305,
+ "seq": 2026121306,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
