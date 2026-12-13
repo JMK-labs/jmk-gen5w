@@ -103,6 +103,9 @@
    "camp",
    "consent"
   ],
+  "BDPE.KOR.0000.V035.*": [
+   "warmer"
+  ],
   "BDPE.KOR.0000.V035.001.250507": [
    "ambient",
    "camp",
@@ -3289,7 +3292,7 @@
   "products": []
  },
  "published": "2026-12-13",
- "seq": 2026121304,
+ "seq": 2026121305,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
