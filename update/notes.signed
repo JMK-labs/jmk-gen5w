@@ -1,8 +1,18 @@
-n0pJPFRKTa2Oq9BUJZegUZk3qsgJAgo6CR31r6h/k7N68j6nWn0I/zAzIQGp82dGzTZm3npYQ+ToRIWmfi7SEPg+afuMtJCzgAD7TWwtvCW2GutLRuSDNUhQ+tYIRBQ8K2uIjp3cPvqtcvF+hoFPmGwuzLmuWApDy2OOOYOm8jCu1uZC9e5VujjUVexPFllZtkVlyI9M2aB15NGgfi0pLZVlPwbtnM+UufyHzp0U1hYrf8eDA5fE60j+V+gamcQd1+hjIEeN/92ZV0Uii7T2AbMqfs173J8eLAZuQvAukWsawMdC7ZPWQBchWLELecokGuS4aVSh5Szfs7YLIooZLCttgDX5sSBMjuW2ZV3DOdfhW7GQuktjeWbj2muBfZ0dTZilsBwXgBN/OQA9wQH9ovRuguxn93qelXrPvNO7g1HlxpaAi63S5y2x7j8fYP+Np1vQodBArKVcUGMygXify1O54ILjPyBeRhyLuaqkOwRZ+fjbMGy1uezCQ8iT2zCZ
+1FLgdJ/aQ4P+eDLs2ukLbYUEIl59fu0DfvyaHzVyoC2NzpLpUsbxJUPayjPnUNAAuNkXwemTSkErccg2evC0BZVAyqs4omVwMj8Gt+j9hT4nbUDnBP3VsBJx2h21ROJSHDz5R08Ht0c00c7+Wkgt1JTJkwedtR4Kh8a8s1t+LS51xrIEMPrpaTJ4ZAYHsgAQpOPgLXRIjBtT3xyP13m8CAKeB8x9ZleEDrK7uZ4PNWAyINllMMUVL7uo7qzBlPES5tNnB8cgeIbAvaoj7G7ZPRgzXawIlnJwZ2hC3BAxMSWZrcF/Ee7xbEia6k7lc0/L+wxBSycVNJzT6Uvv3CpvXRaskxQlsX/rlQeKoSXxymPlMMtNP/kYx6Jmq+s3MH8OZZ8S30ZNOajIh67uLXJCHvZDE5RYgLPn1VEoMkTr1buNQKxFuuE1uQrPTSfIHMMR7QIwVae6pLjMVFVG/S2+gI4FR40y055LIAfII0rzv8Ki09b1onyRkDZ9qQKysJ0K
 {
- "built": "2026-12-14T14:30:14Z",
- "list_seq": 2026121403,
+ "built": "2026-12-14T15:41:40Z",
+ "list_seq": 2026121501,
  "releases": [
+  {
+   "packages": {
+    "jmk-map-menu": {
+     "md": "# JMK 런처 메뉴 3.8.1\n- 3.8.0에서 메뉴를 열 때 일부 차량에서 앱이 종료되던 문제를 고쳤습니다.\n",
+     "version": "3.8.1"
+    }
+   },
+   "published": "2026-12-15",
+   "seq": 2026121501
+  },
   {
    "packages": {
     "jmk-ambient-sound": {
@@ -571,6 +581,6 @@ n0pJPFRKTa2Oq9BUJZegUZk3qsgJAgo6CR31r6h/k7N68j6nWn0I/zAzIQGp82dGzTZm3npYQ+ToRIWm
    "seq": 2026112811
   }
  ],
- "rev": 81,
+ "rev": 82,
  "v": 1
 }
