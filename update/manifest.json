@@ -2607,7 +2607,7 @@
   "jmk-ambient-sound": {
    "built": "2026-12-14",
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1",
-   "file": "update/files/jmk-ambient-sound-3.2.1.zip",
+   "file": "update/files/jmk-ambient-sound-3.2.2.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -2789,14 +2789,14 @@
    "min_nemesis": "1.17.1",
    "name": "Active Ambient",
    "pct": 100,
-   "sha256": "573094f05eaf710334c5afe283a35c23b182b744ce42e28e07d1627987827923",
-   "size": 212765,
-   "version": "3.2.1"
+   "sha256": "95ae2cf1c8958192fbb71c0a2b1c34ce816414a16f182cb22db1fe0a94810a1b",
+   "size": 216028,
+   "version": "3.2.2"
   },
   "jmk-autoplay": {
    "built": "2026-12-14",
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa,!wireless.projection,!korea.projection,!hmgapi.wireless-carplay-aa,!wireless.cp.aa.neev.kor",
-   "file": "update/files/jmk-autoplay-1.3.3.zip",
+   "file": "update/files/jmk-autoplay-1.3.4.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -2969,14 +2969,14 @@
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "da5cd226a3af3e77c9c48f553969d4af73666120d6fcccf29043553e903ca03e",
-   "size": 365331,
-   "version": "1.3.3"
+   "sha256": "003a2819053bcdd26011956683a995b00b942674930dedd29a3902d1708eb989",
+   "size": 375992,
+   "version": "1.3.4"
   },
   "jmk-autoplay-hud": {
    "built": "2026-12-14",
-   "depends": "jmk-autoplay@>=1.3.3,usb-handler@>=1.17.1,!jmk-map-menu@<=3.7.3,!danpung,!enhanced.projection,!wireless.carplay.aa",
-   "file": "update/files/jmk-autoplay-hud-0.6.8.zip",
+   "depends": "jmk-autoplay@>=1.3.4,usb-handler@>=1.17.1,!jmk-map-menu@<=3.7.3,!danpung,!enhanced.projection,!wireless.carplay.aa",
+   "file": "update/files/jmk-autoplay-hud-0.6.9.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -3111,14 +3111,14 @@
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
    "pct": 100,
-   "sha256": "036049a86d07be951ca486d498f207265f09df8a4e42f0b12a4440707e80af93",
-   "size": 15090757,
-   "version": "0.6.8"
+   "sha256": "8e7f29defdd692fae10b41303440267d9a773a47c11f4e1d1e2a92ffc6929c10",
+   "size": 15972594,
+   "version": "0.6.9"
   },
   "jmk-wifi": {
    "built": "2026-12-14",
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1,!jmk-autoplay@<=0.6.13,!korea.projection,!wireless.projection,!wireless.projection.legacy,!enhanced.projection,!projection.carplay-aa,!projection.wifi-recovery,!usbwifi.hotspot,!niro.carplay.hotspot,!aa.usbwifi",
-   "file": "update/files/jmk-wifi-2.2.0.zip",
+   "file": "update/files/jmk-wifi-2.2.1.zip",
    "groups": [
     "AEPEHEV.KOR.0000.V039.*",
     "AEPEPHEV.KOR.0000.V039.*",
@@ -3255,9 +3255,9 @@
    "min_nemesis": "1.17.1",
    "name": "Wi-Fi Driver",
    "pct": 100,
-   "sha256": "08cff1aec1cca46f61627ad13101b1deb6ed1621d9c6eea984f97d68feebeb18",
-   "size": 3109993,
-   "version": "2.2.0"
+   "sha256": "6a9644c9833bc3af3768ffdb698ef9bb7556cebe4ade5072c92f0f8bf6b91325",
+   "size": 3113332,
+   "version": "2.2.1"
   }
  },
  "packages": {
@@ -3293,12 +3293,12 @@
   },
   "jmk-map-menu": {
    "built": "2026-12-14",
-   "file": "update/files/jmk-map-menu-3.7.9.zip",
+   "file": "update/files/jmk-map-menu-3.8.0.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
-   "sha256": "591bcbc9a3525397f5eec4537e183b2e4138d9fc23b549ea0bb7a4a9fdf0fb01",
-   "size": 791942,
-   "version": "3.7.9"
+   "sha256": "4d168eb35958929202b50ece63af8376c2cda2b0de9dd3bfdafce797b4525d9e",
+   "size": 805082,
+   "version": "3.8.0"
   },
   "jmk-wifi": {
    "built": "2026-11-28",
@@ -3328,7 +3328,7 @@
   "products": []
  },
  "published": "2026-12-14",
- "seq": 2026121401,
+ "seq": 2026121402,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
