@@ -3293,12 +3293,12 @@
   },
   "jmk-map-menu": {
    "built": "2026-12-14",
-   "file": "update/files/jmk-map-menu-3.8.0.zip",
+   "file": "update/files/jmk-map-menu-3.7.9.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
-   "sha256": "4d168eb35958929202b50ece63af8376c2cda2b0de9dd3bfdafce797b4525d9e",
-   "size": 805082,
-   "version": "3.8.0"
+   "sha256": "591bcbc9a3525397f5eec4537e183b2e4138d9fc23b549ea0bb7a4a9fdf0fb01",
+   "size": 791942,
+   "version": "3.7.9"
   },
   "jmk-wifi": {
    "built": "2026-11-28",
@@ -3328,7 +3328,7 @@
   "products": []
  },
  "published": "2026-12-14",
- "seq": 2026121402,
+ "seq": 2026121403,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",

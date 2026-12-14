@@ -1,4 +1,4 @@
-NpGYatJhyudks9FgQdOaDZfvUU+4jE8ZEu4M2wldcEQNg/nN1/vTT7PqITgOTnqVEwzC9ydNVhxPlfgTh8Jb/7Cbx8xb43pWLGhc13vAwr3AkhVECvOJncQ36NRsK/y0A7y5UYlTn0FozJxIv8sXWqzyQaF56ZXaZjY7ltyNLzDt8xbwnznt79G1TLaJBBcDbdLfYK5TUOnNbIJZhCRSczcwjDddl9RUTl5Xy3mtI2h+SwsF4GzHMjaEphTW6kVKFodu4IYigBa4ha6QjlOSjtZSSltq0QpMnoV4dBQlu2gs2+MnOMd8TandbzzWWl0B8sttcDuoxRv/2MCyW6pjmMwAI3ez5S0wvl+SfPvTKUNFDBj1OXk8T5gRmOJzwDsIqwAnXlgXgCu+KPc/l7HsnEPCWu/WTUO70Wdibd9X5DveO6GQMPoUHm+WizlCRqLqJOllQlT+DQv22/Q3V5nFnM+adJNLm184bBLjtOgIfwKQSjHrvK6feFlwns0aFa8j
+dvXYAiQ0mmE50WVM+j2n6uRO7ap28I+jnrpZUNGei9rEtYthW6re9K1KaDDjJSlHCbYRvF27iNEC4l24lhPWjrNrhmulJfBCqIn7kbMLDWXzlRf55V2Zl05as4PMc9BDRrg3mjSeJo6H2qbUTXFeIUGy9Bar1zkdjmGUXqX4jN/GruSVNKSTbiOrm+0kCNC6kL3lgLMpDcWsfQIkkeiYTdXAYXUeom4ADC4gkhcCGa2UaKN+6yg5iEFpXrDAqlx9V/LjJy4kaGg1ShqnQylmKPrWL9ZhpCbLg6yklYbhW0h/wC75Rkp5dkXXRb59p6/WyM7vYZQE60Oh/Pjvl1VqTciH7+I/DDcfrzcHcy8qkvXpspHtqDM+vaiAR7Rxq4bCV/UNjQvAzQQAlJKPXoOv43o6pXl1WIyy3dG21JGLlRY3fNAb2knY9C2YmX89yZotyZRcnBYfSwiwizwqIYGX6iQOoSdgAvQ7X182570Ex263yJDtXKYpLk6Kx/UAsSPt
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -3294,12 +3294,12 @@ NpGYatJhyudks9FgQdOaDZfvUU+4jE8ZEu4M2wldcEQNg/nN1/vTT7PqITgOTnqVEwzC9ydNVhxPlfgT
   },
   "jmk-map-menu": {
    "built": "2026-12-14",
-   "file": "update/files/jmk-map-menu-3.8.0.zip",
+   "file": "update/files/jmk-map-menu-3.7.9.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
-   "sha256": "4d168eb35958929202b50ece63af8376c2cda2b0de9dd3bfdafce797b4525d9e",
-   "size": 805082,
-   "version": "3.8.0"
+   "sha256": "591bcbc9a3525397f5eec4537e183b2e4138d9fc23b549ea0bb7a4a9fdf0fb01",
+   "size": 791942,
+   "version": "3.7.9"
   },
   "jmk-wifi": {
    "built": "2026-11-28",
@@ -3329,7 +3329,7 @@ NpGYatJhyudks9FgQdOaDZfvUU+4jE8ZEu4M2wldcEQNg/nN1/vTT7PqITgOTnqVEwzC9ydNVhxPlfgT
   "products": []
  },
  "published": "2026-12-14",
- "seq": 2026121402,
+ "seq": 2026121403,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
