@@ -1,8 +1,22 @@
-1FLgdJ/aQ4P+eDLs2ukLbYUEIl59fu0DfvyaHzVyoC2NzpLpUsbxJUPayjPnUNAAuNkXwemTSkErccg2evC0BZVAyqs4omVwMj8Gt+j9hT4nbUDnBP3VsBJx2h21ROJSHDz5R08Ht0c00c7+Wkgt1JTJkwedtR4Kh8a8s1t+LS51xrIEMPrpaTJ4ZAYHsgAQpOPgLXRIjBtT3xyP13m8CAKeB8x9ZleEDrK7uZ4PNWAyINllMMUVL7uo7qzBlPES5tNnB8cgeIbAvaoj7G7ZPRgzXawIlnJwZ2hC3BAxMSWZrcF/Ee7xbEia6k7lc0/L+wxBSycVNJzT6Uvv3CpvXRaskxQlsX/rlQeKoSXxymPlMMtNP/kYx6Jmq+s3MH8OZZ8S30ZNOajIh67uLXJCHvZDE5RYgLPn1VEoMkTr1buNQKxFuuE1uQrPTSfIHMMR7QIwVae6pLjMVFVG/S2+gI4FR40y055LIAfII0rzv8Ki09b1onyRkDZ9qQKysJ0K
+3QQeoB99CuORC/lRGulRe2Mk6AVX903VIZwgKs8CsVF1hF1z1SS92cCnbSQDqaKZp+DaKN1ku5KknKLQpuV60RUdCC2Qy1UcaAsyY2SC8KDPNx7vqgxQKithjYOGrc/Q60cYFmMqrTQM5p50Me+taldJzHrVlEKMwwp+jSG/VPnIRAAbagqIFXr4RsyKS/JUUSoQCOHBiwf10U89Wy6KEg4fdB1tO3tQXbU3X6EfFbhsMuutFJSX555n/5SZ3r8kqKpStBP+/vJXCJWetKIHDSW3kun3VA5wty2mny2c4+rnchU2VqYMMnNjdGl6xwVHYTyLhIeBxX/Coa8wTlSP06NsAbToNKCOtdrFB9aVAivtbNF0mpaEnLSJVqKl3f5UGORslh/3+AqPq39ZurJQ9OmXoPklkCjgiheZqrSYBUJVJSvRmYuu3yX4MCjCuhvlADMXwrHgPV6Se0L52lP0Se1R82tVJmtrrY0TbH768XYBG8N62rpZadIhS0nC73JI
 {
- "built": "2026-12-14T15:41:40Z",
- "list_seq": 2026121501,
+ "built": "2026-12-14T18:58:24Z",
+ "list_seq": 2026121502,
  "releases": [
+  {
+   "packages": {
+    "jmk-autoplay": {
+     "md": "# Wireless AutoPlay 1.3.5\n- HUD · 계기판 0.7.0을 함께 지원합니다.\n",
+     "version": "1.3.5"
+    },
+    "jmk-autoplay-hud": {
+     "md": "# HUD · 계기판 0.7.0\n- 0.6.8·0.6.9에서 일부 차량의 무선 안드로이드 오토 연결이 시작되지 않던 문제를 고쳤습니다.\n- Wireless AutoPlay 1.3.5 이상이 필요합니다.\n",
+     "version": "0.7.0"
+    }
+   },
+   "published": "2026-12-15",
+   "seq": 2026121502
+  },
   {
    "packages": {
     "jmk-map-menu": {
@@ -581,6 +595,6 @@
    "seq": 2026112811
   }
  ],
- "rev": 82,
+ "rev": 83,
  "v": 1
 }
