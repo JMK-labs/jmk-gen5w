@@ -1966,6 +1966,11 @@
   }
  },
  "flags": {
+  "hud_f2nul": {
+   "include_hashes": [
+    "1436e71846db15020c67d03c6532282e"
+   ]
+  },
   "w1": {
    "default": true
   },
@@ -3328,7 +3333,7 @@
   "products": []
  },
  "published": "2026-12-15",
- "seq": 2026121502,
+ "seq": 2026121503,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
