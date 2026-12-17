@@ -332,6 +332,11 @@
    "consent",
    "pa"
   ],
+  "CN7N.USA.0000.V014.010.250818": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "CN7NPE.KOR.0000.V039.*": [
    "park",
    "warmer"
@@ -1514,6 +1519,11 @@
    "consent",
    "pa"
   ],
+  "NQ5.USA.0000.V015.012.260507": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "NQ5HEV.KOR.0000.V038.*": [
    "warmer"
   ],
@@ -1770,6 +1780,11 @@
    "warmer"
   ],
   "SP2.KOR.0000.V034.001.240821": [
+   "camp",
+   "consent"
+  ],
+  "SP2.KOR.0000.V036.001.251027": [
+   "ambient",
    "camp",
    "consent"
   ],
@@ -3558,7 +3573,7 @@
   "products": []
  },
  "published": "2026-12-17",
- "seq": 2026121701,
+ "seq": 2026121702,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",

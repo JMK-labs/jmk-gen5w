@@ -1,4 +1,4 @@
-eF+WtXOl6NmNnm4sdt5RhT7q1Tguj7QDTJFP15xLyEk6fWw4uAo1ymgTC2t8gW37E2wHJBln0PyBJDcYLMiaZlrNZRtIUoN38emZOjRjk1WTWOOLMOP4PONCCGWgdYM2egYEx2qftsTWISeNjeFwvNtUaSn4P21CMDYzrwP2utF30fJQZvC4vEBPFzgiBDGDMOTSY0tyk5MbOR1ngOnvjDmaDqbuccpVUlsNagAat9L2kkxp8WTjjvNzKBwF8LygmkIQYtAt8aZ/T82oZyAs9Ck3IKY6NXvPiAsUGLQQg8VEvfWyZ/yiIG4Ms0XBf0lDIkDQvJ7eDgn3uc6gEySzD51Ns9SIgAbO+zzEgS471JLNrVNoofyJn4X7Oewdo08WWVMp5p7aNqhnR7j/pgm9zeZJ5DO60FPCFgTBf6GaY8K0ZsqZcsimXE6OUOFUMib5ZknGqjAvZ352ugQ8/S+wJP9Qo1WqYBEDQywh7FAoRR+SxNyg60r4CWF6wSYL0AMT
+tMUmlFTgGop+E3TeIfRMowEN3XiD88W/4gmdIxA6jeaSMdwZqDTf8dLIoggGbhk0eqTFZfkilHDNzRpQR8WHq9KlHHiX6+CARfVx00Ikq7UUOzrEqPNoxKtG6DtMNfphyzglS7C7Kobq99eGak801eix76PZQd77viIwSga5HZEvXVKmz+wRfVMLujeYZQXiHKFDLM74eBkWfxRfMBut4lz5MosLfDHDEnm7YXby1vUCGygC/Ksim4z71WHWdui161hgDaL3u2Ap5JwOziVnwK+kWM0lYowzYTlVNgzXjUDQvA3Phuf+mfBiywrZ+id8NvzGkPjr/Sgqidxu/NE3sO9GxC1HTJPajJHR4ZXyEuB8jKSxS5CYWSbjgrRrbUvFcchcq8OhyoU18rKZeZxKVZikRO6yBW8B4EXFLjTJ1hHxXEiFPpLh7PB4fxpAfMlVf2hiNwPWgEOT7eeUvU+PPZg0e843N55W2EPip0wN2q3tLeUDGPMRmOaCmK26VNV2
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -332,6 +332,11 @@ eF+WtXOl6NmNnm4sdt5RhT7q1Tguj7QDTJFP15xLyEk6fWw4uAo1ymgTC2t8gW37E2wHJBln0PyBJDcY
    "camp",
    "consent",
    "pa"
+  ],
+  "CN7N.USA.0000.V014.010.250818": [
+   "ambient",
+   "camp",
+   "consent"
   ],
   "CN7NPE.KOR.0000.V039.*": [
    "park",
@@ -1515,6 +1520,11 @@ eF+WtXOl6NmNnm4sdt5RhT7q1Tguj7QDTJFP15xLyEk6fWw4uAo1ymgTC2t8gW37E2wHJBln0PyBJDcY
    "consent",
    "pa"
   ],
+  "NQ5.USA.0000.V015.012.260507": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "NQ5HEV.KOR.0000.V038.*": [
    "warmer"
   ],
@@ -1771,6 +1781,11 @@ eF+WtXOl6NmNnm4sdt5RhT7q1Tguj7QDTJFP15xLyEk6fWw4uAo1ymgTC2t8gW37E2wHJBln0PyBJDcY
    "warmer"
   ],
   "SP2.KOR.0000.V034.001.240821": [
+   "camp",
+   "consent"
+  ],
+  "SP2.KOR.0000.V036.001.251027": [
+   "ambient",
    "camp",
    "consent"
   ],
@@ -3559,7 +3574,7 @@ eF+WtXOl6NmNnm4sdt5RhT7q1Tguj7QDTJFP15xLyEk6fWw4uAo1ymgTC2t8gW37E2wHJBln0PyBJDcY
   "products": []
  },
  "published": "2026-12-17",
- "seq": 2026121701,
+ "seq": 2026121702,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
