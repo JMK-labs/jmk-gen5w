@@ -960,6 +960,9 @@
    "camp",
    "consent"
   ],
+  "IGPE21.KOR.0000.V040.*": [
+   "park"
+  ],
   "IGPE21.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
@@ -3583,7 +3586,7 @@
   "products": []
  },
  "published": "2026-12-17",
- "seq": 2026121704,
+ "seq": 2026121705,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
