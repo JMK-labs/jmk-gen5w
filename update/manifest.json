@@ -203,6 +203,15 @@
    "camp",
    "consent"
   ],
+  "CKPE22.KOR.0000.V040.*": [
+   "park",
+   "warmer"
+  ],
+  "CKPE22.KOR.0000.V040.001.261103": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "CN7.KOR.0000.V034.*": [
    "warmer"
   ],
@@ -237,6 +246,16 @@
    "consent",
    "pa"
   ],
+  "CN7.KOR.0000.V040.*": [
+   "park",
+   "warmer"
+  ],
+  "CN7.KOR.0000.V040.001.261103": [
+   "ambient",
+   "camp",
+   "consent",
+   "pa"
+  ],
   "CN7HEV.KOR.0000.V036.*": [
    "warmer"
   ],
@@ -265,6 +284,14 @@
    "warmer"
   ],
   "CN7HEV22.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "CN7HEV22.KOR.0000.V040.*": [
+   "warmer"
+  ],
+  "CN7HEV22.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
@@ -546,6 +573,15 @@
    "camp",
    "consent"
   ],
+  "DL322.KOR.0000.V040.*": [
+   "park",
+   "warmer"
+  ],
+  "DL322.KOR.0000.V040.001.261103": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "DL3HEV.KOR.0000.V035.*": [
    "warmer"
   ],
@@ -585,6 +621,15 @@
    "warmer"
   ],
   "DL3HEV22.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "DL3HEV22.KOR.0000.V040.*": [
+   "park",
+   "warmer"
+  ],
+  "DL3HEV22.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
@@ -709,6 +754,14 @@
    "camp",
    "consent"
   ],
+  "DN823HEV.KOR.0000.V040.*": [
+   "warmer"
+  ],
+  "DN823HEV.KOR.0000.V040.001.261103": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "DN8HEV.KOR.0000.V035.*": [
    "warmer"
   ],
@@ -803,6 +856,14 @@
    "camp",
    "consent"
   ],
+  "HMPE2.KOR.0000.V040.*": [
+   "warmer"
+  ],
+  "HMPE2.KOR.0000.V040.001.261103": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "HREV22.KOR.0000.V039.*": [
    "warmer"
   ],
@@ -857,6 +918,15 @@
    "warmer"
   ],
   "IGPE.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "IGPE.KOR.0000.V040.*": [
+   "park",
+   "warmer"
+  ],
+  "IGPE.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
@@ -944,6 +1014,15 @@
    "camp",
    "consent"
   ],
+  "IGPEHEV.KOR.0000.V040.*": [
+   "park",
+   "warmer"
+  ],
+  "IGPEHEV.KOR.0000.V040.001.261103": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "IKFL.KOR.0000.V037.*": [
    "warmer"
   ],
@@ -997,6 +1076,14 @@
    "warmer"
   ],
   "JSN.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "JSN.KOR.0000.V040.*": [
+   "warmer"
+  ],
+  "JSN.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
@@ -1226,6 +1313,15 @@
    "warmer"
   ],
   "MQ422HEV.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "MQ422HEV.KOR.0000.V040.*": [
+   "park",
+   "warmer"
+  ],
+  "MQ422HEV.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
@@ -1477,6 +1573,15 @@
    "camp",
    "consent"
   ],
+  "NX4.KOR.0000.V040.*": [
+   "park",
+   "warmer"
+  ],
+  "NX4.KOR.0000.V040.001.261103": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "NX4HEV.KOR.0000.V035.*": [
    "warmer"
   ],
@@ -1498,6 +1603,15 @@
    "warmer"
   ],
   "NX4HEV.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "NX4HEV.KOR.0000.V040.*": [
+   "park",
+   "warmer"
+  ],
+  "NX4HEV.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
@@ -1541,6 +1655,14 @@
    "camp",
    "consent"
   ],
+  "OSPE.KOR.0000.V040.*": [
+   "warmer"
+  ],
+  "OSPE.KOR.0000.V040.001.261103": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "PUEV22.KOR.0000.V039.*": [
    "warmer"
   ],
@@ -1554,6 +1676,15 @@
    "warmer"
   ],
   "QX23.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "QX23.KOR.0000.V040.*": [
+   "park",
+   "warmer"
+  ],
+  "QX23.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
@@ -1666,6 +1797,14 @@
    "camp",
    "consent"
   ],
+  "SP2.KOR.0000.V040.*": [
+   "warmer"
+  ],
+  "SP2.KOR.0000.V040.001.261103": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "SP221.KOR.0000.V035.*": [
    "warmer"
   ],
@@ -1757,10 +1896,27 @@
    "camp",
    "consent"
   ],
+  "TAMEV.KOR.0000.V040.*": [
+   "park",
+   "warmer"
+  ],
+  "TAMEV.KOR.0000.V040.001.261103": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
   "TAMPE.KOR.0000.V039.*": [
    "warmer"
   ],
   "TAMPE.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "TAMPE.KOR.0000.V040.*": [
+   "warmer"
+  ],
+  "TAMPE.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
@@ -1777,6 +1933,14 @@
    "warmer"
   ],
   "TMFL.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "TMFL.KOR.0000.V040.*": [
+   "warmer"
+  ],
+  "TMFL.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
@@ -1903,6 +2067,15 @@
    "warmer"
   ],
   "YGPEHEV.KOR.0000.V039.001.260902": [
+   "ambient",
+   "camp",
+   "consent"
+  ],
+  "YGPEHEV.KOR.0000.V040.*": [
+   "park",
+   "warmer"
+  ],
+  "YGPEHEV.KOR.0000.V040.001.261103": [
    "ambient",
    "camp",
    "consent"
@@ -2630,14 +2803,18 @@
     "CKPE.KOR.0000.V035.*",
     "CKPE.KOR.0000.V039.*",
     "CKPE22.KOR.0000.V039.*",
+    "CKPE22.KOR.0000.V040.*",
     "CN7.KOR.0000.V034.*",
     "CN7.KOR.0000.V038.*",
     "CN7.KOR.0000.V039.*",
+    "CN7.KOR.0000.V040.*",
     "CN7HEV.KOR.0000.V036.*",
     "CN7HEV.KOR.0000.V037.*",
     "CN7HEV.KOR.0000.V039.*",
     "CN7HEV22.KOR.0000.V039.*",
+    "CN7HEV22.KOR.0000.V040.*",
     "CN7HEVPE.KOR.0000.V039.*",
+    "CN7HEVPE.KOR.0000.V040.*",
     "CN7N.KOR.0000.V039.*",
     "CN7NPE.KOR.0000.V039.*",
     "CN7NPE.KOR.0000.V040.*",
@@ -2665,20 +2842,25 @@
     "DL3.KOR.0000.V040.*",
     "DL322.KOR.0000.V038.*",
     "DL322.KOR.0000.V039.*",
+    "DL322.KOR.0000.V040.*",
     "DL3HEV.KOR.0000.V036.*",
     "DL3HEV.KOR.0000.V039.*",
     "DL3HEV.KOR.0000.V040.*",
     "DL3HEV22.KOR.0000.V039.*",
+    "DL3HEV22.KOR.0000.V040.*",
     "DN8.KOR.0000.V035.*",
     "DN8.KOR.0000.V037.*",
     "DN8.KOR.0000.V038.*",
     "DN8.KOR.0000.V039.*",
+    "DN8.KOR.0000.V040.*",
     "DN822.KOR.0000.V035.*",
     "DN822.KOR.0000.V037.*",
     "DN822.KOR.0000.V039.*",
     "DN822HEV.KOR.0000.V039.*",
     "DN823.KOR.0000.V039.*",
+    "DN823.KOR.0000.V040.*",
     "DN823HEV.KOR.0000.V039.*",
+    "DN823HEV.KOR.0000.V040.*",
     "DN8HEV.KOR.0000.V039.*",
     "GL3.KOR.0000.V039.*",
     "GL3.KOR.0000.V040.*",
@@ -2694,6 +2876,7 @@
     "IGPE.KOR.0000.V037.*",
     "IGPE.KOR.0000.V038.*",
     "IGPE.KOR.0000.V039.*",
+    "IGPE.KOR.0000.V040.*",
     "IGPE21.KOR.0000.V037.*",
     "IGPE21.KOR.0000.V039.*",
     "IGPE21HEV.KOR.0000.V037.*",
@@ -2701,12 +2884,14 @@
     "IGPE21HEV.KOR.0000.V040.*",
     "IGPEHEV.KOR.0000.V035.*",
     "IGPEHEV.KOR.0000.V039.*",
+    "IGPEHEV.KOR.0000.V040.*",
     "IKFL.KOR.0000.V039.*",
     "IKFL.KOR.0000.V040.*",
     "IKPE2.KOR.0000.V040.*",
     "JAPE2.KOR.0000.V039.*",
     "JAPE2.KOR.0000.V040.*",
     "JSN.KOR.0000.V039.*",
+    "JSN.KOR.0000.V040.*",
     "KA4.KOR.0000.V039.*",
     "KA4.KOR.0000.V040.*",
     "KA422.KOR.0000.V039.*",
@@ -2726,6 +2911,7 @@
     "MQ422.KOR.0000.V038.*",
     "MQ422.KOR.0000.V039.*",
     "MQ422HEV.KOR.0000.V039.*",
+    "MQ422HEV.KOR.0000.V040.*",
     "MQ4HEV.KOR.0000.V035.*",
     "MQ4HEV.KOR.0000.V036.*",
     "MQ4HEV.KOR.0000.V037.*",
@@ -2746,14 +2932,17 @@
     "NQ5HEV.KOR.0000.V040.*",
     "NX4.KOR.0000.V036.*",
     "NX4.KOR.0000.V039.*",
+    "NX4.KOR.0000.V040.*",
     "NX4HEV.KOR.0000.V036.*",
     "NX4HEV.KOR.0000.V039.*",
     "NX4HEV.KOR.0000.V040.*",
     "OSEV.KOR.0000.V039.*",
     "OSHEV.KOR.0000.V039.*",
     "OSPE.KOR.0000.V039.*",
+    "OSPE.KOR.0000.V040.*",
     "PUEV22.KOR.0000.V039.*",
     "QX23.KOR.0000.V039.*",
+    "QX23.KOR.0000.V040.*",
     "SG225HEV.KOR.0000.V039.*",
     "SG2EV.KOR.0000.V039.*",
     "SG2EV.KOR.0000.V040.*",
@@ -2764,6 +2953,7 @@
     "SK3EV21.KOR.0000.V039.*",
     "SP2.KOR.0000.V034.*",
     "SP2.KOR.0000.V039.*",
+    "SP2.KOR.0000.V040.*",
     "SP221.KOR.0000.V035.*",
     "SP221.KOR.0000.V039.*",
     "SP222.KOR.0000.V038.*",
@@ -2774,6 +2964,7 @@
     "TAM22.KOR.0000.V039.*",
     "TAM24.KOR.0000.V039.*",
     "TAMEV.KOR.0000.V039.*",
+    "TAMEV.KOR.0000.V040.*",
     "TAMPE.KOR.0000.V039.*",
     "TAMPE.KOR.0000.V040.*",
     "TMFL.KOR.0000.V039.*",
@@ -2818,13 +3009,17 @@
     "CKPE.KOR.0000.V035.*",
     "CKPE.KOR.0000.V039.*",
     "CKPE22.KOR.0000.V039.*",
+    "CKPE22.KOR.0000.V040.*",
     "CN7.KOR.0000.V038.*",
     "CN7.KOR.0000.V039.*",
+    "CN7.KOR.0000.V040.*",
     "CN7HEV.KOR.0000.V036.*",
     "CN7HEV.KOR.0000.V037.*",
     "CN7HEV.KOR.0000.V039.*",
     "CN7HEV22.KOR.0000.V039.*",
+    "CN7HEV22.KOR.0000.V040.*",
     "CN7HEVPE.KOR.0000.V039.*",
+    "CN7HEVPE.KOR.0000.V040.*",
     "CN7N.KOR.0000.V039.*",
     "CN7NPE.KOR.0000.V039.*",
     "CN7NPE.KOR.0000.V040.*",
@@ -2850,19 +3045,24 @@
     "DL3.KOR.0000.V040.*",
     "DL322.KOR.0000.V038.*",
     "DL322.KOR.0000.V039.*",
+    "DL322.KOR.0000.V040.*",
     "DL3HEV.KOR.0000.V036.*",
     "DL3HEV.KOR.0000.V039.*",
     "DL3HEV.KOR.0000.V040.*",
     "DL3HEV22.KOR.0000.V039.*",
+    "DL3HEV22.KOR.0000.V040.*",
     "DN8.KOR.0000.V037.*",
     "DN8.KOR.0000.V038.*",
     "DN8.KOR.0000.V039.*",
+    "DN8.KOR.0000.V040.*",
     "DN822.KOR.0000.V035.*",
     "DN822.KOR.0000.V037.*",
     "DN822.KOR.0000.V039.*",
     "DN822HEV.KOR.0000.V039.*",
     "DN823.KOR.0000.V039.*",
+    "DN823.KOR.0000.V040.*",
     "DN823HEV.KOR.0000.V039.*",
+    "DN823HEV.KOR.0000.V040.*",
     "DN8HEV.KOR.0000.V039.*",
     "GL3.KOR.0000.V039.*",
     "GL3.KOR.0000.V040.*",
@@ -2878,6 +3078,7 @@
     "IGPE.KOR.0000.V037.*",
     "IGPE.KOR.0000.V038.*",
     "IGPE.KOR.0000.V039.*",
+    "IGPE.KOR.0000.V040.*",
     "IGPE21.KOR.0000.V037.*",
     "IGPE21.KOR.0000.V039.*",
     "IGPE21HEV.KOR.0000.V037.*",
@@ -2885,12 +3086,14 @@
     "IGPE21HEV.KOR.0000.V040.*",
     "IGPEHEV.KOR.0000.V035.*",
     "IGPEHEV.KOR.0000.V039.*",
+    "IGPEHEV.KOR.0000.V040.*",
     "IKFL.KOR.0000.V039.*",
     "IKFL.KOR.0000.V040.*",
     "IKPE2.KOR.0000.V040.*",
     "JAPE2.KOR.0000.V039.*",
     "JAPE2.KOR.0000.V040.*",
     "JSN.KOR.0000.V039.*",
+    "JSN.KOR.0000.V040.*",
     "KA4.KOR.0000.V039.*",
     "KA4.KOR.0000.V040.*",
     "KA422.KOR.0000.V039.*",
@@ -2910,6 +3113,7 @@
     "MQ422.KOR.0000.V038.*",
     "MQ422.KOR.0000.V039.*",
     "MQ422HEV.KOR.0000.V039.*",
+    "MQ422HEV.KOR.0000.V040.*",
     "MQ4HEV.KOR.0000.V035.*",
     "MQ4HEV.KOR.0000.V036.*",
     "MQ4HEV.KOR.0000.V037.*",
@@ -2929,14 +3133,17 @@
     "NQ5HEV.KOR.0000.V040.*",
     "NX4.KOR.0000.V036.*",
     "NX4.KOR.0000.V039.*",
+    "NX4.KOR.0000.V040.*",
     "NX4HEV.KOR.0000.V036.*",
     "NX4HEV.KOR.0000.V039.*",
     "NX4HEV.KOR.0000.V040.*",
     "OSEV.KOR.0000.V039.*",
     "OSHEV.KOR.0000.V039.*",
     "OSPE.KOR.0000.V039.*",
+    "OSPE.KOR.0000.V040.*",
     "PUEV22.KOR.0000.V039.*",
     "QX23.KOR.0000.V039.*",
+    "QX23.KOR.0000.V040.*",
     "SG225HEV.KOR.0000.V039.*",
     "SG2EV.KOR.0000.V039.*",
     "SG2EV.KOR.0000.V040.*",
@@ -2947,6 +3154,7 @@
     "SK3EV21.KOR.0000.V039.*",
     "SP2.KOR.0000.V034.*",
     "SP2.KOR.0000.V039.*",
+    "SP2.KOR.0000.V040.*",
     "SP221.KOR.0000.V035.*",
     "SP221.KOR.0000.V039.*",
     "SP222.KOR.0000.V038.*",
@@ -2957,6 +3165,7 @@
     "TAM22.KOR.0000.V039.*",
     "TAM24.KOR.0000.V039.*",
     "TAMEV.KOR.0000.V039.*",
+    "TAMEV.KOR.0000.V040.*",
     "TMFL.KOR.0000.V039.*",
     "TMFL.KOR.0000.V040.*",
     "TMHEV.KOR.0000.V037.*",
@@ -2994,10 +3203,13 @@
     "CEEV.KOR.0000.V040.*",
     "CKPE.KOR.0000.V039.*",
     "CKPE22.KOR.0000.V039.*",
+    "CKPE22.KOR.0000.V040.*",
     "CN7.KOR.0000.V039.*",
+    "CN7.KOR.0000.V040.*",
     "CN7HEV.KOR.0000.V036.*",
     "CN7HEV.KOR.0000.V039.*",
     "CN7HEV22.KOR.0000.V039.*",
+    "CN7HEV22.KOR.0000.V040.*",
     "CN7HEVPE.KOR.0000.V039.*",
     "CN7N.KOR.0000.V039.*",
     "CN7NPE.KOR.0000.V039.*",
@@ -3019,17 +3231,22 @@
     "DL3.KOR.0000.V040.*",
     "DL322.KOR.0000.V038.*",
     "DL322.KOR.0000.V039.*",
+    "DL322.KOR.0000.V040.*",
     "DL3HEV.KOR.0000.V039.*",
     "DL3HEV.KOR.0000.V040.*",
     "DL3HEV22.KOR.0000.V039.*",
+    "DL3HEV22.KOR.0000.V040.*",
     "DN8.KOR.0000.V037.*",
     "DN8.KOR.0000.V038.*",
     "DN8.KOR.0000.V039.*",
+    "DN8.KOR.0000.V040.*",
     "DN822.KOR.0000.V037.*",
     "DN822.KOR.0000.V039.*",
     "DN822HEV.KOR.0000.V039.*",
     "DN823.KOR.0000.V039.*",
+    "DN823.KOR.0000.V040.*",
     "DN823HEV.KOR.0000.V039.*",
+    "DN823HEV.KOR.0000.V040.*",
     "DN8HEV.KOR.0000.V039.*",
     "GL3.KOR.0000.V039.*",
     "GL3.KOR.0000.V040.*",
@@ -3043,11 +3260,13 @@
     "HREV24.KOR.0000.V039.*",
     "IGPE.KOR.0000.V038.*",
     "IGPE.KOR.0000.V039.*",
+    "IGPE.KOR.0000.V040.*",
     "IGPE21.KOR.0000.V039.*",
     "IGPE21HEV.KOR.0000.V037.*",
     "IGPE21HEV.KOR.0000.V039.*",
     "IGPE21HEV.KOR.0000.V040.*",
     "IGPEHEV.KOR.0000.V039.*",
+    "IGPEHEV.KOR.0000.V040.*",
     "IKFL.KOR.0000.V039.*",
     "IKFL.KOR.0000.V040.*",
     "IKPE2.KOR.0000.V040.*",
@@ -3066,6 +3285,7 @@
     "MQ4.KOR.0000.V039.*",
     "MQ422.KOR.0000.V039.*",
     "MQ422HEV.KOR.0000.V039.*",
+    "MQ422HEV.KOR.0000.V040.*",
     "MQ4HEV.KOR.0000.V035.*",
     "MQ4HEV.KOR.0000.V036.*",
     "MQ4HEV.KOR.0000.V037.*",
@@ -3082,25 +3302,30 @@
     "NQ5HEV.KOR.0000.V040.*",
     "NX4.KOR.0000.V036.*",
     "NX4.KOR.0000.V039.*",
+    "NX4.KOR.0000.V040.*",
     "NX4HEV.KOR.0000.V039.*",
     "NX4HEV.KOR.0000.V040.*",
     "OSEV.KOR.0000.V039.*",
     "OSHEV.KOR.0000.V039.*",
     "OSPE.KOR.0000.V039.*",
+    "OSPE.KOR.0000.V040.*",
     "PUEV22.KOR.0000.V039.*",
     "QX23.KOR.0000.V039.*",
+    "QX23.KOR.0000.V040.*",
     "SG225HEV.KOR.0000.V039.*",
     "SG2EV.KOR.0000.V039.*",
     "SG2EV.KOR.0000.V040.*",
     "SG2HEV.KOR.0000.V039.*",
     "SK3.KOR.0000.V039.*",
     "SP2.KOR.0000.V039.*",
+    "SP2.KOR.0000.V040.*",
     "SP222.KOR.0000.V039.*",
     "SP2PE.KOR.0000.V039.*",
     "TAM22.KOR.0000.V038.*",
     "TAM22.KOR.0000.V039.*",
     "TAM24.KOR.0000.V039.*",
     "TAMEV.KOR.0000.V039.*",
+    "TAMEV.KOR.0000.V040.*",
     "TMFL.KOR.0000.V039.*",
     "TMFL.KOR.0000.V040.*",
     "TMHEV.KOR.0000.V037.*",
@@ -3332,8 +3557,8 @@
   },
   "products": []
  },
- "published": "2026-12-15",
- "seq": 2026121504,
+ "published": "2026-12-17",
+ "seq": 2026121701,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
