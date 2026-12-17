@@ -1,7 +1,7 @@
-3jPZnxT89p3UAIr2UovbLMeuBquemyzbLX2e8NBpjAVqrlomD/3SYoIIX6wFe8EogxAeu8Bqf4vSbE0du8X8bqywvIp5OXLJsHt1VF1bhlvv5JkS99ELrqGhEbcRVwMjnvt/OktIuPmjH7eZozHk9UIVIXqGiKPhMGgNR3dOb77mYiBhPvPYP1PDee4/4fDBGhndcR3nMu2aGTZm4NLYBcpZcdYl/KJAKRwSW7ddN14CWFsMXhmu7RpYchYpYP84HEZ0as9oKmpIGVoxfQkc0JcXgnQkL8f/WD7HKJgLq6PKfCuXi1RyiqSRpUkO57A/DIYKX7FbUq25hV5YkZO8u7annYaYTAOyFyuTN7i2FruW4LRG2a5RtTnJIGe2DzLtPtsnqYFd3bciNhDl/4bZz9zc6kaSMT4zrAFPuVEA3cmUeh/OQZOKL/l8sn35wx4AqEGsCzqx5hTJ+hHvvGxwr800aE2w/o7cWua50/BnM8OOf3VQTn//zDaq3GheahJs
+K6eT1WmcXefYfP1MdY/zRQAp+429HDLtRYVdx4t2AFXP/srvzrDT7jxgDzqiYdnX+Rj1SSu9zmJ/qAn0ZmM8xTLPHcyart5iD+zYapVNe+4NBJMBDKXjO4Rehe1L7BY5UoKk3QBhoJDqRhtq+Ee2UyjJQDSzXXUSPia5QgOScIaxfXFqZUrh6jDSTvzx0DTrVLgTE9QaHD4RO0CTht16ONDuJxE04ZjQna23mqljLeb9dY64MLQCivxGDblD8RGY+KZTa2e6FQTua7yLCoe6LmNRYrcO4HE3TE34KNHv/8tUwPKuJMcignezsqiVnA0slicOH95SlTeGBSnWz3JlNsOoWlh83nVnZnjCu8mZKVS3GEkG0IzFhlj/oi1/5sYBaVh8w2UfAZ9huhG46tB41EGlpI8e4Xz1uPPnIr2xjSgjaDjUvbiVOx9dLYcqfVpKOrnWipqvBpJbQS8NWcwriBM0Yo5n36fWYAJApYrcXZssso510Gcyxy6t5hfS6+zm
 {
- "built": "2026-12-17T00:33:47Z",
- "list_seq": 2026121702,
+ "built": "2026-12-17T03:38:21Z",
+ "list_seq": 2026121703,
  "releases": [
   {
    "packages": {
@@ -31,6 +31,6 @@
    "summary": "- **커스텀 워머창 간소화 · 타 차종 핸들 열선 지원**: 확인된 차종은 열선·통풍·후석·핸들 열선 버튼이 바로 열리고, 설정에서 내 차에 없는 버튼만 숨길 수 있습니다.\n- **네이버지도 HUD · 계기판 길안내 개선**: 안드로이드 오토와 카플레이에서 분기·회전·차선 안내와 고속도로 분기 그림이 끊기지 않고 안정적으로 표시됩니다.\n- **액티브 앰비언트 순정 과속 안내 연동 개선**: 순정 과속 안내가 동작할 때 앰비언트와 자연스럽게 전환됩니다.\n- **업데이트 호환성 보강**: 다른 패키지와 함께 설치된 차량에서도 Wi-Fi Driver가 매끄럽게 업데이트됩니다.\n- **업데이트 노트 화면 정리**: 맨 위에 주요 새 기능 요약이 보이고, 중복된 패키지 제목을 정리했습니다.\n- **안정화 수정 반영**: 메뉴 열기 종료 문제(3.8.1)와 일부 차량 무선 안드로이드 오토 연결 문제(0.7.0)를 함께 고쳤습니다.\n"
   }
  ],
- "rev": 87,
+ "rev": 88,
  "v": 1
 }
