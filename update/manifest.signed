@@ -1,4 +1,4 @@
-2EJGBmeNFl7JB1C+lNWh2VnP3+SgGsybZOM308vuljts/y06oAJK9LsRWY9d5ZzAjVjRHJX3qU/T55axzath9jaj4KZWy7FuRODTjBdL5uAOX1t/8Xy/q4/HMyXlu9RvZHab1LLMOwqzc7MAqTNVi5kIo7bL+wGJuGJd4X8tN0URkxOksvlyaqk5YhCoHu/tL08klJJlRqLuuPiOiSvKNTJFDQHoQRyPVO7gREEasNBjbTK6c3GdleayegZRdoNRceinN9eFarYYy2F9AxO016EIUqySmQlrJHGD2PXe4natmTzSJ+Lrdf5E/xsoc7Pu0ZDDu0HV+mfuWFqV3g0PKBF8svpO7gUSXhawXr9R6Wly7Ptcg3UpyCEO9MTf3rASrJAvjnT1FQD1qO5ak3JUg2o7vFCc4xGiJpoLdtkPMuxJN8MqAW6ZfsbAhk8AkRP/XvaNg84HLFFWhKslp1aoTNtgyTvCmbS/QAd+4FtSmUUlTddGgZGHtjJWT5AvKNDR
+Uz3Mlex9aWzrZIr4oybLXVJDTdA2vlQo8Zm1BYz4RSrJLvwfa7Z3RjIwREctR444baSX0ybyWUHb/Ofj4sqZHLTUFfSThBgclbzMwNcHD+7tCpjfMflfHTwJplhvdCXuoMlD6r2HhBlEceNUyIxlNZrxVmyc7PM4VyHVxljQ/NUh5QUBwH09AENwl0Xbqp7T+/U/PgqeZVC30EIiLv16sOxwvdX9gH2Em4LSHBlKNL/zAsUeluQmR8kLKt2PwROPON7bF8lnI3WGN6Pk6gzi2B9fOhVAEwXIcdjVKLP4/m9ArO+k9de4/u8muGg43YzK5/w5WoRGhUVrU5QRjCHw9kBgGtBn86Uub2TYqFpN9bSn+SlVp+aAovW3zz35RRhDnJzPEyzfCgNA1PMXzULYss7TAE1OC8sALxa8sK21X70WXXYRs0nrKSLC+O8DeemMaxkuTf2ublCsFFKeQ6n4sNOfKbO5MiHm8gm7W9RsVPYQMqBrRS4VYzLmGOD8Fohp
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -2168,7 +2168,73 @@
   }
  },
  "flags": {
+  "ap_bootbt": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "ap_btback": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "ap_btback_cp": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "ap_btn_cp": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "ap_btn_endold": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "ap_btn_spp": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
   "ap_soport_rs": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_aafac": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_aape14": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_cpd0": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_dist2": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_f2ka": {
    "default": false,
    "include_hashes": [
     "0396b46ea6da01381beb6905f3918d1f"
@@ -2179,13 +2245,115 @@
     "1436e71846db15020c67d03c6532282e"
    ]
   },
+  "hud_judge": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_kpdist": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
   "hud_nport": {
    "default": false,
    "include_hashes": [
     "0396b46ea6da01381beb6905f3918d1f"
    ]
   },
+  "hud_rarea": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_reclr": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_relhud": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_short": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_side": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_slanes": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_slot3": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_slrec": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_stockoff": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_toggle": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_v040facts": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "map_btpp": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "navi_pri": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
   "split_nport": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "split_rebuild": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "split_update": {
    "default": false,
    "include_hashes": [
     "0396b46ea6da01381beb6905f3918d1f"
@@ -3680,7 +3848,7 @@
   "products": []
  },
  "published": "2026-12-19",
- "seq": 2026121901,
+ "seq": 2026121902,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",

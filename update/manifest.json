@@ -2167,7 +2167,73 @@
   }
  },
  "flags": {
+  "ap_bootbt": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "ap_btback": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "ap_btback_cp": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "ap_btn_cp": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "ap_btn_endold": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "ap_btn_spp": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
   "ap_soport_rs": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_aafac": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_aape14": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_cpd0": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_dist2": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_f2ka": {
    "default": false,
    "include_hashes": [
     "0396b46ea6da01381beb6905f3918d1f"
@@ -2178,13 +2244,115 @@
     "1436e71846db15020c67d03c6532282e"
    ]
   },
+  "hud_judge": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_kpdist": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
   "hud_nport": {
    "default": false,
    "include_hashes": [
     "0396b46ea6da01381beb6905f3918d1f"
    ]
   },
+  "hud_rarea": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_reclr": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_relhud": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_short": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_side": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_slanes": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_slot3": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_slrec": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_stockoff": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_toggle": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "hud_v040facts": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "map_btpp": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "navi_pri": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
   "split_nport": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "split_rebuild": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
+  "split_update": {
    "default": false,
    "include_hashes": [
     "0396b46ea6da01381beb6905f3918d1f"
@@ -3679,7 +3847,7 @@
   "products": []
  },
  "published": "2026-12-19",
- "seq": 2026121901,
+ "seq": 2026121902,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
