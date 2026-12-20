@@ -3944,7 +3944,7 @@
    "livepatch": true,
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
-   "pct": 50,
+   "pct": 100,
    "sha256": "c3d67a065398013d4f2c512f0dcbb710e2295a222e22f8b126fa0c3ff466c3b5",
    "size": 727894,
    "version": "1.4.1"
@@ -4120,7 +4120,7 @@
    "livepatch": true,
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
-   "pct": 50,
+   "pct": 100,
    "sha256": "c39456e2bfeb661e4f6a7a251ce3163b72711b9606853722c19b5d699164d222",
    "size": 23878421,
    "version": "0.8.1"
@@ -4131,7 +4131,7 @@
     "0396b46ea6da01381beb6905f3918d1f"
    ],
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1,!jmk-autoplay@<=0.6.13,!korea.projection,!wireless.projection,!wireless.projection.legacy,!enhanced.projection,!projection.carplay-aa,!projection.wifi-recovery,!usbwifi.hotspot,!niro.carplay.hotspot,!aa.usbwifi",
-   "file": "update/files/jmk-wifi-2.3.1.zip",
+   "file": "update/files/jmk-wifi-2.3.2.zip",
    "groups": [
     "AEPEHEV.KOR.0000.V039.*",
     "AEPEPHEV.KOR.0000.V039.*",
@@ -4299,10 +4299,10 @@
    "livepatch": true,
    "min_nemesis": "1.17.1",
    "name": "Wi-Fi Driver",
-   "pct": 20,
-   "sha256": "8977e93b92b834018f381c03739075ce358978e9233233c61aca4f608a598017",
-   "size": 3619299,
-   "version": "2.3.1"
+   "pct": 100,
+   "sha256": "2741b5d596d5fd6d523a94037943ceb3f607f3eafbcdfd322d6c31bd0eb61492",
+   "size": 3619306,
+   "version": "2.3.2"
   }
  },
  "lp5_hidden_packages": {
@@ -4484,7 +4484,7 @@
    ],
    "livepatch": true,
    "min_nemesis": "1.17.2",
-   "pct": 50,
+   "pct": 100,
    "sha256": "843d36c35399746f0d3deb90b9ba088015193862547dd17464663b6a9d2f5efc",
    "size": 2791042,
    "version": "1.1.0"
@@ -4522,13 +4522,13 @@
    "version": "0.2.6"
   },
   "jmk-map-menu": {
-   "built": "2026-12-14",
-   "file": "update/files/jmk-map-menu-3.8.1.zip",
+   "built": "2026-12-19",
+   "file": "update/files/jmk-map-menu-3.9.1.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
-   "sha256": "b575f86f1e4436266336d8abd268c86f6c869d9539779989a1f25328bf93fef7",
-   "size": 804445,
-   "version": "3.8.1"
+   "sha256": "417b320fdfcdad40a13093f13c555055989cca35dde35927b8597bd349cd5b88",
+   "size": 834397,
+   "version": "3.9.1"
   },
   "jmk-wifi": {
    "built": "2026-11-28",
@@ -4558,7 +4558,7 @@
   "products": []
  },
  "published": "2026-12-20",
- "seq": 2026122008,
+ "seq": 2026122009,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
@@ -4566,22 +4566,6 @@
   "b92b63bb2814d318c586cc61843a16eb",
   "e056eb4bbd99e4f8086093215d3e963f"
  ],
- "staged_packages": {
-  "jmk-map-menu": {
-   "built": "2026-12-19",
-   "codes": [
-    "0396b46ea6da01381beb6905f3918d1f"
-   ],
-   "file": "update/files/jmk-map-menu-3.9.1.zip",
-   "icon": "🚙",
-   "name": "JMK 런처 메뉴",
-   "pct": 50,
-   "required": false,
-   "sha256": "417b320fdfcdad40a13093f13c555055989cca35dde35927b8597bd349cd5b88",
-   "size": 834397,
-   "version": "3.9.1"
-  }
- },
  "supporter_grant_hashes": {
   "*": [
    "hud",
