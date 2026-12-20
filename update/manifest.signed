@@ -1,4 +1,4 @@
-g1M6Cm6TyGbiHV8sRSo1wtpyCJ3FPk973uM1LJZoZe6C01TMoH6sHRlOwe9WD+9pJeB498UXqe67NLNQynmZFdzBmowIJ6lWoyfkXNZIQncZ90buF1yiWhmtFk1osk/UPsXx7UWIQwp6OYYqNIbSl825BhNfEpY0RE4QFikEadszl0q2AtlBDmfwOyFyjE4VJzT1sPrsZSntptCCq5Jy/Wh+AXeWtrqGWrwKNGkRGxnesgycKsqkBO+RIVi/t5ndbc+pVxVpB1ihY289ZVVnjMZv34OYRy6qOGu7plpB96W66tjYKMRV3tXzntdja/3R1WSFaUKx4QpvZXF6KQmebc9jUybz9wSiA76NZBsJBrewNUb9CFJAsBitunYLVSjAzLH3gVHUP/L6SgSDu1tw15QlqZy/rv8b2AK1jEyrtnye0bfRe669l4mAv0/IPJOZtHPXo5WgKy4PCI7JzwCHwEES73JsRt8Aa2Yhu5bY07C4um4r05HzZ0n2uf4dmEnD
+zZFGauRgQ8EWPHvgSwT4KPolU4vdCxergSrtOT98YCDUEa2oMY/HkL58T6cVY5kNDp0+Spw5e0hmCAABX4O3utuTOuUtVpSm+3pZ5ALzpTAfHcTWRNbqcIAQ9lDRUo0C9MaB5n+DxVrnGyf27pnUAjaIK3i7tPgc89sZokyJCW9oxFErvDVdz9ssO8aLPd5zO7YMWiSHTpX9stJ/e3B60Nkk+uqHPNpdA67o443Nd/ophRAwV5wUzbS5seyE+x1+hvpxvnx39beKcuEqW8RISGKezjkLqMiVAoVoe7wpJYhFpzfztahpqm5E3pSC0cTymMCcK0HON7FA/TTwgf2+GZrBpoI0ZPsbf/vE8iqrFHv6C0DghX7Zt3nocQr3ISaHX3aYNkmBsMEFEVAnEO8RfvmVI9MebtfjTi4EdunMFQsKqIcy6H5NZprZZvaAjIr2vXIc0cAnqoLUNelqzFUXQR43tm+L8ZqaUpIDji7ZBLrYBlJKdTp6TeXzHNAuLgZ8
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -4115,12 +4115,12 @@ g1M6Cm6TyGbiHV8sRSo1wtpyCJ3FPk973uM1LJZoZe6C01TMoH6sHRlOwe9WD+9pJeB498UXqe67NLNQ
    "version": "0.8.1"
   },
   "jmk-wifi": {
-   "built": "2026-12-19",
+   "built": "2026-12-20",
    "codes": [
     "0396b46ea6da01381beb6905f3918d1f"
    ],
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1,!jmk-autoplay@<=0.6.13,!korea.projection,!wireless.projection,!wireless.projection.legacy,!enhanced.projection,!projection.carplay-aa,!projection.wifi-recovery,!usbwifi.hotspot,!niro.carplay.hotspot,!aa.usbwifi",
-   "file": "update/files/jmk-wifi-2.3.0.zip",
+   "file": "update/files/jmk-wifi-2.3.1.zip",
    "groups": [
     "AEPEHEV.KOR.0000.V039.*",
     "AEPEPHEV.KOR.0000.V039.*",
@@ -4289,9 +4289,9 @@ g1M6Cm6TyGbiHV8sRSo1wtpyCJ3FPk973uM1LJZoZe6C01TMoH6sHRlOwe9WD+9pJeB498UXqe67NLNQ
    "min_nemesis": "1.17.1",
    "name": "Wi-Fi Driver",
    "pct": 20,
-   "sha256": "3f50b04a0b99307536c38fdca2b96cca6c928747798704be8884182fb8c4aeef",
-   "size": 3619260,
-   "version": "2.3.0"
+   "sha256": "8977e93b92b834018f381c03739075ce358978e9233233c61aca4f608a598017",
+   "size": 3619299,
+   "version": "2.3.1"
   }
  },
  "lp5_hidden_packages": {
@@ -4547,7 +4547,7 @@ g1M6Cm6TyGbiHV8sRSo1wtpyCJ3FPk973uM1LJZoZe6C01TMoH6sHRlOwe9WD+9pJeB498UXqe67NLNQ
   "products": []
  },
  "published": "2026-12-20",
- "seq": 2026122004,
+ "seq": 2026122005,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",

@@ -1,7 +1,7 @@
-VAX+NmB09zFnmcMVhoI1CPBzNXlV9DXqzeRHqX6yjgUzdWJ1ouA/ma09h7iQXUUSZ1i1FBUWzXFI10auiFXJdMKjpcXRFjCtL4juh1CT+Lu/+7N2I1Sj6P9jeQPZcBtR6UCGmp+ni6RCFYxzqIlUu48Fy2zo+gIb5Z5TP2h86Nn1t4OY7zP6u0NGCZ2CqcshVmTomO0+D+8NP6mmZQ0U+OtYjgXNAHOJlHZaatFdSMNuLHn1TJL/c5P5WBUvbJImjHEklnH7UbQ4h3CQG5rFahydCOy2wGjGC6aFiAO673po5exDFY4hBT+NoP7wI1yirzoRFtZC0Mbt+3Cx8r9yURKc00Rg/5P19PVpy4bH5BSt2jc42042PwRjdjZ8mYSX9wd8+B+F72EuqVNlzqr1c/CQuLgUixFjk3/hvU62WeUYKRUpSlb2m9GLcBzz8fJ4uqFcVkCOj0k9PIBPRl0HJUpfqwoAHOoDSx/U9/g5plEGFz22uj54IPDS9k9gRrV+
+cc4dUlhlWPX2M+eeM6WqOO3okMu00NjRuc8xgTEl6M2zp53RIlpeq3Tx4Td7jJtFv6Z4QOIw6nCk8GJGmS+0/Jt6V1dpvP2F0k1P6NenSYhreBjdVDNgMLWLt/XeRTbCksovSLzYSsJMceLOfAn7saVraC2WYK9cYbWfRjwytXX7T6HsK2gMtFhe5PtGqizkqzj+eUqIAJnEIyVoUhP9W0OS2rGmTD1D2Xx5RQDi1NA5sp1L3mdar9J8NqUxB18ABYbbV4CQT2pxfZgPY00fbnwJcgPKdzwtd1yFrGFZHtM1YwDN3rLnksTRiWvXD9l9Kv19umNXDTQRPIm9Jl+lTzWcwICKEa2B316v9Sn57bP6lPKIv6+1BNO7ZPZi3b05pbrs2BZyu0G65fyClmN+MUpcBnzQf2H1QCzxmnHe72Z2ArhLkTpHYQVDp2PyRKwHlDlNfK8MaWmVCM/gmJrVtoz+oJFtqXVyVAshdvCIeeSJJNez4e9j6jpp1km6mw8z
 {
- "built": "2026-12-20T04:17:39Z",
- "list_seq": 2026122004,
+ "built": "2026-12-20T05:10:46Z",
+ "list_seq": 2026122005,
  "releases": [
   {
    "packages": {
@@ -18,8 +18,8 @@ VAX+NmB09zFnmcMVhoI1CPBzNXlV9DXqzeRHqX6yjgUzdWJ1ouA/ma09h7iQXUUSZ1i1FBUWzXFI10au
      "version": "3.9.1"
     },
     "jmk-wifi": {
-     "md": "# Wi-Fi Driver 2.3.0\n- V040 지원 차종을 추가했습니다.\n",
-     "version": "2.3.0"
+     "md": "# Wi-Fi Driver 2.3.1\n- V040 지원 차종을 추가했습니다.\n",
+     "version": "2.3.1"
     }
    },
    "published": "2026-12-20",
@@ -54,6 +54,6 @@ VAX+NmB09zFnmcMVhoI1CPBzNXlV9DXqzeRHqX6yjgUzdWJ1ouA/ma09h7iQXUUSZ1i1FBUWzXFI10au
    "summary": "- **커스텀 워머창 간소화 · 타 차종 핸들 열선 지원**: 확인된 차종은 열선·통풍·후석·핸들 열선 버튼이 바로 열리고, 설정에서 내 차에 없는 버튼만 숨길 수 있습니다.\n- **네이버지도 HUD · 계기판 길안내 개선**: 안드로이드 오토와 카플레이에서 분기·회전·차선 안내와 고속도로 분기 그림이 끊기지 않고 안정적으로 표시됩니다.\n- **액티브 앰비언트 순정 과속 안내 연동 개선**: 순정 과속 안내가 동작할 때 앰비언트와 자연스럽게 전환됩니다.\n- **업데이트 호환성 보강**: 다른 패키지와 함께 설치된 차량에서도 Wi-Fi Driver가 매끄럽게 업데이트됩니다.\n- **업데이트 노트 화면 정리**: 맨 위에 주요 새 기능 요약이 보이고, 중복된 패키지 제목을 정리했습니다.\n- **안정화 수정 반영**: 메뉴 열기 종료 문제(3.8.1)와 일부 차량 무선 안드로이드 오토 연결 문제(0.7.0)를 함께 고쳤습니다.\n"
   }
  ],
- "rev": 96,
+ "rev": 97,
  "v": 1
 }

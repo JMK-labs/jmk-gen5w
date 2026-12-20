@@ -4114,12 +4114,12 @@
    "version": "0.8.1"
   },
   "jmk-wifi": {
-   "built": "2026-12-19",
+   "built": "2026-12-20",
    "codes": [
     "0396b46ea6da01381beb6905f3918d1f"
    ],
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1,!jmk-autoplay@<=0.6.13,!korea.projection,!wireless.projection,!wireless.projection.legacy,!enhanced.projection,!projection.carplay-aa,!projection.wifi-recovery,!usbwifi.hotspot,!niro.carplay.hotspot,!aa.usbwifi",
-   "file": "update/files/jmk-wifi-2.3.0.zip",
+   "file": "update/files/jmk-wifi-2.3.1.zip",
    "groups": [
     "AEPEHEV.KOR.0000.V039.*",
     "AEPEPHEV.KOR.0000.V039.*",
@@ -4288,9 +4288,9 @@
    "min_nemesis": "1.17.1",
    "name": "Wi-Fi Driver",
    "pct": 20,
-   "sha256": "3f50b04a0b99307536c38fdca2b96cca6c928747798704be8884182fb8c4aeef",
-   "size": 3619260,
-   "version": "2.3.0"
+   "sha256": "8977e93b92b834018f381c03739075ce358978e9233233c61aca4f608a598017",
+   "size": 3619299,
+   "version": "2.3.1"
   }
  },
  "lp5_hidden_packages": {
@@ -4546,7 +4546,7 @@
   "products": []
  },
  "published": "2026-12-20",
- "seq": 2026122004,
+ "seq": 2026122005,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
