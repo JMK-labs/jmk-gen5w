@@ -1,4 +1,4 @@
-OuYxGNkSi3xCNSHqCJGKgGtdeawXap/N4RXqCCeeZUg+gw6Wq2pdY4vC44BlHHqM7PxFjvNaPhzJZ6ps+tAcvVRtiuUOd5dDDprUseRPfKB4bRn8cJBsAEh5wrVwMD9kPMc9mQS2lkNz0jFr9dY/JEy1HFzehdFgVATyRQZKX2lk0Nd1xJ1Y9kBT7KFcjr350mS0Dd826LYwSE9Bj7zmKU3hlcovt9bSOqfpvd9DqtU8i+lfZd1NLFmTKa4BYLpCdXYS0ZOIQFvsibyj2duSEmtXkbWM4lBqtpOIu4oQDqDlUeWzJ181vqXiZ7ennLqPs3F4tS2VlK8fjw8n11GfPLFOr+Ly3nb8AxC61F/JxDA3BHZIXAKizeJNDjP4vrCbRO/G9pjg6OlxTUscJvJ0R215blcMLZKSsPT7OMmreUjqU9r9kMjTHpK/eSgMICUhkiMOXTgLoa14t7MGv+HfwJGLpKl5M/FpJOUL+1EZXfu01N0xF+kow5KPC3/RSS17
+j54KCtZRd8r77G3OJ//NF46VADtV1uwq4+anY9YAgyiePDoUFueRINA5jNpWTsw+HDOuawz71yhj4saJ5uRGOamqffVl6dGCKdvACbCher0nVY1jF2tSw4LpNlAXnh6/ogjfkP7otvW6CHsa6Gy+PWa24LUoXdLoCAKZtixtk/xx24kMctZ0YowCr6ZfJhuJkr/G0zIPdyZgIw5sWzlQUBhtBiGKAL4qODcc4XrzClYTgsoM1UlzOMDbFH9m7WNsmUO63Aq8MLdgXJuFOkfTjhpDXly0be+PfF94TUPIl8vRTLpv4QTLvduFv+JHanJ3D/5jbq/s5bpUiA4XQ3IsrIPrVPVolOoQlVBsyFfC7qYAgHrarELtTL1scoByJ7m7D15wMGkZfmaAgCqoctOaFMbeACOKtpVVy77Mcjjl801NQdSVlcFc3cbGqvpU3WBQvUicXm0j/a8Ry2Ms3wLYJJcl2mYM7PtYEZDZ3KH/95RsufQclpl28zaHcTHlBFNi
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -2281,6 +2281,15 @@ OuYxGNkSi3xCNSHqCJGKgGtdeawXap/N4RXqCCeeZUg+gw6Wq2pdY4vC44BlHHqM7PxFjvNaPhzJZ6ps
     "0396b46ea6da01381beb6905f3918d1f"
    ]
   },
+  "hud_ring8": {
+   "default": true
+  },
+  "hud_ring8b": {
+   "default": true
+  },
+  "hud_ring8c": {
+   "default": true
+  },
   "hud_short": {
    "default": true,
    "include_hashes": [
@@ -2338,6 +2347,9 @@ OuYxGNkSi3xCNSHqCJGKgGtdeawXap/N4RXqCCeeZUg+gw6Wq2pdY4vC44BlHHqM7PxFjvNaPhzJZ6ps
     "0396b46ea6da01381beb6905f3918d1f"
    ]
   },
+  "map_park_any": {
+   "default": true
+  },
   "navi_pri": {
    "default": true,
    "include_hashes": [
@@ -2366,6 +2378,15 @@ OuYxGNkSi3xCNSHqCJGKgGtdeawXap/N4RXqCCeeZUg+gw6Wq2pdY4vC44BlHHqM7PxFjvNaPhzJZ6ps
    "default": true
   },
   "w2": {
+   "default": true
+  },
+  "w3": {
+   "default": true
+  },
+  "w4": {
+   "default": true
+  },
+  "w5": {
    "default": true
   }
  },
@@ -4484,7 +4505,7 @@ OuYxGNkSi3xCNSHqCJGKgGtdeawXap/N4RXqCCeeZUg+gw6Wq2pdY4vC44BlHHqM7PxFjvNaPhzJZ6ps
   "products": []
  },
  "published": "2026-12-20",
- "seq": 2026122001,
+ "seq": 2026122002,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
