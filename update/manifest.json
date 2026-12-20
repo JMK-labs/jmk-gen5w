@@ -3932,7 +3932,7 @@
    "livepatch": true,
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
-   "pct": 20,
+   "pct": 50,
    "sha256": "c3d67a065398013d4f2c512f0dcbb710e2295a222e22f8b126fa0c3ff466c3b5",
    "size": 727894,
    "version": "1.4.1"
@@ -4108,7 +4108,7 @@
    "livepatch": true,
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
-   "pct": 20,
+   "pct": 50,
    "sha256": "c39456e2bfeb661e4f6a7a251ce3163b72711b9606853722c19b5d699164d222",
    "size": 23878421,
    "version": "0.8.1"
@@ -4287,7 +4287,7 @@
    "livepatch": true,
    "min_nemesis": "1.17.1",
    "name": "Wi-Fi Driver",
-   "pct": 20,
+   "pct": 50,
    "sha256": "8977e93b92b834018f381c03739075ce358978e9233233c61aca4f608a598017",
    "size": 3619299,
    "version": "2.3.1"
@@ -4472,7 +4472,7 @@
    ],
    "livepatch": true,
    "min_nemesis": "1.17.2",
-   "pct": 20,
+   "pct": 50,
    "sha256": "843d36c35399746f0d3deb90b9ba088015193862547dd17464663b6a9d2f5efc",
    "size": 2791042,
    "version": "1.1.0"
@@ -4546,7 +4546,7 @@
   "products": []
  },
  "published": "2026-12-20",
- "seq": 2026122005,
+ "seq": 2026122006,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
@@ -4563,7 +4563,7 @@
    "file": "update/files/jmk-map-menu-3.9.1.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
-   "pct": 20,
+   "pct": 50,
    "required": false,
    "sha256": "417b320fdfcdad40a13093f13c555055989cca35dde35927b8597bd349cd5b88",
    "size": 834397,
