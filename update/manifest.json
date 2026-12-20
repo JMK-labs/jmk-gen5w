@@ -2221,6 +2221,9 @@
     "0396b46ea6da01381beb6905f3918d1f"
    ]
   },
+  "hud_bpopen": {
+   "default": true
+  },
   "hud_cpd0": {
    "default": true,
    "include_hashes": [
@@ -3741,7 +3744,7 @@
     "0396b46ea6da01381beb6905f3918d1f"
    ],
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa,!wireless.projection,!korea.projection,!hmgapi.wireless-carplay-aa,!wireless.cp.aa.neev.kor",
-   "file": "update/files/jmk-autoplay-1.4.1.zip",
+   "file": "update/files/jmk-autoplay-1.4.2.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -3945,17 +3948,17 @@
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "c3d67a065398013d4f2c512f0dcbb710e2295a222e22f8b126fa0c3ff466c3b5",
-   "size": 727894,
-   "version": "1.4.1"
+   "sha256": "86794c8bc1cb46220748507945a881ec29eff7a29945081c055e54f1b2168a37",
+   "size": 736974,
+   "version": "1.4.2"
   },
   "jmk-autoplay-hud": {
    "built": "2026-12-20",
    "codes": [
     "0396b46ea6da01381beb6905f3918d1f"
    ],
-   "depends": "jmk-autoplay@>=1.4.1,usb-handler@>=1.17.1,!jmk-map-menu@<=3.7.3,!danpung,!enhanced.projection,!wireless.carplay.aa",
-   "file": "update/files/jmk-autoplay-hud-0.8.1.zip",
+   "depends": "jmk-autoplay@>=1.4.2,usb-handler@>=1.17.1,!jmk-map-menu@<=3.7.3,!danpung,!enhanced.projection,!wireless.carplay.aa",
+   "file": "update/files/jmk-autoplay-hud-0.8.2.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -4121,9 +4124,9 @@
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
    "pct": 100,
-   "sha256": "c39456e2bfeb661e4f6a7a251ce3163b72711b9606853722c19b5d699164d222",
-   "size": 23878421,
-   "version": "0.8.1"
+   "sha256": "01fd98deb6ce8ccd4a3fb677f5f72aaf2fd6825b3b4b8b766a67b6928555caa2",
+   "size": 23896410,
+   "version": "0.8.2"
   },
   "jmk-wifi": {
    "built": "2026-12-20",
@@ -4557,8 +4560,8 @@
   },
   "products": []
  },
- "published": "2026-12-20",
- "seq": 2026122009,
+ "published": "2026-12-21",
+ "seq": 2026122101,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",

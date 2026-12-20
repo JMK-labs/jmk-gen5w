@@ -1,17 +1,17 @@
-eZROkRcZkmTbEgfoDVp3MWTaOhi2qBJn4t/IoubyXpiVM4T2YScg5Dz98fCNJvQh67bZDuZx8SDsOo+wrYog2i9a239jRiU/IZkk2pA9kLBE5LszRCEC8r6TFwpHdlHrA4hHfhvsFfUxeT+LaW4n/O3U6uZiromwp11l9AU8FYFQ5K3LKVACVxZATmRVX9wRdnwJmWLB10+heLOHGWW9dyLM8gAG2W6TfT/m0mHolrxMwQz8jxzNEfxAN6RegoZLYKiPKWlbw69k4zAcCJKAkj+l9BY+4pTCr/LL/liY2F/RB7c32mOa/qUrFsyitkIV9Jqig9H5s+LPbJRPpjALln9JJf7HVgjxM83dfWtZ5h8+/39jVoU5FiCcSINfS4zqbHHqIItW2Jljojj2I61AZQnk3888KvudvbUIvADZ/b7cgn+dy81IiDnJ+FGi3rYsIVdvILz+BT4QCBYi8bm0gWD2+Q8sTonjeJ9S+iQZyINLtwNxzfmFaGS9K4snizeI
+klRc9NKoNz4l5rBkJI0crnG3fTbN7EdXc3+aeNT0XNVLvKtnL235n7xpt4p5wvCMgl1vlSw7zjX/tcI14x53MBjJ7EYC/OsLl9zJnZxD1FQR5zO4VZnCxUWPqipPcZM5rIv9hct97DIWZ0yc+a4lxcna60luE8627g5zK13aWCaYbUYheDbOx5u8c2yQvc5th3babaQfLdoC/yycDjRCBb+3u0og6N3QH/eKXWHbjSs9T5dOsKt/9VwOvEglMoPqCd+eq35qcBmibJ2mkRs+XIFkD/1ATKil4nCmjyH+Fo4z7SblTI9IM7oD/rgATmB75XtbGL6Qa7rLPZAu4uRZkixKgZf77fYhXuwDjuduGovfL8STr5A1Oc5aSACOp0uJia5fLisLbHpa1h+YoCq6+m+HjOBO1Rd7mjXCrJm13/n0OTHwbtUJxPDdZppaGGWl7ay1posE7enLbVsSDaqGE84JLk0YhjjCLq/rJD+DMGVJmeYr9f+nvVXnfyutvzyK
 {
- "built": "2026-12-20T09:39:55Z",
- "list_seq": 2026122009,
+ "built": "2026-12-20T19:44:20Z",
+ "list_seq": 2026122101,
  "releases": [
   {
    "packages": {
     "jmk-autoplay": {
-     "md": "# Wireless AutoPlay 1.4.1\n- 블루투스가 끊겼다 다시 연결되면 안드로이드 오토 · 카플레이 연결을 다시 시도합니다(런처 메뉴 설정 › AutoPlay에서 켬).\n- 시동 직후 폰 블루투스가 연결되기를 기다렸다가 연결을 시작합니다.\n- 다시 연결 버튼이 카플레이 폰도 부르고, 다른 연결이 떠 있으면 그 연결을 끝낸 뒤 다시 부릅니다.\n- HUD · 계기판 0.8.1을 함께 지원합니다.\n",
-     "version": "1.4.1"
+     "md": "# Wireless AutoPlay 1.4.2\n- V040 소프트웨어의 일부 차종에서도 카플레이 · 안드로이드 오토 길안내가 계기판 · HUD에 나오도록 했습니다.\n- 블루투스가 끊겼다 다시 연결되면 안드로이드 오토 · 카플레이 연결을 다시 시도합니다(런처 메뉴 설정 › AutoPlay에서 켬).\n- 시동 직후 폰 블루투스가 연결되기를 기다렸다가 연결을 시작합니다.\n- 다시 연결 버튼이 카플레이 폰도 부르고, 다른 연결이 떠 있으면 그 연결을 끝낸 뒤 다시 부릅니다.\n- HUD · 계기판 0.8.2를 함께 지원합니다.\n",
+     "version": "1.4.2"
     },
     "jmk-autoplay-hud": {
-     "md": "# HUD · 계기판 0.8.1\n- 안드로이드 오토 길안내 중 폰이 차선 정보를 보내지 않으면, 순정 내비게이션의 차선 정보를 계기판 · HUD에 띄울 수 있습니다. 설정 › AutoPlay › 안드로이드 오토에서 켭니다(처음에는 꺼짐).\n- 함께 '추천 차선 예측하기(베타)'를 켜면 회전 방향과 남은 거리에 맞는 차선을 골라 표시합니다. 실제와 다를 수 있습니다.\n- JMK 런처 메뉴 3.9.1의 길안내 1순위 · 2순위 설정을 따릅니다.\n- 카플레이 회전교차로 안내에 나가는 방향 그림을 표시합니다.\n- 회전 안내 단어를 켠 경우, 카플레이 톨게이트 구간에 요금소 그림을 표시하고, 안드로이드 오토에서도 고가차도 · 지하차도 · 요금소 그림을 표시합니다.\n- HUD 한 줄에 다 들어가지 않는 긴 도로명을 낱말을 자르지 않고 줄여서 보여 줍니다.\n- 경로를 다시 찾는 동안 지난 회전 그림을 지웁니다.\n- 카플레이에서 다음 안내로 넘어갈 때 앞 안내의 거리가 잠깐 남던 문제를 고쳤습니다.\n- Wireless AutoPlay 1.4.1 이상이 필요합니다.\n",
-     "version": "0.8.1"
+     "md": "# HUD · 계기판 0.8.2\n- V040 소프트웨어의 일부 차종에서 카플레이 · 안드로이드 오토 길안내를 계기판 · HUD에 띄웁니다(Wireless AutoPlay 1.4.2 이상).\n- 안드로이드 오토 길안내 중 폰이 차선 정보를 보내지 않으면, 순정 내비게이션의 차선 정보를 계기판 · HUD에 띄울 수 있습니다. 설정 › AutoPlay › 안드로이드 오토에서 켭니다(처음에는 꺼짐).\n- 함께 '추천 차선 예측하기(베타)'를 켜면 회전 방향과 남은 거리에 맞는 차선을 골라 표시합니다. 실제와 다를 수 있습니다.\n- JMK 런처 메뉴 3.9.1의 길안내 1순위 · 2순위 설정을 따릅니다.\n- 카플레이 회전교차로 안내에 나가는 방향 그림을 표시합니다.\n- 회전 안내 단어를 켠 경우, 카플레이 톨게이트 구간에 요금소 그림을 표시하고, 안드로이드 오토에서도 고가차도 · 지하차도 · 요금소 그림을 표시합니다.\n- HUD 한 줄에 다 들어가지 않는 긴 도로명을 낱말을 자르지 않고 줄여서 보여 줍니다.\n- 경로를 다시 찾는 동안 지난 회전 그림을 지웁니다.\n- 카플레이에서 다음 안내로 넘어갈 때 앞 안내의 거리가 잠깐 남던 문제를 고쳤습니다.\n- Wireless AutoPlay 1.4.2 이상이 필요합니다.\n",
+     "version": "0.8.2"
     },
     "jmk-map-menu": {
      "md": "# JMK 런처 메뉴 3.9.1\n- 설정 › HUD에 길안내 1순위 · 2순위가 생겼습니다. 폰 내비와 순정 내비가 둘 다 안내 중일 때 계기판 · HUD에 띄울 쪽과, 1순위가 안내하지 않을 때 띄울 쪽을 고릅니다(HUD · 계기판 0.8.1과 함께 씁니다).\n- 설정 › AutoPlay › 안드로이드 오토를 정리했습니다. 안드로이드 오토 버전, 화면 밀도, 순정 내비게이션 차선 정보 띄우기, 추천 차선 예측하기 순서로 보입니다.\n- '순정 내비게이션 차선 정보 띄우기'와 '추천 차선 예측하기(베타)'가 생겼습니다. 둘 다 처음에는 꺼져 있고, 켤 때 확인 창이 나옵니다.\n- 설정 › AutoPlay에 '블루투스가 다시 연결되면 폰 자동 연결 다시 시도'가 생겼습니다.\n- 미디어 팝업의 ⏯ 버튼이 블루투스 음악에도 동작합니다.\n- '아래에서 밀어 워머창 열기'를 켠 경우, 카플레이 · 안드로이드 오토 화면에서 밀어 올려도 아래 화면이 함께 움직이지 않습니다.\n- 수동 변속기로 확인된 차량은 P단 대신 차가 멈춘 상태에서 업데이트 · 설치 · 제거를 진행합니다.\n- 800 폭 화면에서 작게 나오던 글씨를 키우고, 잘려 보이던 스크롤 표시를 고쳤습니다.\n- 홈 화면 단풍 타일로 단풍 앱을 엽니다.\n- 업데이트나 전체 설치가 실패한 뒤 같은 설치를 계속 되풀이하지 않습니다.\n- 메뉴를 열 때마다 업데이트 노트 창이 다시 뜨던 문제를 고쳤습니다.\n",
@@ -54,6 +54,6 @@ eZROkRcZkmTbEgfoDVp3MWTaOhi2qBJn4t/IoubyXpiVM4T2YScg5Dz98fCNJvQh67bZDuZx8SDsOo+w
    "summary": "- **커스텀 워머창 간소화 · 타 차종 핸들 열선 지원**: 확인된 차종은 열선·통풍·후석·핸들 열선 버튼이 바로 열리고, 설정에서 내 차에 없는 버튼만 숨길 수 있습니다.\n- **네이버지도 HUD · 계기판 길안내 개선**: 안드로이드 오토와 카플레이에서 분기·회전·차선 안내와 고속도로 분기 그림이 끊기지 않고 안정적으로 표시됩니다.\n- **액티브 앰비언트 순정 과속 안내 연동 개선**: 순정 과속 안내가 동작할 때 앰비언트와 자연스럽게 전환됩니다.\n- **업데이트 호환성 보강**: 다른 패키지와 함께 설치된 차량에서도 Wi-Fi Driver가 매끄럽게 업데이트됩니다.\n- **업데이트 노트 화면 정리**: 맨 위에 주요 새 기능 요약이 보이고, 중복된 패키지 제목을 정리했습니다.\n- **안정화 수정 반영**: 메뉴 열기 종료 문제(3.8.1)와 일부 차량 무선 안드로이드 오토 연결 문제(0.7.0)를 함께 고쳤습니다.\n"
   }
  ],
- "rev": 101,
+ "rev": 102,
  "v": 1
 }
