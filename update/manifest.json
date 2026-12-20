@@ -4299,7 +4299,7 @@
    "livepatch": true,
    "min_nemesis": "1.17.1",
    "name": "Wi-Fi Driver",
-   "pct": 50,
+   "pct": 20,
    "sha256": "8977e93b92b834018f381c03739075ce358978e9233233c61aca4f608a598017",
    "size": 3619299,
    "version": "2.3.1"
@@ -4558,7 +4558,7 @@
   "products": []
  },
  "published": "2026-12-20",
- "seq": 2026122007,
+ "seq": 2026122008,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
