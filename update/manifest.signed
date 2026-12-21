@@ -1,4 +1,4 @@
-0rZbK3hhVo02ue1IH4/+XwpqBevTICLNeXUtRl3gLQ4Fx96ZoXBkdYpod3dB7tJMkallIn+k0sIwW3bWtFQmnNGgFlZGSZg56+KjGUwZ7PQPTKrUS+h21/dDBq9udrfSCY9pIr57awz/HsPPmN/+eFGX7wyoOaPzUerQOMgpT2T2CHVO53k/5vn9uEmcOBF9AIY5mMtk0X299jGCBEOaHmjD2/agLtgNXXtDxbt4LHIq3uVLnqSoQyl3BNkurHlaC4ikOD372sYRJFGjwT+TNxXhHvpk3Csv3G/InFPAwc5JtU4T/i29dkPNEv/9jK8Vz20/MPHhKWdyrTSTuMLFYWj6igkMsEW9XAEwEiF4yOyRgFWxq5wJSxEaSvhl7SpPIwA0lpUpqzabhC4DnkbyHXEkRpSmJ74D4xfpTwYKpDflg2T0f2YVHjwoqNXy839CYWZZzRSA0DKFX9GnOTc4Sc2UL+XNbPODLNWlk4gjN1o+e0LC9ozkoPlvj1birdDj
+pZMzZS5IOieygF5ZmTBvBmJG6konMotRdjCb3OYd4efpy9IR9b5/l3H6eFvaWd5eqxD70GXZvl7VUbovKK+CoWafmFJXQVszsHJz6WoZ1RinZD0sDmPkWtqdyFeZ83+dfD6Mw+pUu+MniQxofz4b6A+JiRLnwKqRf3hY69QzEqoPaFVIfWKGUlj8iwGqSQi3GUC57TRALNM0KKAWjUyOI5lfC5pLv42Ea6SGggj4tVT1f1hPe+mvdRsJT/17IwdDtA+oqu/+C80IvLyjCg+p8sz6gYuDWUR9GvfOEs3epQTravHz4Jqa6u1en592WGw9lYPho5lo6ndonRTxGIotY1CMtDFkD9144q9jwMJzwtMiYbez2PCXqr980vLHvHHmDPObFntpR5Xb/3xVjodUxB6GZE8+aSVM+IvL+8finH2y6cszaJqnxCEne8hcZchW0W3pmEil8mQwuDoeOULv10gXFcvfLq6m/lzdQ0zfTBmnzDpUyrwn/4S0q3+qwCrc
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -2326,6 +2326,18 @@
     "0396b46ea6da01381beb6905f3918d1f"
    ]
   },
+  "hud_slshadow": {
+   "default": true
+  },
+  "hud_slshadow_log": {
+   "default": true
+  },
+  "hud_slv2": {
+   "default": true
+  },
+  "hud_slv2_grey": {
+   "default": true
+  },
   "hud_stockoff": {
    "default": true,
    "include_hashes": [
@@ -3740,12 +3752,9 @@
    "version": "3.2.2"
   },
   "jmk-autoplay": {
-   "built": "2026-12-20",
-   "codes": [
-    "0396b46ea6da01381beb6905f3918d1f"
-   ],
+   "built": "2026-12-21",
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa,!wireless.projection,!korea.projection,!hmgapi.wireless-carplay-aa,!wireless.cp.aa.neev.kor",
-   "file": "update/files/jmk-autoplay-1.4.2.zip",
+   "file": "update/files/jmk-autoplay-1.4.3.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -3949,17 +3958,14 @@
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "86794c8bc1cb46220748507945a881ec29eff7a29945081c055e54f1b2168a37",
-   "size": 736974,
-   "version": "1.4.2"
+   "sha256": "2d88588677f7171a99978f5209bd95567e657e2b202eee1179af67faeaba9a22",
+   "size": 747718,
+   "version": "1.4.3"
   },
   "jmk-autoplay-hud": {
-   "built": "2026-12-20",
-   "codes": [
-    "0396b46ea6da01381beb6905f3918d1f"
-   ],
-   "depends": "jmk-autoplay@>=1.4.2,usb-handler@>=1.17.1,!jmk-map-menu@<=3.7.3,!danpung,!enhanced.projection,!wireless.carplay.aa",
-   "file": "update/files/jmk-autoplay-hud-0.8.2.zip",
+   "built": "2026-12-21",
+   "depends": "jmk-autoplay@>=1.4.3,usb-handler@>=1.17.1,!jmk-map-menu@<=3.7.3,!danpung,!enhanced.projection,!wireless.carplay.aa",
+   "file": "update/files/jmk-autoplay-hud-0.8.3.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -4125,9 +4131,9 @@
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
    "pct": 100,
-   "sha256": "01fd98deb6ce8ccd4a3fb677f5f72aaf2fd6825b3b4b8b766a67b6928555caa2",
-   "size": 23896410,
-   "version": "0.8.2"
+   "sha256": "6fbb44bb057930a2854be1e38841406095ec4d7f58fa4ae82faeb272dd66d77d",
+   "size": 7990413,
+   "version": "0.8.3"
   },
   "jmk-wifi": {
    "built": "2026-12-20",
@@ -4526,13 +4532,13 @@
    "version": "0.2.6"
   },
   "jmk-map-menu": {
-   "built": "2026-12-19",
-   "file": "update/files/jmk-map-menu-3.9.1.zip",
+   "built": "2026-12-21",
+   "file": "update/files/jmk-map-menu-3.9.2.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
-   "sha256": "417b320fdfcdad40a13093f13c555055989cca35dde35927b8597bd349cd5b88",
-   "size": 834397,
-   "version": "3.9.1"
+   "sha256": "584c5849eea6175b7c552277fcc9978e3e4a3ac3f24d5f78570aab0928d78c34",
+   "size": 836048,
+   "version": "3.9.2"
   },
   "jmk-wifi": {
    "built": "2026-11-28",
@@ -4561,8 +4567,8 @@
   },
   "products": []
  },
- "published": "2026-12-21",
- "seq": 2026122101,
+ "published": "2026-12-22",
+ "seq": 2026122201,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
