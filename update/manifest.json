@@ -2247,6 +2247,7 @@
   },
   "hud_f2nul": {
    "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f",
     "1436e71846db15020c67d03c6532282e"
    ]
   },
@@ -4571,7 +4572,7 @@
   "products": []
  },
  "published": "2026-12-23",
- "seq": 2026122301,
+ "seq": 2026122302,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
