@@ -1,7 +1,7 @@
-h1oCsf99JdxSk1u6Xhx0naAziwv+JGtqhmtzg0u4JJvp8v20iSThMLDhwSYWbsHbC1nqavup0bkx9bZbAj5OFkDf6rZU84sUdnyN+T5ughYhet5UIAONEwPAoLVZ3JbIlhou6LP14f2dZ3aeeZdROfErd3+iWU9+JRatdvorlF3ttMSh2QxlyFAppD4PcKTVKpCYS1C5lNEsTJDuDVNmzxQ3YL7gWK6ALb0peTWt2GXxK2/ffgqDK7TPc7txTdNcyu4c4gSSe+nVmEKF5sqUa4R3M8a+ZeEE3BmpMdLjk2IE/kPxmJJanEeknoWp5Saghg6BEZUEC16a5h2qZ96BLXmT2Wn70EwYx8N4/Pxy2lym9tlYmoUXm/LkMNgbuZWbOakRuBOj2hEj+mZ+0xllX8/OsfdhJGXRb5AGhEPq3saHyZWDfRWnXSVBPJg/Vi2DZq1P4TWKQR/3JZMU93x2azOa57R0k3PMg+jRAhIWDpYMqc+Jm0woodWxBqllPCtI
+mFTVMHbO3jEmv0zfk7ipHmUPlbp/wZpvxhTp2ekUencsgaAkAGVlgCDP8OyNpj0IgWnw/CNvUAOoIZTLAxIWwqmigczB2/V43ErsLd4lzHFJvjfFqzbZVf2iY7kmQb5wt6zD3iGE9neUJMdYhVXvBha0je/XQkph40nSuo6wgA4mFMRUJK/u/PNp4MOKN5GS0QoKBmEqdB2KfSB/x0nQ7WyOC5sC4gpnw87Yyvf9jnOLzJ8xdEO+2/E3Ck9cumdfoDsLitjNf+V/eRaOYqFOOGK0FfW9OJpTcWhttyIeT5buAXkgFLzxitxl+yL/zeY2HJZKgesK2QDtbzjKch6vbAxNyeW8wOF/oVfnTPLcth7xGLYf5h2J53brWHhK7xLMOjUt6nv1fs9s44kf1tdqEcQdMd3e34j7vBpKcfGjM+P8kJBedOqa4ghM+h7Y2JeX0h4VAFVcJhBryUMhvnhcrLqv2SUR7VKjrWT35DugkPg4w670pAMRYRRuAB5ezJMN
 {
- "built": "2026-12-23T07:34:45Z",
- "list_seq": 2026122303,
+ "built": "2026-12-23T23:15:07Z",
+ "list_seq": 2026122401,
  "releases": [
   {
    "packages": {
@@ -127,6 +127,6 @@ h1oCsf99JdxSk1u6Xhx0naAziwv+JGtqhmtzg0u4JJvp8v20iSThMLDhwSYWbsHbC1nqavup0bkx9bZb
    "summary": "- **커스텀 워머창 간소화 · 타 차종 핸들 열선 지원**: 확인된 차종은 열선·통풍·후석·핸들 열선 버튼이 바로 열리고, 설정에서 내 차에 없는 버튼만 숨길 수 있습니다.\n- **네이버지도 HUD · 계기판 길안내 개선**: 안드로이드 오토와 카플레이에서 분기·회전·차선 안내와 고속도로 분기 그림이 끊기지 않고 안정적으로 표시됩니다.\n- **액티브 앰비언트 순정 과속 안내 연동 개선**: 순정 과속 안내가 동작할 때 앰비언트와 자연스럽게 전환됩니다.\n- **업데이트 호환성 보강**: 다른 패키지와 함께 설치된 차량에서도 Wi-Fi Driver가 매끄럽게 업데이트됩니다.\n- **업데이트 노트 화면 정리**: 맨 위에 주요 새 기능 요약이 보이고, 중복된 패키지 제목을 정리했습니다.\n- **안정화 수정 반영**: 메뉴 열기 종료 문제(3.8.1)와 일부 차량 무선 안드로이드 오토 연결 문제(0.7.0)를 함께 고쳤습니다.\n"
   }
  ],
- "rev": 106,
+ "rev": 107,
  "v": 1
 }
