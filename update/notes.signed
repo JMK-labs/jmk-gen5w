@@ -1,8 +1,35 @@
-mFTVMHbO3jEmv0zfk7ipHmUPlbp/wZpvxhTp2ekUencsgaAkAGVlgCDP8OyNpj0IgWnw/CNvUAOoIZTLAxIWwqmigczB2/V43ErsLd4lzHFJvjfFqzbZVf2iY7kmQb5wt6zD3iGE9neUJMdYhVXvBha0je/XQkph40nSuo6wgA4mFMRUJK/u/PNp4MOKN5GS0QoKBmEqdB2KfSB/x0nQ7WyOC5sC4gpnw87Yyvf9jnOLzJ8xdEO+2/E3Ck9cumdfoDsLitjNf+V/eRaOYqFOOGK0FfW9OJpTcWhttyIeT5buAXkgFLzxitxl+yL/zeY2HJZKgesK2QDtbzjKch6vbAxNyeW8wOF/oVfnTPLcth7xGLYf5h2J53brWHhK7xLMOjUt6nv1fs9s44kf1tdqEcQdMd3e34j7vBpKcfGjM+P8kJBedOqa4ghM+h7Y2JeX0h4VAFVcJhBryUMhvnhcrLqv2SUR7VKjrWT35DugkPg4w670pAMRYRRuAB5ezJMN
+WOb7HKVMWDG91fAfxU+Ba8zkjQejNJDg3Wv1fe6TzT9NDPDlqD4WIqu+TkqiIoaoNbE/QCHB4Icv2L2G92PHSl8lWBQFOd4V83F0iemZhTGS7hLRs93gtcSDxGxupIt3v1uJxCvbhezBxKVg+QU4O/jzjB3G2goJ1ZuuT39eONo0QDm9Bubtl6NkegDeiAJcY+u2ommfIL0zU5aLL7Q5Q4Y3WdRuUUOmZVf26ZiPTy7DIxI/9ZIInsscTwhHvP6G1mY1jSXHMG7+8vgV+5R+FLWkB4ZC071Mt5niBQHw5u+5S2tfG4HPkmgjB4EdUfddq0L8S+Ls+qbwJTXPXkPc3ca0Aw3b1TAFco6/5Ypm7QJQg0Go3TI+n+HSoRudBK4KI18hpOF8eUkFqzfOcS03OxusTO3EMMRsh+31DxqhWZ0qO8/8Gd+eD6iMO1zk5l+Y6l7mVEfe76yRGDueFKzqwfGgU23fxg0+Y8lgJh8mF/nl/4qvPxAFgIfnQOEdTNBT
 {
- "built": "2026-12-23T23:15:07Z",
- "list_seq": 2026122401,
+ "built": "2026-12-24T04:29:53Z",
+ "list_seq": 2026122402,
  "releases": [
+  {
+   "packages": {
+    "jmk-ambient-sound": {
+     "md": "# JMK 액티브 앰비언트 3.2.3\n- 아직 등록되지 않은 차종에서도 차량에 맞는 밝기 변화 속도로 앰비언트가 부드럽고 안정적으로 동작합니다.\n",
+     "version": "3.2.3"
+    },
+    "jmk-autoplay": {
+     "md": "# Wireless AutoPlay 1.4.4\n- HUD · 계기판 0.8.4를 함께 지원합니다.\n- 일부 V040 차종에서도 안드로이드 오토 6.1 버전 선택이 정상적으로 적용되도록 고쳤습니다.\n",
+     "version": "1.4.4"
+    },
+    "jmk-autoplay-hud": {
+     "md": "# JMK HUD 0.8.5\n- 일부 차종(V040 펌웨어)에서 HUD를 설치하면 안드로이드 오토와 순정 내비가 실행되지 않던 문제를 고쳤습니다.\n",
+     "version": "0.8.5"
+    },
+    "jmk-map-menu": {
+     "md": "# JMK 런처 메뉴 3.9.4\n- **필수 업데이트**: JMK 런처 메뉴 3.9.4는 필수 업데이트입니다. 이전 버전에서는 업데이트할 때까지 차박 모드와 실험실 기능을 사용할 수 없습니다.\n- 바로가기를 추가하거나 바꾸는 화면이 열리지 않던 문제를 고쳤습니다.\n- 업데이트를 설치한 뒤 [재부팅]을 눌러도 재부팅되지 않는 경우가 있던 문제를 고쳤습니다.\n- 카플레이 · 안드로이드 오토가 자동으로 연결되거나 메뉴가 다시 열린 직후 메뉴가 저절로 닫히던 문제를 고쳤고, 메뉴에서 업데이트를 설치하고 재부팅하면 다시 켜진 뒤 P단에서 메뉴가 한 번 자동으로 열립니다.\n- 첫 화면 아래에 [기록] 버튼이 생겼습니다. 폰 핫스팟에 연결되어 있지 않아도 바로 기록을 보낼지, 폰이 연결된 뒤 보낼지 고를 수 있습니다.\n- 설정 › Wi-Fi에서 저장된 폰을 누르면 맨 위에 있어도 바로 연결을 시도하며, 연결이 끊겨 있을 때 [다시 연결] 버튼으로 바로 다시 찾을 수 있습니다.\n- 설정 › 워머창과 커스텀 워머창 +의 켜기/끄기 상태가 서로 같이 바뀌며, 시트 시험 안내 창에서 아래 글자가 잘리던 문제를 고쳤습니다.\n",
+     "version": "3.9.4"
+    },
+    "jmk-wifi": {
+     "md": "# Wi-Fi Driver 2.3.3\n- 시동을 켠 직후 저장된 폰 핫스팟에 더 안정적으로 자동 연결되며, 연결이 잠시 멈춰도 스스로 다시 붙습니다.\n- 인터넷 없이 USB로 설치한 일부 차종에서도 USB Wi-Fi 동글이 바로 동작합니다.\n- 싼타페(TM 부분변경) V039를 지원합니다.\n",
+     "version": "2.3.3"
+    }
+   },
+   "published": "2026-12-24",
+   "seq": 2026122402,
+   "summary": "- 일부 차종(V040 펌웨어)에서 HUD를 설치하면 안드로이드 오토와 순정 내비가 실행되지 않던 문제를 고쳤습니다.\n"
+  },
   {
    "packages": {
     "jmk-ambient-sound": {
@@ -127,6 +154,6 @@ mFTVMHbO3jEmv0zfk7ipHmUPlbp/wZpvxhTp2ekUencsgaAkAGVlgCDP8OyNpj0IgWnw/CNvUAOoIZTL
    "summary": "- **커스텀 워머창 간소화 · 타 차종 핸들 열선 지원**: 확인된 차종은 열선·통풍·후석·핸들 열선 버튼이 바로 열리고, 설정에서 내 차에 없는 버튼만 숨길 수 있습니다.\n- **네이버지도 HUD · 계기판 길안내 개선**: 안드로이드 오토와 카플레이에서 분기·회전·차선 안내와 고속도로 분기 그림이 끊기지 않고 안정적으로 표시됩니다.\n- **액티브 앰비언트 순정 과속 안내 연동 개선**: 순정 과속 안내가 동작할 때 앰비언트와 자연스럽게 전환됩니다.\n- **업데이트 호환성 보강**: 다른 패키지와 함께 설치된 차량에서도 Wi-Fi Driver가 매끄럽게 업데이트됩니다.\n- **업데이트 노트 화면 정리**: 맨 위에 주요 새 기능 요약이 보이고, 중복된 패키지 제목을 정리했습니다.\n- **안정화 수정 반영**: 메뉴 열기 종료 문제(3.8.1)와 일부 차량 무선 안드로이드 오토 연결 문제(0.7.0)를 함께 고쳤습니다.\n"
   }
  ],
- "rev": 107,
+ "rev": 108,
  "v": 1
 }
