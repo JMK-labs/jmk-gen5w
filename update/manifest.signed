@@ -1,4 +1,4 @@
-yZsM/lBA5OFEH7oblhCnN/PIumYKeMFu1ANIeXWIREKDjon3ueKUpa0MUMfB1jpuyf0hHUwWLWbUCIrWnXzzTIFaw9Dn/BSrrasjkARpSg/sjSfKNV17rPrBfWMalZiqSU7zX3cxIXo0u7AUqMeRpYuPa08bdEnta8M82awiRU91GCQ5bhoptcCSecYZdk2jTTd0cf2w+TMerZUHIKBtsfeZjkd5x+f/frTXF6BGqCbcVOzyyFRKysOPZUbDWb/VvC2Hq80r+wmMLpJ9A1eOuJ7mpxCTK3XX86npDF+GAMpUcKpas6xak5kV6+ZutI/4Mxzc1B7Krh2MHLwkMCsfOs9kFuMeiyp3BiCfGI8LDLSKj4lLzDLIqwt3PNmW1+ZeznEVrG0BATdRB3rRfXS+pPXJ5ixGFRt7RPQYsbzAVXuEyMhV51KyNC/f4X8t6d+Ly6tH4BBam98idZVurXvGm0m5W5Awr8sHbFdPLjGsDvGWi+/j9ztwnLw5UzeoaqfB
+gdYAKQZlJGbfccpVMzgByRxgTN067nw8Us93szXMe81hcwfNDZWeULJYT4iOHpI0jXEQU8V3N0ademjbt751drpYSwSno0mCJhCtpRmoPFWf0dflywu1PRSBQmU3LgZDH5a2i8lViInhLp7PDP+cqs7CjzjLYXkFusTbHX6peoPiuFbU9JvzSGuD/Ncn1S8bp3ex/8UpNYpS3z/ECs76ZR1OxzdwQsMjNw/EnFmWgytWGX7GEyooSX9EzMaZUke0vpvii/fFS6J2U0X8W8g9gLBdV2tv5hle2JT9F4mF0IqDcb4WtiauilN8pVsf4caxfWntIrwrfv/67ZDzKidNnRaNeeCdg3kzYDLvNzupoYdP0zdsGLvzsWEvnLn4dwCGbR3AuTTCXYgEXhgQMSL2A0Is6iGhQfJbhZt6mXgJ0VKF2xlWf6uVzh1JR2xCHyK5Hc/gdhJM0JTbRV0oMiHyZyko5HY5t68q9LGAblFkR6FrTH9hTwOQXKlmYcWzj7Bh
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -3518,7 +3518,7 @@ yZsM/lBA5OFEH7oblhCnN/PIumYKeMFu1ANIeXWIREKDjon3ueKUpa0MUMfB1jpuyf0hHUwWLWbUCIrW
   "jmk-ambient-sound": {
    "built": "2026-12-25",
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1",
-   "file": "update/files/jmk-ambient-sound-3.5.1.zip",
+   "file": "update/files/jmk-ambient-sound-3.5.2.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -3730,9 +3730,9 @@ yZsM/lBA5OFEH7oblhCnN/PIumYKeMFu1ANIeXWIREKDjon3ueKUpa0MUMfB1jpuyf0hHUwWLWbUCIrW
    "min_nemesis": "1.17.1",
    "name": "Active Ambient",
    "pct": 100,
-   "sha256": "3835db1a451105568cacb76ad0d8c8db54b4d601ae987f401a77bcc3baf12bd2",
-   "size": 233033,
-   "version": "3.5.1"
+   "sha256": "fe0c79a7945596cd559d43125a3450143bd266d249c8e61ec93b31fcb8167579",
+   "size": 233430,
+   "version": "3.5.2"
   },
   "jmk-autoplay": {
    "built": "2026-12-24",
@@ -4520,7 +4520,7 @@ yZsM/lBA5OFEH7oblhCnN/PIumYKeMFu1ANIeXWIREKDjon3ueKUpa0MUMfB1jpuyf0hHUwWLWbUCIrW
   }
  },
  "published": "2026-12-25",
- "seq": 2026122504,
+ "seq": 2026122505,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",

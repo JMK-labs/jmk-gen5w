@@ -3517,7 +3517,7 @@
   "jmk-ambient-sound": {
    "built": "2026-12-25",
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1",
-   "file": "update/files/jmk-ambient-sound-3.5.1.zip",
+   "file": "update/files/jmk-ambient-sound-3.5.2.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -3729,9 +3729,9 @@
    "min_nemesis": "1.17.1",
    "name": "Active Ambient",
    "pct": 100,
-   "sha256": "3835db1a451105568cacb76ad0d8c8db54b4d601ae987f401a77bcc3baf12bd2",
-   "size": 233033,
-   "version": "3.5.1"
+   "sha256": "fe0c79a7945596cd559d43125a3450143bd266d249c8e61ec93b31fcb8167579",
+   "size": 233430,
+   "version": "3.5.2"
   },
   "jmk-autoplay": {
    "built": "2026-12-24",
@@ -4519,7 +4519,7 @@
   }
  },
  "published": "2026-12-25",
- "seq": 2026122504,
+ "seq": 2026122505,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
