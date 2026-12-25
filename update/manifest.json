@@ -2387,10 +2387,7 @@
    ]
   },
   "split_update": {
-   "default": true,
-   "include_hashes": [
-    "0396b46ea6da01381beb6905f3918d1f"
-   ]
+   "default": false
   },
   "w1": {
    "default": true
@@ -4522,7 +4519,7 @@
   }
  },
  "published": "2026-12-25",
- "seq": 2026122502,
+ "seq": 2026122503,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
