@@ -2115,7 +2115,7 @@
    "jmk-ambient-sound": "3.0.2",
    "jmk-autoplay": "2.0.0",
    "jmk-autoplay-hud": "1.0.0",
-   "jmk-map-menu": "4.0.0",
+   "jmk-map-menu": "4.0.1",
    "jmk-wifi": "3.0.0"
   },
   "pull": {
@@ -3518,9 +3518,9 @@
  },
  "lp4_staged_packages": {
   "jmk-ambient-sound": {
-   "built": "2026-12-24",
+   "built": "2026-12-25",
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1",
-   "file": "update/files/jmk-ambient-sound-3.5.0.zip",
+   "file": "update/files/jmk-ambient-sound-3.5.1.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -3732,9 +3732,9 @@
    "min_nemesis": "1.17.1",
    "name": "Active Ambient",
    "pct": 100,
-   "sha256": "f16193f2897b678477e02d0d7a81eb4bfd6cac12ed42210a6651cf8f4df1b694",
-   "size": 232088,
-   "version": "3.5.0"
+   "sha256": "3835db1a451105568cacb76ad0d8c8db54b4d601ae987f401a77bcc3baf12bd2",
+   "size": 233033,
+   "version": "3.5.1"
   },
   "jmk-autoplay": {
    "built": "2026-12-24",
@@ -4502,13 +4502,13 @@
    "version": "0.4.4"
   },
   "jmk-map-menu": {
-   "built": "2026-12-24",
-   "file": "update/files/jmk-map-menu-4.0.0.zip",
+   "built": "2026-12-25",
+   "file": "update/files/jmk-map-menu-4.0.1.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
-   "sha256": "d40d17b57dfc70310ac2cfff125dbcede45ebaeed41edfb52e2a4347568760d8",
-   "size": 966646,
-   "version": "4.0.0"
+   "sha256": "fa229aad7e577693d29c6191be8a5995cd1aab23aacbec96fc5c1d17a62c0717",
+   "size": 1561080,
+   "version": "4.0.1"
   },
   "jmk-wifi": {
    "built": "2026-11-28",
@@ -4522,7 +4522,7 @@
   }
  },
  "published": "2026-12-25",
- "seq": 2026122501,
+ "seq": 2026122502,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
