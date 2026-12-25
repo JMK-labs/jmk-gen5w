@@ -1,4 +1,4 @@
-COZGsWjOHC7ryNYRqwbjjOb5ygX65+JmWHXYqRYDk06ANc2MCrjar4yJL6RHIerqk2sB9beiTiRiXI0PZ8Im1zW2bVrz1Tp1QoDftGALD79ZTQu2DpQmZMR5QE9tH3fOxggNMnlbOlB4OgoVoRFYQBCGQyR6UAYKcRwptI8/2O0n14gg0S41nf1HUez8MWoShf9yiNVlPoRGgHzOujN5csuZ5QIF9AEeAwpS/EX7tG3Slxy0mrAV8KDN0kfFYesvdVLrL3B8J0eEmERnevI7Unasqpe+f5HpOnYyLgFteay2d9cGv4rBpiY/Huk+9Vhv7JR6KA6NtwbN+4HzXbVyhHVMPYhDETIXylPooZc7uh4zRgYtlus9D5drXWjJw+qaNICduaXfx/L3J2Dxcwv1SAeyM5eP9O0F8TluZeVOcmAXtdaA915XFKGTOt0cJWyWHNzYL8DkWdXGbC5jXidpOu/MZQ7ACDBQXwZ+2FBv9PUBsBb4UyLlOmh72T+y5SGL
+oWvQVQJ2aU2yZ5RxS43FprS8pDL5xVS8LXj9H0aI5GCCkAP0MXdOq3RukeBc9V4sQPpvD93CHeV6yMPMhxrQPp+H5TaYhXKhRPBe8gv8vkVduDdFpLYIGKGU0/D2UUD4H5E/18lC0tW81+TAy+3s8J9ZGW/wZs2uj+/ueEVnWOzhAH3RM2XOL/iGgL2GzZlz885KKVwxvkZtyoBMoUz1HCbY8Kdu5m+Zcb/X+yRC/gZYuIYIcOpnPNFbumYy9e3erHP19XB7nuENcAyh3HfUR/JcySPATU1Zop8zNSMJrlxYl7nwC6RStRDvwZoSDcA9zVyM4jU3LMEv2v1uWjzCEU/e23cPYYEuPUjgth6xjIBBggyD06ZI4gAngETsiB3EqytZxbPReL54KklQrnnf9hdT1AWM0EaTQeVSyY6s4iG6nJdc+oqWWTY1TzExiD4iFtuRDKh5a7sQZrQmdIusolNRyMSAkr4jabOTuPSIttVDY+CUV1dCQJOLMOBbdipR
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -2114,10 +2114,10 @@ COZGsWjOHC7ryNYRqwbjjOb5ygX65+JmWHXYqRYDk06ANc2MCrjar4yJL6RHIerqk2sB9beiTiRiXI0P
   "default_days": 183,
   "min_version": {
    "jmk-ambient-sound": "3.0.2",
-   "jmk-autoplay": "1.2.0",
-   "jmk-autoplay-hud": "0.6.3",
-   "jmk-map-menu": "3.9.4",
-   "jmk-wifi": "2.1.0"
+   "jmk-autoplay": "2.0.0",
+   "jmk-autoplay-hud": "1.0.0",
+   "jmk-map-menu": "4.0.0",
+   "jmk-wifi": "3.0.0"
   },
   "pull": {
    "jmk-map-menu": {
@@ -2247,10 +2247,7 @@ COZGsWjOHC7ryNYRqwbjjOb5ygX65+JmWHXYqRYDk06ANc2MCrjar4yJL6RHIerqk2sB9beiTiRiXI0P
    ]
   },
   "hud_f2nul": {
-   "include_hashes": [
-    "0396b46ea6da01381beb6905f3918d1f",
-    "1436e71846db15020c67d03c6532282e"
-   ]
+   "default": true
   },
   "hud_judge": {
    "default": true,
@@ -2359,6 +2356,9 @@ COZGsWjOHC7ryNYRqwbjjOb5ygX65+JmWHXYqRYDk06ANc2MCrjar4yJL6RHIerqk2sB9beiTiRiXI0P
    "include_hashes": [
     "0396b46ea6da01381beb6905f3918d1f"
    ]
+  },
+  "lfa_alert": {
+   "default": true
   },
   "lfa_watch": {
    "default": true
@@ -3519,9 +3519,9 @@ COZGsWjOHC7ryNYRqwbjjOb5ygX65+JmWHXYqRYDk06ANc2MCrjar4yJL6RHIerqk2sB9beiTiRiXI0P
  },
  "lp4_staged_packages": {
   "jmk-ambient-sound": {
-   "built": "2026-12-23",
+   "built": "2026-12-24",
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1",
-   "file": "update/files/jmk-ambient-sound-3.2.3.zip",
+   "file": "update/files/jmk-ambient-sound-3.5.0.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -3733,14 +3733,14 @@ COZGsWjOHC7ryNYRqwbjjOb5ygX65+JmWHXYqRYDk06ANc2MCrjar4yJL6RHIerqk2sB9beiTiRiXI0P
    "min_nemesis": "1.17.1",
    "name": "Active Ambient",
    "pct": 100,
-   "sha256": "37af703ed053661875ab16893def33243412414ea6fe961a07dda45952e2b6e3",
-   "size": 219789,
-   "version": "3.2.3"
+   "sha256": "f16193f2897b678477e02d0d7a81eb4bfd6cac12ed42210a6651cf8f4df1b694",
+   "size": 232088,
+   "version": "3.5.0"
   },
   "jmk-autoplay": {
-   "built": "2026-12-23",
+   "built": "2026-12-24",
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa,!wireless.projection,!korea.projection,!hmgapi.wireless-carplay-aa,!wireless.cp.aa.neev.kor",
-   "file": "update/files/jmk-autoplay-1.4.4.zip",
+   "file": "update/files/jmk-autoplay-2.0.0.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -3944,14 +3944,14 @@ COZGsWjOHC7ryNYRqwbjjOb5ygX65+JmWHXYqRYDk06ANc2MCrjar4yJL6RHIerqk2sB9beiTiRiXI0P
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "5be5573253f4bff35b9e22ecc96ab8aca03196b96e84ef8fe5cbf194e23c02cc",
-   "size": 758150,
-   "version": "1.4.4"
+   "sha256": "afcce289128bea9ed01ec3811b58365db2733ef01d20e9c671d593cb0fe60b91",
+   "size": 819344,
+   "version": "2.0.0"
   },
   "jmk-autoplay-hud": {
    "built": "2026-12-24",
-   "depends": "jmk-autoplay@>=1.4.4,usb-handler@>=1.17.1,!jmk-map-menu@<=3.9.2,!danpung,!enhanced.projection,!wireless.carplay.aa",
-   "file": "update/files/jmk-autoplay-hud-0.8.5.zip",
+   "depends": "jmk-autoplay@>=2.0.0,usb-handler@>=1.17.1,!jmk-map-menu@<=3.9.2,!danpung,!enhanced.projection,!wireless.carplay.aa",
+   "file": "update/files/jmk-autoplay-hud-1.0.0.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -4117,14 +4117,14 @@ COZGsWjOHC7ryNYRqwbjjOb5ygX65+JmWHXYqRYDk06ANc2MCrjar4yJL6RHIerqk2sB9beiTiRiXI0P
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
    "pct": 100,
-   "sha256": "7d0d0d77eb41363c91e74f6fdf7adb6d261c1c1be923e02dbae64045dd9fb792",
-   "size": 7074612,
-   "version": "0.8.5"
+   "sha256": "aaefd43aa92dbd466398b79495120088fc227c573845ca2b514ca7fececdd456",
+   "size": 5965324,
+   "version": "1.0.0"
   },
   "jmk-wifi": {
-   "built": "2026-12-23",
+   "built": "2026-12-24",
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1,!jmk-autoplay@<=0.6.13,!korea.projection,!wireless.projection,!wireless.projection.legacy,!enhanced.projection,!projection.carplay-aa,!projection.wifi-recovery,!usbwifi.hotspot,!niro.carplay.hotspot,!aa.usbwifi",
-   "file": "update/files/jmk-wifi-2.3.3.zip",
+   "file": "update/files/jmk-wifi-3.0.0.zip",
    "groups": [
     "AEPEHEV.KOR.0000.V039.*",
     "AEPEPHEV.KOR.0000.V039.*",
@@ -4294,19 +4294,16 @@ COZGsWjOHC7ryNYRqwbjjOb5ygX65+JmWHXYqRYDk06ANc2MCrjar4yJL6RHIerqk2sB9beiTiRiXI0P
    "min_nemesis": "1.17.1",
    "name": "Wi-Fi Driver",
    "pct": 100,
-   "sha256": "e3f90d30145c36443bd63c777ed6f221374b9da78b28ffd17157a3869a991336",
-   "size": 3620802,
-   "version": "2.3.3"
+   "sha256": "dc46f99e4d18aeb4ce50c670dc6ea5dbb2905185986f6611044762ed5c7c0217",
+   "size": 3637721,
+   "version": "3.0.0"
   }
  },
  "lp5_hidden_packages": {
   "jmk-split": {
-   "built": "2026-12-20",
-   "codes": [
-    "0396b46ea6da01381beb6905f3918d1f"
-   ],
+   "built": "2026-12-25",
    "depends": "usb-handler@>=1.17.2,jmk-map-menu@>=3.9.0",
-   "file": "update/files/jmk-split-1.1.0.zip",
+   "file": "update/files/jmk-split-1.2.0.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -4479,9 +4476,9 @@ COZGsWjOHC7ryNYRqwbjjOb5ygX65+JmWHXYqRYDk06ANc2MCrjar4yJL6RHIerqk2sB9beiTiRiXI0P
    "livepatch": true,
    "min_nemesis": "1.17.2",
    "pct": 100,
-   "sha256": "843d36c35399746f0d3deb90b9ba088015193862547dd17464663b6a9d2f5efc",
-   "size": 2791042,
-   "version": "1.1.0"
+   "sha256": "30d34d3f10a479c6327f6923ff097645ef4ce5df1e17552ccd481a3ea283c3a8",
+   "size": 2793679,
+   "version": "1.2.0"
   }
  },
  "packages": {
@@ -4506,13 +4503,13 @@ COZGsWjOHC7ryNYRqwbjjOb5ygX65+JmWHXYqRYDk06ANc2MCrjar4yJL6RHIerqk2sB9beiTiRiXI0P
    "version": "0.4.4"
   },
   "jmk-map-menu": {
-   "built": "2026-12-23",
-   "file": "update/files/jmk-map-menu-3.9.4.zip",
+   "built": "2026-12-24",
+   "file": "update/files/jmk-map-menu-4.0.0.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
-   "sha256": "87b56b24a7e572a472c8310dd9e34701add1077e8b345cec76526cc85ff79893",
-   "size": 885372,
-   "version": "3.9.4"
+   "sha256": "d40d17b57dfc70310ac2cfff125dbcede45ebaeed41edfb52e2a4347568760d8",
+   "size": 966646,
+   "version": "4.0.0"
   },
   "jmk-wifi": {
    "built": "2026-11-28",
@@ -4525,24 +4522,8 @@ COZGsWjOHC7ryNYRqwbjjOb5ygX65+JmWHXYqRYDk06ANc2MCrjar4yJL6RHIerqk2sB9beiTiRiXI0P
    "version": "1.5.6"
   }
  },
- "port_off": {
-  "code_hashes": [],
-  "files": {
-   "HKMC_DiPO": {
-    "products": [
-     "DL3HEV.KOR.0000.V035.*",
-     "KA4.KOR.0000.V035.*",
-     "NEEV.KOR.0000.V037.*",
-     "NQ5HEV.KOR.0000.V038.*",
-     "NX4HEV.KOR.0000.V035.*",
-     "TAM.KOR.0000.V035.*"
-    ]
-   }
-  },
-  "products": []
- },
- "published": "2026-12-24",
- "seq": 2026122402,
+ "published": "2026-12-25",
+ "seq": 2026122501,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
