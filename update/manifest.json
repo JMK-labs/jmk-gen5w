@@ -4546,26 +4546,6 @@
   }
  },
  "packages": {
-  "jmk-ambient-sound": {
-   "built": "2026-11-28",
-   "depends": "jmk-map-menu",
-   "file": "update/files/jmk-ambient-sound-2.6.3.zip",
-   "icon": "🎵",
-   "name": "Active Ambient",
-   "sha256": "018af65ac25a6cb2fdc92e4da9f95bcb6e18bd96d8e297c9c9767fb8a1318c47",
-   "size": 176268,
-   "version": "2.6.3"
-  },
-  "jmk-autoplay": {
-   "built": "2026-11-28",
-   "depends": "jmk-map-menu",
-   "file": "update/files/jmk-autoplay-0.4.4.zip",
-   "icon": "🚗",
-   "name": "Wireless AutoPlay",
-   "sha256": "0125ccd6f6984d1a32325a987a8e1fcc8f033f2b99089e9cd4d9a481c664ddaa",
-   "size": 87928,
-   "version": "0.4.4"
-  },
   "jmk-map-menu": {
    "built": "2026-12-26",
    "file": "update/files/jmk-map-menu-4.0.3.zip",
@@ -4574,20 +4554,10 @@
    "sha256": "c7023f70f9a8d9830c84947a732b8b8ecbe16e633e10e98fff5705449bbedabc",
    "size": 1576115,
    "version": "4.0.3"
-  },
-  "jmk-wifi": {
-   "built": "2026-11-28",
-   "depends": "jmk-map-menu",
-   "file": "update/files/jmk-wifi-1.5.6.zip",
-   "icon": "📶",
-   "name": "Wi-Fi Driver",
-   "sha256": "2d51de16f98c5fc2286798023a154aff8c8317fc03559228b6d217c3b2fe79e5",
-   "size": 3038333,
-   "version": "1.5.6"
   }
  },
  "published": "2026-12-26",
- "seq": 2026122602,
+ "seq": 2026122603,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",

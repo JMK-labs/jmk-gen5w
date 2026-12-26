@@ -1,7 +1,7 @@
-a/ARl6LoOubOhMOGb+oxIhACCCJpOtBBt9+85JZH7LYzsJ/Q0VJLueLZE/KOOKDiXP79zUpEGzqX0d2PC11P5ti/5v6MULfY8M0q1Q29p+TCoJLyi5AN2BXvtlimsgVqoemoOJHLJDS4VXDKpoaLwqu841LKtVn1I1t/vjHewZ3vvdc66bdljCQDkm4p0j8i7KKe1WdHWStzIUMUehsYdPbzvVc7Dzsb5wlDhs3p5q6M+/mKcOFFiKT13Yn38fgqsrABGkKWEeF9p4b6xKI12AtsK8+t6mhkXud/Kttv+Jyt451cbC0IM+1N5mtDr/E7ducGuRC2xX/TbXUkdZCSgT6plhXFaDIXp/82hENF00pKtLgd6oiajUwtU/GTOrhs8GS78mDRscmChH/Sgiftfjco6fGpMxl+Aq3LATQEyHYZ/pRFZMHbcB4xxvNGNXZu6fs7lw3an8ktKG7CfyaG8rJBqHeR1JzZHgjhmyDyctY/+xEW7Hwj2fxB9jFxwA+u
+ZCEPoP+LDnvvbJ5GEuQs1bSCmghHO50NzcX62vivUPIxOIJ9Qw0F4BtqNtak8ty5EiV3TjSFPE+9d+q4+acwYHOKGc3WVxxtaWnNs8ADkgiAdRc+EPEZbGXmnqEtKA9ZFHJWaoN8qwBPP3ipha7qMw82KBivKxeVG8wDCkLUL18qR/UsjsMb+U8XIICvaMvpx02ClF3/XTCgaVs2+On1zJnb1X0Vuy5DcOhpfFyMvEDz5lG/wvGPjuAxlQf29Ahv/NDNJG2hjZnHsGoYNgqPj+KHRy0krBVaT7D2ZigfN1hxe+FIEYjgzKDMa1v46xvhSxH0cJxC99GhNuSB/xnP+xWG+6102acvk6sCVpCRF09Xp2gZ6PJQPpgZubuPeFJ6euJIUo/uZIKJOsD3+sbaIe3H3b78ezkYHSm77Tb5NkSkjEFfjC/nWInxFMZJ+D6RE/VmuIHq3KPtE4Y5mDNL702owtGuAowRc4aTpOY3D6vNbWqSU28eLji+2bSergAJ
 {
- "built": "2026-12-26T11:30:26Z",
- "list_seq": 2026122602,
+ "built": "2026-12-26T12:27:55Z",
+ "list_seq": 2026122603,
  "releases": [
   {
    "packages": {
@@ -258,6 +258,6 @@ a/ARl6LoOubOhMOGb+oxIhACCCJpOtBBt9+85JZH7LYzsJ/Q0VJLueLZE/KOOKDiXP79zUpEGzqX0d2P
    "summary": "- **길안내 1순위 · 2순위**: 폰 내비와 순정 내비가 함께 안내할 때 계기판 · HUD에 띄울 쪽을 고를 수 있습니다.\n- **안드로이드 오토 차선 표시**: 폰이 차선을 보내지 않을 때 순정 내비게이션 차선과 추천 차선 예측(베타)을 계기판 · HUD에 띄울 수 있습니다(설정에서 켬).\n- **블루투스 재연결**: 블루투스가 다시 연결되면 안드로이드 오토 · 카플레이 연결을 다시 시도하고, 시동 직후에는 폰 블루투스를 기다렸다가 연결합니다.\n- **카플레이 길안내 그림 보강**: 회전교차로 나가는 방향과 요금소 그림을 표시하고, 긴 도로명을 줄여 보여 줍니다.\n- **미디어 팝업 · 워머창**: ⏯ 버튼이 블루투스 음악에도 동작하고, 워머창을 밀어 열 때 아래 화면이 함께 움직이지 않습니다.\n- **수동 변속기 차량 지원**: P단 대신 차가 멈춘 상태에서 업데이트 · 설치 · 제거를 진행합니다.\n- **Wi-Fi Driver V040 차종 추가**: V040 펌웨어 차종을 더 지원합니다.\n- **안정화**: 업데이트 노트 창 반복 표시와 실패한 설치의 반복을 고쳤습니다.\n"
   }
  ],
- "rev": 115,
+ "rev": 116,
  "v": 1
 }
