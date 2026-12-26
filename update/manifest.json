@@ -3517,7 +3517,7 @@
   "jmk-ambient-sound": {
    "built": "2026-12-25",
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1",
-   "file": "update/files/jmk-ambient-sound-3.5.2.zip",
+   "file": "update/files/jmk-ambient-sound-3.5.3.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -3729,14 +3729,14 @@
    "min_nemesis": "1.17.1",
    "name": "Active Ambient",
    "pct": 100,
-   "sha256": "fe0c79a7945596cd559d43125a3450143bd266d249c8e61ec93b31fcb8167579",
-   "size": 233430,
-   "version": "3.5.2"
+   "sha256": "1684122dce92a18dabaf396562a0e69e42b73156d7ac70ac1a3c32835a716e75",
+   "size": 234994,
+   "version": "3.5.3"
   },
   "jmk-autoplay": {
-   "built": "2026-12-24",
+   "built": "2026-12-26",
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa,!wireless.projection,!korea.projection,!hmgapi.wireless-carplay-aa,!wireless.cp.aa.neev.kor",
-   "file": "update/files/jmk-autoplay-2.0.0.zip",
+   "file": "update/files/jmk-autoplay-2.0.1.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -3940,9 +3940,9 @@
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "afcce289128bea9ed01ec3811b58365db2733ef01d20e9c671d593cb0fe60b91",
-   "size": 819344,
-   "version": "2.0.0"
+   "sha256": "6e2e57ab6961746f9129582e61c067f1577414140afb37eaf3980bdd3744f654",
+   "size": 824238,
+   "version": "2.0.1"
   },
   "jmk-autoplay-hud": {
    "built": "2026-12-24",
@@ -4118,9 +4118,9 @@
    "version": "1.0.0"
   },
   "jmk-wifi": {
-   "built": "2026-12-24",
+   "built": "2026-12-26",
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1,!jmk-autoplay@<=0.6.13,!korea.projection,!wireless.projection,!wireless.projection.legacy,!enhanced.projection,!projection.carplay-aa,!projection.wifi-recovery,!usbwifi.hotspot,!niro.carplay.hotspot,!aa.usbwifi",
-   "file": "update/files/jmk-wifi-3.0.0.zip",
+   "file": "update/files/jmk-wifi-3.0.1.zip",
    "groups": [
     "AEPEHEV.KOR.0000.V039.*",
     "AEPEPHEV.KOR.0000.V039.*",
@@ -4290,16 +4290,16 @@
    "min_nemesis": "1.17.1",
    "name": "Wi-Fi Driver",
    "pct": 100,
-   "sha256": "dc46f99e4d18aeb4ce50c670dc6ea5dbb2905185986f6611044762ed5c7c0217",
-   "size": 3637721,
-   "version": "3.0.0"
+   "sha256": "f596ff8ce98e0be86a6d845c105d1020834e64cff72ca6c47ea912a8e53a4bb2",
+   "size": 3642251,
+   "version": "3.0.1"
   }
  },
  "lp5_hidden_packages": {
   "jmk-split": {
-   "built": "2026-12-25",
+   "built": "2026-12-26",
    "depends": "usb-handler@>=1.17.2,jmk-map-menu@>=3.9.0",
-   "file": "update/files/jmk-split-1.2.0.zip",
+   "file": "update/files/jmk-split-1.2.1.zip",
    "groups": [
     "AEPEEV.KOR.0000.V039.*",
     "AEPEHEV.KOR.0000.V039.*",
@@ -4472,9 +4472,10 @@
    "livepatch": true,
    "min_nemesis": "1.17.2",
    "pct": 100,
-   "sha256": "30d34d3f10a479c6327f6923ff097645ef4ce5df1e17552ccd481a3ea283c3a8",
-   "size": 2793679,
-   "version": "1.2.0"
+   "porter": "nport",
+   "sha256": "bcd717381757234f1d49e515739c4050d17482763929acb97061039179ea0fc9",
+   "size": 1413114,
+   "version": "1.2.1"
   }
  },
  "packages": {
@@ -4499,13 +4500,13 @@
    "version": "0.4.4"
   },
   "jmk-map-menu": {
-   "built": "2026-12-25",
-   "file": "update/files/jmk-map-menu-4.0.2.zip",
+   "built": "2026-12-26",
+   "file": "update/files/jmk-map-menu-4.0.3.zip",
    "icon": "🚙",
    "name": "JMK 런처 메뉴",
-   "sha256": "a1c5f949e3b9eb5dd31754d1f1f89d37f22a3dd23efd695851f70a3b0dc58617",
-   "size": 1561348,
-   "version": "4.0.2"
+   "sha256": "c7023f70f9a8d9830c84947a732b8b8ecbe16e633e10e98fff5705449bbedabc",
+   "size": 1576115,
+   "version": "4.0.3"
   },
   "jmk-wifi": {
    "built": "2026-11-28",
@@ -4518,8 +4519,8 @@
    "version": "1.5.6"
   }
  },
- "published": "2026-12-25",
- "seq": 2026122505,
+ "published": "2026-12-26",
+ "seq": 2026122601,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
@@ -4741,6 +4742,7 @@
   "d71f32ed16d2edee4c7fc2d790ef91a4",
   "d86c66187d5b42e331adbe7bc698b012",
   "dbd52a5fcd9140ec0b1d405f4b7cc2fe",
+  "dc1d91be8b1d71018a50c5c19b831c88",
   "ddf4230563a40d8bdccc90969aa8375d",
   "df19702a0931c87c19287cf9ef86c556",
   "df364867987f3a33df9870fa7985fb6e",
