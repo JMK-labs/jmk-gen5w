@@ -1,4 +1,4 @@
-r8o355W+87M/N3Mr1aAeq3xDkTewzFnOug2uzmrLjbsnazkf8njEC0YIu3Yr9SsZZs7lcSvTVlcAx/Cu1XYTzsCW1CMA6y6FYgnDwKOS/IBPB1SPI6j8t51im0xJHZ9tZpyVCN7adxr5CIR0ngoFwpcFDgEm9Ilv5hv7rgOdMNuHZQjH9PZdT6yaDgOZBoKEgkFS8BM+gXh/jJ16WJpkSGL/aKwoBZBOJz+ys+1rn2AHe6rNTLQXXmosXxfyADMadRBtlSoRXSx59Ab+tBgAcGQIg6Ou+X8i/XIqLKAK68JBH1E6Zp4lTA2yuYLZ098TEJm8+1WKTI/eMWjzmKcemN9sqvK1eU4h5s/gYUa2zVucitGISZInGy0QOUrW3ZcOw5oYVvRhddgI5EF3FO5mq8NlHbBIh8c87gmJflgQ3e1qhgNyx7uShGeC3OHotmFEK1PwKvISPIGq3GxVNJ1D6DAZFHbvyp1DqC3vEp02n3vXNMpG3U0yXTd/9vlIxS2o
+zbF0jkfVrLAhenk1uyEd0ygQVLT/mFQHlaKyD9u9mKIJBZBnPrPMt9WpZBxfdv59sNhb2yV5SlL+azekYdPjn8nF/VaLK70RpNhDMGaVXcEbn31cy5VVBPEwtOOw9OAMozkDMQmdqLKkOjxGA7XzgfqZs+Om8caHbK9AMYnGQ7A1MV2VZnVqjCkLsMtRo3YQ/a+SAMTDAcltWVHjLIE+oh3H3BCYVsO9BsX09vSC3v6y63nsOWZsWfULv0sVQYZRVTj0xK/E2vjPSJ+ZmwR44IxgJJXHutiCXS5GcyM+lgGFZztjCwqNzIwa9QFqIC6mGpxO/yFLfs19BQhP10pR30HNEr4YmSZZGpmZstAZ6LBy94M22BiY1dYf6sJAEEZBdQxyz08j0xXK/tYv+XbdlXVsEED/pR+uaNo4ts5tJIXrpUFbft319kbTpJ2i958z7LJ+o/J9IPH61yxbn27WTyNgIWIdrEReYPFJVZXvhxz2W/8lDqpwnkPa3fdwF3ME
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -3795,9 +3795,9 @@ r8o355W+87M/N3Mr1aAeq3xDkTewzFnOug2uzmrLjbsnazkf8njEC0YIu3Yr9SsZZs7lcSvTVlcAx/Cu
    "version": "2.0.3"
   },
   "jmk-autoplay-hud": {
-   "built": "2026-12-28",
-   "depends": "jmk-autoplay@>=2.0.3,usb-handler@>=1.17.1,!jmk-map-menu@<=3.9.2,!danpung,!enhanced.projection,!wireless.carplay.aa",
-   "file": "update/files/jmk-autoplay-hud-1.0.2.zip",
+   "built": "2026-12-26",
+   "depends": "jmk-autoplay@>=2.0.2,usb-handler@>=1.17.1,!jmk-map-menu@<=3.9.2,!danpung,!enhanced.projection,!wireless.carplay.aa",
+   "file": "update/files/jmk-autoplay-hud-1.0.1.zip",
    "groups": [
     "AEPEEV.KOR.*",
     "AEPEHEV.KOR.*",
@@ -3896,9 +3896,9 @@ r8o355W+87M/N3Mr1aAeq3xDkTewzFnOug2uzmrLjbsnazkf8njEC0YIu3Yr9SsZZs7lcSvTVlcAx/Cu
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
    "pct": 100,
-   "sha256": "c64bf44a098b607117cd7fb605b6b30d68d3693eea51a5b59dc24df4f3cde3ce",
-   "size": 5952516,
-   "version": "1.0.2"
+   "sha256": "85fd9d9176b0726056e7b970d9aa759baef8e9d6c76aed23a6f77699b70e64c6",
+   "size": 6010145,
+   "version": "1.0.1"
   },
   "jmk-wifi": {
    "built": "2026-12-28",
@@ -4132,7 +4132,7 @@ r8o355W+87M/N3Mr1aAeq3xDkTewzFnOug2uzmrLjbsnazkf8njEC0YIu3Yr9SsZZs7lcSvTVlcAx/Cu
   }
  },
  "published": "2026-12-28",
- "seq": 2026122801,
+ "seq": 2026122802,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
