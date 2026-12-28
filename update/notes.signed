@@ -1,7 +1,7 @@
-OvAlRI52ME+qax7nu5VHC8viyl30Y3zXdyjU5VPrduqV9hdv0pE3vazjIMIVL2RrHlc4axHST1Vvxqxf66tVMl2JKTlJs8nNuk1QHTL0C7d/aQ4BSPaj8v7eQMgAdPyUndmCtykLYaf9RIoaTVZOXXUq6RxQeJCncDZvbO6fv+mNQqrG47704d5wPSKaIknVCGvPAUhKx9FsUL1CY0AECyZoaWYwjwNgZI2Gw0uQOuVHBUYN76ptGhQEAkVqpfBRZ3FTzuapHmCrFox8XxdV17jQSPF01cKlFjexhFV77s3qJsm0QcttN3ITSLBjV11rKMPjkTTw5uKyogyADHEC17QBIQ+pwSshJkNtduyzzaWWtdKdPJjprk5ssaAgPpisgcATqHJO3OjF8av8lTQb54BNj5vblKesl5iA8oaaufniJNaNzW99NYvHnbD5+J4PEvEAl1hAMORdlm3fmYlq221eoMGPe5sO7gIsACEoc0e805rCDbY/4ZnRTvrtA0BQ
+iT+QJvkK/Dm/ySjW94H+DQxjn753twFnUqWRf9/7JopRbmEoabDpvsNojrN2xL1vecxC8ixAPh3qaOvNDETJtfBVmrloSWeUW/xxE/KTotmQ5AxRPo/A79EZGSVP6y61R3tpq4jml0puDYJFdnTDDtZkFA2Bl0iclgJdZCbk9/bcGU8ne02Gd/8Tq29Uck2bbRdIdLtwL4zc5iQrXPV4auNPhZ0PAvLAzISRAlzPKjTR+gxcIvICQcQdzb9xeu2yyRnJoiMAgCZZlzdS1FNKZJOTDAv+BvaciS8CXStsLDmPThB1dnZNIpq7UDdD2kk90s6ZWOOPSPFAVRRgQvk7Ui2sPYMOH/ZboZZFWBPEV/mY6UMr14Y8xPEd89n21q6AgxvD1gGA2WGxU3vTrOXSmSIFsEE1XX5pZ3CpXUTTzTF0Sx9fHsplx/CoBVEJZpTpL6vLvgvFnsf9DPeltVRenOetGR1R8mE/qFCLIruHJvU4JkPBnYL7Uz6DKz4MLmbi
 {
- "built": "2026-12-28T11:03:26Z",
- "list_seq": 2026122802,
+ "built": "2026-12-28T15:24:19Z",
+ "list_seq": 2026122901,
  "releases": [
   {
    "packages": {
@@ -10,12 +10,12 @@ OvAlRI52ME+qax7nu5VHC8viyl30Y3zXdyjU5VPrduqV9hdv0pE3vazjIMIVL2RrHlc4axHST1Vvxqxf
      "version": "3.5.4"
     },
     "jmk-autoplay": {
-     "md": "# Wireless AutoPlay 2.0.3\n- **해외 차 설치 지원**: 해외 Gen5W 차에서도 설치할 수 있습니다. 차에 따라 안 되는 기능이 있을 수 있습니다.\n- HUD · 계기판 1.0.2를 쓰려면 이 버전이 필요합니다.\n\n**내부 개선**\n- 다른 설치가 재부팅을 기다리는 동안 자동 복구가 끼어들지 않도록 고쳤습니다.\n",
+     "md": "# Wireless AutoPlay 2.0.3\n- **해외 차 설치 지원**: 해외 Gen5W 차에서도 설치할 수 있습니다. 차에 따라 안 되는 기능이 있을 수 있습니다.\n- HUD · 계기판 1.0.3을 쓰려면 이 버전이 필요합니다.\n\n**내부 개선**\n- 다른 설치가 재부팅을 기다리는 동안 자동 복구가 끼어들지 않도록 고쳤습니다.\n",
      "version": "2.0.3"
     },
     "jmk-autoplay-hud": {
-     "md": "# HUD · 계기판 1.0.2\n- Wireless AutoPlay 2.0.3 이상이 필요합니다. [전체 설치하기]를 누르면 순서대로 설치됩니다.\n\n**내부 개선**\n- 길안내가 HUD와 계기판으로 제대로 전달되는지 확인하는 진단 기록을 추가했습니다.\n",
-     "version": "1.0.2"
+     "md": "# HUD · 계기판 1.0.3\n- 1.0.2에서 안드로이드 오토의 HUD · 계기판 길안내가 적용되지 않던 문제를 고쳤습니다.\n- Wireless AutoPlay 2.0.3 이상이 필요합니다. [전체 설치하기]를 누르면 순서대로 설치됩니다.\n\n**내부 개선**\n- 길안내가 HUD와 계기판으로 제대로 전달되는지 확인하는 진단 기록을 추가했습니다.\n",
+     "version": "1.0.3"
     },
     "jmk-map-menu": {
      "md": "# JMK 런처 메뉴 4.0.4\n- **오토워머 추가**: 시동을 켤 때 외기온에 맞춰 핸들 열선과 시트 열선 · 통풍을 자동으로 켭니다. 프로필 · 주차 시간 · 시간대별로 규칙을 만들 수 있고, 추천 설정 4가지로 바로 시작할 수 있습니다.\n- **원격 시동 · 조수석 · 후석**: 원격 시동 때도 동작하게 고를 수 있습니다. 조수석은 사람이 타거나 문을 열었을 때, 후석은 뒷문을 열었을 때만 켜게 할 수 있고, 조수석은 시동 후 몇 분까지 기다릴지도 정할 수 있습니다.\n- **차로 유지 풀림 알림 확대**: 이제 모든 차에서 설정할 수 있습니다. 차에서 신호를 읽을 수 없으면 울리지 않습니다.\n- **커스텀 워머창 개선**: 손가락을 더 빨리 따라 올라오고, 조수석 시트 조절부도 한 창으로 함께 움직입니다.\n- **핸들 열선 개선**: EV6 · K8 · 팰리세이드 · 스포티지 · 캐스퍼 일렉트릭 등 기존 방식으로 켜지지 않던 차에서는 다른 방식으로 켭니다.\n- **열선 · 통풍 2단계 차 지원**: 2단계인 차에서는 단계가 2단계로 표시됩니다.\n- **충전구 버튼 추가**: 전동 충전구가 있는 전기차는 워머창에서 충전구를 열고 닫을 수 있습니다(P단에서만).\n- **차박 운전석 이동 안전 개선**: 운전석이 움직이기 전에 문을 다시 열거나 벨트를 매면 이동을 취소하고, 움직이는 중이면 바로 멈춥니다.\n- **순정 미디어 알림 끄기 제거 버튼**: 설정 › 업데이트에서 바로 제거할 수 있습니다.\n- **해외 차 설치 지원**: 해외 Gen5W 차에서도 설치할 수 있습니다. 화면은 한국어로 나오며, 차에 따라 안 되는 기능이 있을 수 있습니다.\n\n**내부 개선**\n- 전체 설치 중 `순정 미디어 알림 끄기` 줄이 사라졌다 나타나고 글자 크기가 바뀌던 문제를 고쳤습니다.\n- 순정 Wi-Fi 모듈이 켜지지 않았을 때 재부팅 안내를 표시합니다.\n",
@@ -216,6 +216,6 @@ OvAlRI52ME+qax7nu5VHC8viyl30Y3zXdyjU5VPrduqV9hdv0pE3vazjIMIVL2RrHlc4axHST1Vvxqxf
    "summary": "- 일부 차종(V040 펌웨어)에서 HUD를 설치하면 안드로이드 오토와 순정 내비가 실행되지 않던 문제를 고쳤습니다.\n"
   }
  ],
- "rev": 119,
+ "rev": 120,
  "v": 1
 }

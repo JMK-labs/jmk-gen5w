@@ -3794,9 +3794,9 @@
    "version": "2.0.3"
   },
   "jmk-autoplay-hud": {
-   "built": "2026-12-26",
-   "depends": "jmk-autoplay@>=2.0.2,usb-handler@>=1.17.1,!jmk-map-menu@<=3.9.2,!danpung,!enhanced.projection,!wireless.carplay.aa",
-   "file": "update/files/jmk-autoplay-hud-1.0.1.zip",
+   "built": "2026-12-28",
+   "depends": "jmk-autoplay@>=2.0.3,usb-handler@>=1.17.1,!jmk-map-menu@<=3.9.2,!danpung,!enhanced.projection,!wireless.carplay.aa",
+   "file": "update/files/jmk-autoplay-hud-1.0.3.zip",
    "groups": [
     "AEPEEV.KOR.*",
     "AEPEHEV.KOR.*",
@@ -3895,9 +3895,9 @@
    "min_nemesis": "1.17.1",
    "name": "HUD · 계기판 길안내",
    "pct": 100,
-   "sha256": "85fd9d9176b0726056e7b970d9aa759baef8e9d6c76aed23a6f77699b70e64c6",
-   "size": 6010145,
-   "version": "1.0.1"
+   "sha256": "95c7bc441edf6bbabc698b59d8ea0fee0d1cbb449f2fda1ace88a8fc873c8ecd",
+   "size": 5952551,
+   "version": "1.0.3"
   },
   "jmk-wifi": {
    "built": "2026-12-28",
@@ -4130,8 +4130,8 @@
    "version": "4.0.4"
   }
  },
- "published": "2026-12-28",
- "seq": 2026122802,
+ "published": "2026-12-29",
+ "seq": 2026122901,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
