@@ -2618,7 +2618,8 @@
   "map_park_any": {
    "default": false,
    "include_hashes": [
-    "0396b46ea6da01381beb6905f3918d1f"
+    "0396b46ea6da01381beb6905f3918d1f",
+    "3fec57d22d99f019faa29428d494aa6d"
    ]
   },
   "navi_pri": {
@@ -4142,7 +4143,7 @@
   }
  },
  "published": "2026-12-29",
- "seq": 2026122903,
+ "seq": 2026122904,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
