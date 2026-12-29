@@ -2615,6 +2615,12 @@
     "0396b46ea6da01381beb6905f3918d1f"
    ]
   },
+  "map_park_any": {
+   "default": false,
+   "include_hashes": [
+    "0396b46ea6da01381beb6905f3918d1f"
+   ]
+  },
   "navi_pri": {
    "default": true,
    "include_hashes": [
@@ -4131,7 +4137,7 @@
   }
  },
  "published": "2026-12-29",
- "seq": 2026122901,
+ "seq": 2026122902,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
