@@ -1,4 +1,4 @@
-oY1OyawfefbwovZXCUR8Z/+6RrjVH+FO1tkjlcLYgC09k41NKzyaO5e2xWJgP619MsPLXT+gVuPhhFY2oUWS87RSXuYGTL1Gv31GC+73klL3vTGIRD07Q+XIPJDvWlAbP2Cdjjj/Kdc3I6bb9WNY1I19+aLI6XbvKbCbbtTJZKfyVzbTH678LHxSE9q43RGNgBLqNEFeBw/BtDGjzMommIhW8eD3aSwxavf8NJpOwXaW/sQav1Mo4rCT89pK3Db9FvPiEWp++Kaa4MGry5Qj3dbept3ltgB6/yzvIZxSeYc83XG4vUrDfFQogLuSb/y2QQYizeqrSCIp+R5CTFF+XlRtk5IVxT4/tVkfQcuSZp8gaJI8NJEGDVzRF1kWVp4Fxc1jn81X3+lcLICePYH2fh2bs3RYPXynT04LfZsKfUMuOthzXdg3ZcNXRjb6Es1c/QD/SgeKmpy59b5GmB5T4nWgD8BN3wQoKNEPgS4oo9ipPmY5HIxjzIgtKQj60l64
+WRqLV5IMCb0f3azfCrxfscS1lZpRt/Hgzf09WcQabPlEp0Ha2BT5cluBaMuiz+XlO1GouK5DHwYEa/Wlg11Ju5OElqwOa2D0ql11WBKyfq5hQseRo1utnm3RGTKMywtCYwNOOTVfIwwLXK3smoyr9/KCVXSJCoyBXzg4+IhsjLmyHksKDrlq/S/XKZaloH8ibtJ8I7Zw+H9Mm3Sflg2G+4fYpb4ImKiddiQtkXfVgTTdbfN80Nh4EgTa3sH+edwegiOaylUNEUC6sOMCjCLKXGWT7+bAmimV/0JU6SzlvwGWVbjEd5pqZ2drlbTDqim6vdVmQf7TRwielWZ+mVTi5uztNlAhEIbsPyeBzCcH+3TuU5tLjyquDsVW7jf2tyVBwSj2RBU+HH5uZ8FkQm6WssbpEefBGaomBMB6haoWK+lIgR11a1dR44HL/FpTbNUKEbnxD2qLQC5nPaD/5AoiwgJXVn7AwNZABTUzfvBp7EyFf3CqRf1EzLpfTorSOvwS
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -352,7 +352,6 @@ oY1OyawfefbwovZXCUR8Z/+6RrjVH+FO1tkjlcLYgC09k41NKzyaO5e2xWJgP619MsPLXT+gVuPhhFY2
    "consent"
   ],
   "CN7N.KOR.0000.V039.*": [
-   "park",
    "warmer"
   ],
   "CN7N.KOR.0000.V039.001.260902": [
@@ -363,7 +362,6 @@ oY1OyawfefbwovZXCUR8Z/+6RrjVH+FO1tkjlcLYgC09k41NKzyaO5e2xWJgP619MsPLXT+gVuPhhFY2
   ],
   "CN7N.KOR.0000.V040.*": [
    "pa",
-   "park",
    "warmer"
   ],
   "CN7N.KOR.0000.V040.001.261103": [
@@ -377,7 +375,6 @@ oY1OyawfefbwovZXCUR8Z/+6RrjVH+FO1tkjlcLYgC09k41NKzyaO5e2xWJgP619MsPLXT+gVuPhhFY2
    "consent"
   ],
   "CN7NPE.KOR.0000.V039.*": [
-   "park",
    "warmer"
   ],
   "CN7NPE.KOR.0000.V039.001.260902": [
@@ -386,7 +383,6 @@ oY1OyawfefbwovZXCUR8Z/+6RrjVH+FO1tkjlcLYgC09k41NKzyaO5e2xWJgP619MsPLXT+gVuPhhFY2
    "consent"
   ],
   "CN7NPE.KOR.0000.V040.*": [
-   "park",
    "warmer"
   ],
   "CN7NPE.KOR.0000.V040.001.261103": [
@@ -4144,7 +4140,7 @@ oY1OyawfefbwovZXCUR8Z/+6RrjVH+FO1tkjlcLYgC09k41NKzyaO5e2xWJgP619MsPLXT+gVuPhhFY2
   }
  },
  "published": "2026-12-29",
- "seq": 2026122904,
+ "seq": 2026122905,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",

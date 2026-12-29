@@ -351,7 +351,6 @@
    "consent"
   ],
   "CN7N.KOR.0000.V039.*": [
-   "park",
    "warmer"
   ],
   "CN7N.KOR.0000.V039.001.260902": [
@@ -362,7 +361,6 @@
   ],
   "CN7N.KOR.0000.V040.*": [
    "pa",
-   "park",
    "warmer"
   ],
   "CN7N.KOR.0000.V040.001.261103": [
@@ -376,7 +374,6 @@
    "consent"
   ],
   "CN7NPE.KOR.0000.V039.*": [
-   "park",
    "warmer"
   ],
   "CN7NPE.KOR.0000.V039.001.260902": [
@@ -385,7 +382,6 @@
    "consent"
   ],
   "CN7NPE.KOR.0000.V040.*": [
-   "park",
    "warmer"
   ],
   "CN7NPE.KOR.0000.V040.001.261103": [
@@ -4143,7 +4139,7 @@
   }
  },
  "published": "2026-12-29",
- "seq": 2026122904,
+ "seq": 2026122905,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",

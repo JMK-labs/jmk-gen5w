@@ -1,7 +1,7 @@
-MViCwK2eUUdHTRQgSXK1nm2lrPz632+T6d+wGsoT16rq+UM21MEyEgpMTtmi6voh8Gx2uZEm00ludL/6L5ipsN7xBYpIVFdQtzHyIGQS/Be+iMfC21Do2LCPtttGVo/uWXDHki2xG0lBspsdTg6mgfemhJgqr65rgWzXNZk0xOW8oG5xxnQLUyKjHFqi+YqRVSLucl0JH71EjoescNEpoQk2ibooDDP1Q2NZWM6uyM7n9EMAocQEBGZsjDR274F4zkiQz0K6yl0mDTPh4BNQKhDclxL6YYTN8o7H2kzMvtlUY2KW6uHdlBm0kBzw7y6Lgnv9v1BpTa9V/UlErwE2rR/zab+rEIZmGn/9KYA/sRNDJH8dEeszuA6PTRwgYaMM2lQKocH8QrB2wcdLLAavFoM3+7QQAfp0Dp6StBh/JPojCEVad2noPxu0wgeFnfVPCEwTTCFihu9Z6O3+Vhp6lyFgmKwcfYkQfsAvxh+bb2x4xV+7YWxzp8w9mMbX6o8+
+gw2Zo97iGtbFx8avUAid5BO/C+cB4RKkEuT4ZxDuATaTEEtVYJ/8Lfc3d98EzIIOChZeJs4Xt/PLCDItY5UbTerj9TUQsSbZ4NBLJJGBDsbO69o4wRKoezezMJp+589b0+BXpCSG1oGMxLC9B/Z7uhDYq9eDmxZfQpAxnFucnlsCRvn8ud9+rl3TRMIaiPSzLAM3C7epQUr4XVONrhhGhJb45+htt+rtC97nv1OfifmP8Duw1HNyNYhOXm3Jx/7/UHpBePUCHej8HJccbpGD6I3fDMpRGl0UZy4+lAsnaHwHurdFMk9kY6ngLfZnEFIIHj3se58+AMWcxGFqn2iDLJf7iRPqPkLAuY14YGsg0UY0wVm30wI7tkhDgTiAvpLjC9eZNvWubY88/G6U3nW9uBBQA7XVG0MhTPc9LZx6HfSBIoc9CePTfJ4y3QKBmWxgMm/DbEgCEqij9lWu3QnaCbikdPaEeX1L2P9cbL2SAAopfABDCGJZCo1PQZRUxJyu
 {
- "built": "2026-12-29T09:30:57Z",
- "list_seq": 2026122904,
+ "built": "2026-12-29T10:01:47Z",
+ "list_seq": 2026122905,
  "releases": [
   {
    "packages": {
@@ -216,6 +216,6 @@ MViCwK2eUUdHTRQgSXK1nm2lrPz632+T6d+wGsoT16rq+UM21MEyEgpMTtmi6voh8Gx2uZEm00ludL/6
    "summary": "- 일부 차종(V040 펌웨어)에서 HUD를 설치하면 안드로이드 오토와 순정 내비가 실행되지 않던 문제를 고쳤습니다.\n"
   }
  ],
- "rev": 123,
+ "rev": 124,
  "v": 1
 }
