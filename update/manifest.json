@@ -4136,8 +4136,13 @@
    "version": "4.0.4"
   }
  },
+ "params": {
+  "hud_resub_delay_ms": {
+   "default": "5000"
+  }
+ },
  "published": "2026-12-29",
- "seq": 2026122902,
+ "seq": 2026122903,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
