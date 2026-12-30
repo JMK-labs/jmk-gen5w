@@ -12,8 +12,8 @@ body:
     attributes:
       label: 차량 코드 (8자리) / Car code (8 characters)
       description: |
-        JMK 런처 메뉴 › ⚙ 설정 › 정보 (또는 업데이트) 화면의 후원 칸에 보이는 8자리 코드입니다.
-        JMK launcher menu › ⚙ Settings (설정) › Info (정보) or Update (업데이트): the 8-character code in the support box.
+        JMK 런처 메뉴 › ⚙ 설정 › 정보 (또는 업데이트) 화면의 차 코드 칸에 보이는 8자리 코드입니다. 파란 글자는 숫자, 나머지는 영문 대문자입니다.
+        JMK launcher menu › ⚙ Settings (설정) › Info (정보) or Update (업데이트): the 8-character code in the car code (차 코드) box. Blue characters are digits, the rest are capital letters.
       placeholder: 예) ABCD1234 / e.g. ABCD1234
     validations:
       required: true
