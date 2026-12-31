@@ -1,4 +1,4 @@
-2GANcuqcTgkjDcl7QUyuuEBciiuZRMRAWbIp7/0q6yHVVLCOaWx59HPitOeLPnK91rjLMCTsaU+UDZo/uv66577ZDp7fAJ2Uid1jbr5iPZu7iIAJkyIuLtOHbnzJ0VIKCOi4ka1L5LIC0aBBip+A6PFDoBvaceOyK+0uN/wrBxSGX4ltdRiphJ/iJK/N1D+sWYMTtCRv4W+AJWlN6StnVgrOg9RojqokUwMf61QJdVQZ5JCVuI7uIFTE5iPX+UUXCh9BjDH2p0Rtb/TT6BveXXlTcX3qQ5f2n3mS0ANtqC0B88zJZKX5VfS+qvAZjQSn5euzMkRENAdr9faWn+c+Ck9zngu4Clp47RZKcssfOqstrGAVFM83jUsV3+xjJp0bS1nib4Yg/qTy6aIex1T+C592uJ7UVta83HtKgWT6KvFohWeufCMuXxcu+9wc745xr6zfUJEc4u7z/tw4huz1GIwMHTLQ+juxDyIpGm+9uBYtnntkVkGX/f74lU5ObSCK
+GhbrMa0Nc1k2NopdIzaDXi8ALX5tLbQ3ZuTnTXFWBpyz74U82pEsmW17Itw+ZalwzgISaQBL21BJhMndTHpL/UopBLl/n8LzbAHD37nmuwoNdIztD6Qso6BiPLV0lVpPftioX+M01UJt5S/WeQIsSQrKEc/9Mf1w+x1TqZvxAAsYYr2w7UEqQIhQ/V/isLxishNlukdAKkbjWtzaycfXUxVRX8Vs/qnCH8rvLu+uE+avLvb1kwFsVBxiIr/e/lrliOYJ99dhQxIvaYQCMbYfvVVicPJdLla/ubW6YRi/BM8uec2DN1gPCn/HWA9u2LkuVdz2SRIJ8xqK8NF6gFcM3dYYnlHDUDaYjIxpRMyg7hVjaAfNEjrvnKy4iMW1M29/ddmP09CoETz1QjLOYinSbJuw97I1vB+g376MYLVIrvbHom1uUkad4Fus5TzFJateIDzGgZf7EStBYBxJWOwnjlPtErRWL+EjdOp63p0argy70jXvdDUllbGCx/nOqUoO
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -3482,9 +3482,9 @@
    "version": "3.5.5"
   },
   "jmk-autoplay": {
-   "built": "2026-12-30",
+   "built": "2026-12-31",
    "depends": "jmk-map-menu@>=3.7.3,usb-handler@>=1.17.1,!danpung,!enhanced.projection,!wireless.carplay.aa,!wireless.projection,!korea.projection,!hmgapi.wireless-carplay-aa,!wireless.cp.aa.neev.kor,!projection.carplay-aa,!projection.turn-by-turn",
-   "file": "update/files/jmk-autoplay-2.0.4.zip",
+   "file": "update/files/jmk-autoplay-2.0.5.zip",
    "groups": [
     "*"
    ],
@@ -3493,9 +3493,9 @@
    "min_nemesis": "1.17.1",
    "name": "Wireless AutoPlay",
    "pct": 100,
-   "sha256": "39983dc93108c2bb6ab5e8a353ce53064c1c9b56687cf3d039e9751d70c208d8",
-   "size": 890580,
-   "version": "2.0.4"
+   "sha256": "88abf24c5008012f078ae27aeecf28585cdd018df0508bb3d8bf202f3a2a0cc0",
+   "size": 893248,
+   "version": "2.0.5"
   },
   "jmk-autoplay-hud": {
    "built": "2026-12-30",
@@ -3840,7 +3840,7 @@
   }
  },
  "published": "2026-12-31",
- "seq": 2026123101,
+ "seq": 2026123102,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",

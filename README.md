@@ -9,7 +9,7 @@
 | **jmk-map-menu** | 4.0.5 | MAP 버튼 1.5초 → JMK 런처 메뉴: Wi-Fi, Active Ambient, 차박 모드, 오토워머, 커스텀 워머창, 미디어 팝업, 바로가기, 실험실, NEMESIS, USB 모드, 재부팅 |
 | **jmk-ambient-sound** | 3.5.5 | 음악·통화에 맞춰 실내 앰비언트 라이트를 움직입니다(인공지능 DJ / 무드 / 비트 / 단색 / 커스텀). 기어 변경 조명 · 차로 유지 풀림 알림. 블루투스·USB·안드로이드 오토·애플 카플레이 |
 | **jmk-wifi** | 3.0.4 | USB Wi-Fi 동글을 **순정 Wi-Fi 모듈처럼** 동작시킵니다. 순정 핫스팟으로 무선 안드로이드 오토·카플레이, 동시에 폰 핫스팟 접속 |
-| **jmk-autoplay** | 2.0.4 | **Wireless AutoPlay**: 무선 카플레이 · 안드로이드 오토 |
+| **jmk-autoplay** | 2.0.5 | **Wireless AutoPlay**: 무선 카플레이 · 안드로이드 오토 |
 | **jmk-autoplay-hud** | 1.0.5 | **HUD · 계기판 길안내** (Wireless AutoPlay의 확장, 공개 소스 AGPL-3.0): 폰 지도 길안내를 계기판·HUD에. 소스: [jmk-autoplay-hud](https://gen5w.jmkim.dev/download/jmk-autoplay-hud/) |
 
 **설치 파일(USB 메모리용, 항상 최신판): [JMK-Gen5W-USB.zip 받기](https://github.com/JMK-labs/jmk-gen5w/releases/latest/download/JMK-Gen5W-USB.zip)** — 다섯 개를 한 번에 설치합니다.
