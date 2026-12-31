@@ -10,7 +10,7 @@
 | **jmk-ambient-sound** | 3.5.5 | 음악·통화에 맞춰 실내 앰비언트 라이트를 움직입니다(인공지능 DJ / 무드 / 비트 / 단색 / 커스텀). 기어 변경 조명 · 차로 유지 풀림 알림. 블루투스·USB·안드로이드 오토·애플 카플레이 |
 | **jmk-wifi** | 3.0.4 | USB Wi-Fi 동글을 **순정 Wi-Fi 모듈처럼** 동작시킵니다. 순정 핫스팟으로 무선 안드로이드 오토·카플레이, 동시에 폰 핫스팟 접속 |
 | **jmk-autoplay** | 2.0.4 | **Wireless AutoPlay**: 무선 카플레이 · 안드로이드 오토 |
-| **jmk-autoplay-hud** | 1.0.4 | **HUD · 계기판 길안내** (Wireless AutoPlay의 확장, 공개 소스 AGPL-3.0): 폰 지도 길안내를 계기판·HUD에. 소스: [jmk-autoplay-hud](https://gen5w.jmkim.dev/download/jmk-autoplay-hud/) |
+| **jmk-autoplay-hud** | 1.0.5 | **HUD · 계기판 길안내** (Wireless AutoPlay의 확장, 공개 소스 AGPL-3.0): 폰 지도 길안내를 계기판·HUD에. 소스: [jmk-autoplay-hud](https://gen5w.jmkim.dev/download/jmk-autoplay-hud/) |
 
 **설치 파일(USB 메모리용, 항상 최신판): [JMK-Gen5W-USB.zip 받기](https://github.com/JMK-labs/jmk-gen5w/releases/latest/download/JMK-Gen5W-USB.zip)** — 다섯 개를 한 번에 설치합니다.
 
@@ -206,7 +206,7 @@ MAP 버튼을 1.5초 누르면 화면 위에 메뉴가 뜹니다. 다시 1.5초 
 - **받기는 폰 핫스팟(또는 테더링)에 연결됐을 때만 됩니다(런처 메뉴 2.3.42부터).** 폰이 없으면 "폰 핫스팟에 연결한 뒤 받아 주세요"가 뜹니다.
 
 - **각 버전은 빌드 후 6개월 동안 쓸 수 있습니다.** 기간이 지나면 "업데이트가 필요합니다."가 뜨고 앰비언트 조명과 차박 모드가 멈춥니다. 업데이트 받기는 계속 되니 설정 화면에서 최신 버전을 받으세요(USB로 다시 설치해도 됩니다).
-- **JMK 런처 메뉴 4.0.5 · Wireless AutoPlay 2.0.4 · HUD 1.0.4 · Wi-Fi Driver 3.0.4 · Active Ambient 3.5.5는 모두 필수 업데이트입니다.** 업데이트할 때까지 차박 모드, 실험실, 앰비언트 조명을 사용할 수 없습니다. **[전체 설치하기]** 를 누르면 필요한 순서대로 설치합니다.
+- **JMK 런처 메뉴 4.0.5 · Wireless AutoPlay 2.0.4 · HUD 1.0.5 · Wi-Fi Driver 3.0.4 · Active Ambient 3.5.5는 모두 필수 업데이트입니다.** 업데이트할 때까지 차박 모드, 실험실, 앰비언트 조명을 사용할 수 없습니다. **[전체 설치하기]** 를 누르면 필요한 순서대로 설치합니다.
 - 런처 메뉴를 업데이트하면 재부팅하지 않아도 새 메뉴가 바로 열리고(4.0.0부터), Wireless AutoPlay를 업데이트하면 HUD · 계기판까지 이어서 설치합니다.
 - 추천 차선 · 길안내 세부 보정값은 업데이트 확인만으로 온라인 반영되어, 패키지 재설치 없이도 안내 품질이 개선될 수 있습니다.
 - 수동 변속기로 확인된 차량은 P단 대신 차가 멈춘 상태에서 업데이트 · 설치 · 제거를 진행합니다(런처 메뉴 3.9.1부터).

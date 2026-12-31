@@ -33,7 +33,7 @@ USB Wi-Fi 동글을 순정 Wi-Fi 모듈처럼 동작시킵니다. 차 핫스팟�
 ![Active Ambient 화면](img/index-5.png)
 
 ## 이번 업데이트 (2026-12-30)
-JMK 런처 메뉴 4.0.5 · Wireless AutoPlay 2.0.4 · HUD · 계기판 길안내 1.0.4 · Wi-Fi Driver 3.0.4 · Active Ambient 3.5.5
+JMK 런처 메뉴 4.0.5 · Wireless AutoPlay 2.0.4 · HUD · 계기판 길안내 1.0.5 · Wi-Fi Driver 3.0.4 · Active Ambient 3.5.5
 
 **다섯 패키지 모두 필수 업데이트입니다.** 업데이트 화면의 **전체 설치하기**를 누르면 순서대로 설치합니다. 업데이트할 때까지 차박 모드, 실험실, 앰비언트 조명은 사용할 수 없습니다.
 
