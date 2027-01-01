@@ -1,4 +1,4 @@
-0NV//XTKqm8pwLdsIMIY+9FxZAS7mp9RF1FrbH6ORuQG2N80K3hPGNUxd8bD+HDC80229NFZ0h4P58Ba2hqTzRO1AxwPyJOuvTpsNRDfRUOQajAyd1P/zGehMQf+qt5wa6MyVvKpXcxew6CZKb8nKRXR3pNE2epQBLzWD55SnEu9UBlsHUpmmKY3wfLsBdGqvscOyp85JXY+XP2X3VMtC/vhcDjsDMSr5Xt8DTnQmUObswSL4N3oInuKMIuu/PyoE5ANl9QiZCijqEMRrlS1Dy52AvODXna9/UH6OTBJ5ElfKJYg+dfLdbsOV3j90WjuBLH7HzOKtON73WNODknvD4XaZUlGxZ3tf7VblPJlZKdRv/kPWnAKH62rd+XqIrkSZBJY7f9zGwyQJXN6QijAsZrebJNQNScda5H152OHXh2eV+2UgBnmN0rzntSecaFa0fNx1xjgPM2NghMLj0TmZhgucKZHPap8w9i6SJN0dkoz7lLZ4eiq3j69Ip5WcxM1
+PHks/w4Y0CeZ0vdcXFl8UW2Cia4+vCj+Rk6IYzImYMq5kJggR+yS7Pu77t98hVS8VXQsWEL/F6C46XZkDnBUboYMhWAqOtJAJVJ/1VUnGb1DvRE/pTiTmrWHBRe+xZL+9p2LYZfh6y1mytipUnrkG+M94QXHLD3FmjJQV7RnvBglcJy/0tDRDCXmcUdFNvEInaxjimfxwCv4SdUAfM0E+ECDkKnCtcvCXpHfKq8/kM1q6MQCZimtSAgYdi6KY9idvl2UXcgfS1ivh0p/z3o7hKmO9wF32yQmGbmWEY1pGJgItTwzXT0WEl8YGHCk56XVY3gyGE268Dmn0VyrBmlv22Ni0v7HMMFH13prd6WOQts/AvXqEiScPz05MrwyRWhoymMw+KbYIHGgm+BNh1J5PXOFcj8YWCsLlF+H0oJbbj9pSDMs1gycSIflvYJbId4TIu17h7TEPhP7hyC6nW3KZJbBGGwAE8JjeyRn6Cb7jKIJQIS0HfZOJdQeoK0bhgE3
 {
  "blocked_hashes": [],
  "car_features_by_name": {
@@ -3849,10 +3849,16 @@
  "params": {
   "hud_resub_delay_ms": {
    "default": "5000"
+  },
+  "hud_slagain_cfg": {
+   "default": "60;70;15;30;30"
+  },
+  "hud_slv2_cfg": {
+   "default": "22;35;25;15;20;30;20;12;2;1"
   }
  },
  "published": "2027-01-01",
- "seq": 2027010101,
+ "seq": 2027010102,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",

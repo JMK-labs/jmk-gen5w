@@ -3848,10 +3848,16 @@
  "params": {
   "hud_resub_delay_ms": {
    "default": "5000"
+  },
+  "hud_slagain_cfg": {
+   "default": "60;70;15;30;30"
+  },
+  "hud_slv2_cfg": {
+   "default": "22;35;25;15;20;30;20;12;2;1"
   }
  },
  "published": "2027-01-01",
- "seq": 2027010101,
+ "seq": 2027010102,
  "shared_code_hashes": [
   "08139661d6d68afc34aaa5e189f38834",
   "10a9edccf3637962530b6fe4cb8ee31f",
