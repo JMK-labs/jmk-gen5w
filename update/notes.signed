@@ -1,8 +1,27 @@
-Gy14104S22xO0YRI6AznKw1ML+hk0t9YhUQlJNCMvk+3ZXiB/GW/WWUHBAoMF4eenMD1N2UQJBx2lk9AjA8PE0Fh1vHJB2TGtn/aBw5+T3E8saHGlkdYfhUPMDXIjRAI0MA16ns1TopKms6dCi6Nlsx9jY8wfI6QtlkMypaevs417HqfUPVW25SoeqHvvn6W6fAA3PmLkRzuzd/pke6KtsBdmH2cnRTd8Ie8yhWawaN1Vhkzr2ax7wFMkHoTlVBvlRnmcRUtTfV9U/mvQ8eOhjfmOJ4rsx6p9ewiV+PiJTrZ2PfuvSL4HcYio+tnzWcuCvO1NXIo01ZVaK+5Ihr5gXLLc6cznH4av1tI8G8utvbAsClm00KC1MGILVlvBtkaTRyia+4WXju2yri3wknDVNA8Mau8pQZQhCdZ94lDFyWu3xm9/ra57NybgzbduDRa44jyyUas0Y7enUmIbRgg80fr3OJh/+QA4jEwY33GblUDYcSInQzAs5eubCaEJXHe
+wnQktRS6bux0R4GVdu0YTZt6GzTdf5/20UjsBaJa03NQs2tYHCIFyR8KjT0vxpEYt7qDn9OYgVrHroRr+NvNHykBjuWvUQ90DjNw2/kAolqvs5if8eCseVLYHP3h/hGqcRwgv7m47ntJ3bkI3pMeyiW0d+XSIGpKhhNGfpbvJsr7suXigFpCXIyhQ4S/CK01SeQRe+jEhBGENVgk03tt1mM3eczmbn/l4opSn5xG27lXud5mRKk8LuoFiwdeiy1pF43dX1HjIPd0AzFrXLtcgHQpgVpFMA8u7fVng1S69FWXCYd60bv7FKiYRegJO+wVbR2RwbUq4qHjo754ZOHwPyR9CourcntHxPPmUxAz+QYIG6wvRaA09nv/sfnXha97MTgEcNg4pvygSf8Dw7P2QNUBs8dLA/fa4ebp90sVULh7xToXot6iyIN0ezNWwP3AnWaxGnUU8czd3RB93P+2Pv+z6Xnzc5F+0US9zeN+Mg+njeRXkPbyZUpuhbNkhnFv
 {
- "built": "2026-12-31T06:41:51Z",
- "list_seq": 2026123102,
+ "built": "2027-01-01T00:53:34Z",
+ "list_seq": 2027010101,
  "releases": [
+  {
+   "packages": {
+    "jmk-autoplay": {
+     "md": "# Wireless AutoPlay 2.0.6\n- **무선 연결 종류**: \"안드로이드 오토만\" 또는 \"카플레이만\"으로 설정하면 다른 쪽이 무선으로 먼저 연결되지 않습니다. 블루투스 통화 · 음악과 유선 연결은 그대로입니다.\n- 둘 다 무선으로 쓰시려면 \"둘 다\"로 설정해 주세요.\n- HUD · 계기판 1.0.6을 쓰려면 이 버전이 필요합니다.\n",
+     "version": "2.0.6"
+    },
+    "jmk-autoplay-hud": {
+     "md": "# HUD · 계기판 1.0.6\n- **안드로이드 오토**: 길안내 중 순정 내비 안내가 꺼지지 않은 경우 다시 끕니다. 길안내가 끝나거나 연결이 끊기면 원래대로 돌아옵니다.\n- **카플레이 화면 크기**: 최신 NEMESIS에서 크기 조절이 적용되지 않던 문제를 고쳤습니다.\n- **카플레이 차선**: 차선 아래에 다음 회전까지의 거리가 표시되던 부분을 뺐습니다. 회전 화살표 옆 거리는 그대로 표시됩니다.\n\nWireless AutoPlay 2.0.6 이상이 필요합니다.\n",
+     "version": "1.0.6"
+    },
+    "jmk-map-menu": {
+     "md": "# JMK 런처 메뉴 4.0.6\n- **스마트워머**: 오토워머의 이름을 바꾸었습니다. 설정과 규칙은 그대로입니다.\n- **스마트워머**: 전기차에서 블루링크나 기아커넥트로 원격 공조 시에도 동작하도록 보강했습니다.\n- **핸들 열선**: 원격 시동으로 이미 켜 둔 핸들 열선을 본시동 때 끄지 않도록 보강했습니다.\n- **워머창**: 시트 버튼을 누르면 켜졌는데도 꺼진 것으로 보이던 문제를 고쳤습니다(일부 차종).\n- **메뉴 상태**: 워머창을 닫은 뒤 상태가 갱신되지 않던 문제를 고쳤습니다.\n- **전체 설치**: 설치 중간에 약 35초씩 기다리던 문제를 고쳤습니다.\n- **업데이트 노트**: 표를 더 넓게, 가운데로 표시합니다.\n",
+     "version": "4.0.6"
+    }
+   },
+   "published": "2027-01-01",
+   "seq": 2027010101,
+   "summary": "업데이트 화면의 **전체 설치하기**를 누르면 순서대로 설치합니다.\n\n## 안드로이드 오토\n- 길안내 중 순정 내비 안내가 꺼지지 않은 경우 다시 끕니다. 길안내가 끝나거나 연결이 끊기면 원래대로 돌아옵니다.\n- \"안드로이드 오토만\"으로 설정하면 카플레이가 무선으로 먼저 연결되지 않습니다.\n\n## 카플레이\n- 최신 NEMESIS에서 화면 크기 조절이 적용되지 않던 문제를 고쳤습니다.\n- 차선 아래에 다음 회전까지의 거리가 표시되던 부분을 뺐습니다.\n- \"카플레이만\"으로 설정하면 안드로이드 오토가 무선으로 먼저 연결되지 않습니다.\n\n## 스마트워머\n- 오토워머의 이름을 스마트워머로 바꾸었습니다. 설정과 규칙은 그대로입니다.\n- 원격 시동으로 이미 켜 둔 핸들 열선을 본시동 때 끄지 않도록 보강했습니다.\n- 전기차에서 블루링크나 기아커넥트로 원격 공조 시에도 동작하도록 보강했습니다.\n\n## 메뉴\n- 워머창에서 시트 버튼을 누르면 켜졌는데도 꺼진 것으로 보이던 문제를 고쳤습니다(일부 차종).\n- 워머창을 닫은 뒤 메뉴 상태가 갱신되지 않던 문제를 고쳤습니다.\n- 전체 설치 중간에 약 35초씩 기다리던 문제를 고쳤습니다.\n- 업데이트 노트의 표를 더 넓게, 가운데로 표시합니다.\n\n안드로이드 오토와 카플레이를 둘 다 무선으로 쓰시려면 연결 종류를 \"둘 다\"로 설정해 주세요.\n"
+  },
   {
    "packages": {
     "jmk-ambient-sound": {
@@ -189,6 +208,6 @@ Gy14104S22xO0YRI6AznKw1ML+hk0t9YhUQlJNCMvk+3ZXiB/GW/WWUHBAoMF4eenMD1N2UQJBx2lk9A
    "summary": "- **차로 유지 풀림 알림 · 전체 검사**: 알림 소리를 누르면 바로 들을 수 있고 앰비언트 깜빡임과 함께 시작합니다. 전체 검사 버튼이 설정 › 업데이트에도 생겼고, NEMESIS 1.18.0에서도 올바르게 확인합니다.\n- **또렷해진 깜빡임**: 차로 유지 풀림 알림 때 앰비언트가 완전히 꺼졌다 켜지며 깜빡입니다.\n- **전체 검사**: 설치한 JMK 패키지가 제대로 적용되었는지 버튼 하나로 확인하고, 문제가 있으면 할 일까지 알려 줍니다.\n- **차로 유지 풀림 알림(베타)**: 차로 유지가 풀리면 소리와 앰비언트 깜빡임으로 알려 줍니다. 앰비언트 › 공통 설정에서 켤 수 있고, 소리와 색을 고를 수 있습니다.\n- **돌아오면 자동으로 다시 연결**: 폰을 들고 차에서 떨어졌다 돌아오면 안드로이드 오토 · 카플레이 연결을 자동으로 다시 시도합니다. 시동을 켠 뒤 연결되지 않았을 때도 전보다 빨리 다시 시도합니다.\n- **회전을 마칠 때까지 차선 유지**: 추천 차선 안내(베타)가 회전 도중에 사라지지 않고 남아 있습니다.\n- **카카오내비 추천 차로를 파란색으로**: 카플레이에서 카카오내비가 추천하는 차로를 파란색으로 표시합니다.\n- **차 펌웨어를 업데이트해도 자동으로 다시 적용**: Wireless AutoPlay와 HUD · 계기판을 주차(P단) 중에 자동으로 다시 적용하며, 재부팅하면 켜집니다.\n- **AX900 동글을 늦게 꽂아도 바로 사용**: 시동 후에 꽂아도 재부팅하지 않아도 됩니다.\n- **바뀐 순정 앱 안내**: 다른 프로그램이 순정 앱을 바꿔 놓아 HUD가 적용되지 않은 차에서는 어떤 앱인지 알려 줍니다.\n- **더 많은 차종 지원**: 니로 하이브리드(부분변경) · 포터 II 일렉트릭에서 무선 기능을, 일부 V038 스포티지 · K8 하이브리드 · 카니발에서 카플레이 길안내를 사용할 수 있습니다.\n\n**이번 업데이트는 필수입니다(액티브 앰비언트 제외).** JMK 런처 메뉴를 업데이트할 때까지 차박 모드와 실험실 기능을 사용할 수 없습니다. **[전체 설치하기]** 를 누르면 필요한 순서대로 설치합니다.\n"
   }
  ],
- "rev": 127,
+ "rev": 128,
  "v": 1
 }

@@ -5,9 +5,9 @@
  "min_version": {
   "jmk-ambient-sound": "3.5.5",
   "jmk-wifi": "3.0.4",
-  "jmk-map-menu": "4.0.5",
-  "jmk-autoplay": "2.0.4",
-  "jmk-autoplay-hud": "1.0.5"
+  "jmk-map-menu": "4.0.6",
+  "jmk-autoplay": "2.0.6",
+  "jmk-autoplay-hud": "1.0.6"
  },
  "pull": {
   "jmk-map-menu": {
