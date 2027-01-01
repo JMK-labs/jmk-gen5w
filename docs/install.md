@@ -25,7 +25,7 @@ USB 메모리 맨 위에 압축을 풉니다. 맨 위에 `NEMESIS.sh` 파일과 
 다 끝나면 헤드유닛이 한 번 다시 시작합니다(NEMESIS가 25초 안내를 띄울 수 있습니다).
 
 - **NEMESIS 1.17.1 이상**이 필요합니다. 그보다 낮으면 런처 메뉴만 설치합니다. NEMESIS 1.17.2로 올린 뒤 USB로 다시 설치해 주세요.
-- 앰비언트 · Wi-Fi Driver · Wireless AutoPlay는 JMK 런처 메뉴 3.7.3 이상이 먼저 설치되어 있어야 합니다. HUD · 계기판 길안내는 Wireless AutoPlay 2.0.4 이상과 JMK 런처 메뉴 3.9.3 이상이 필요합니다. USB 설치 파일은 위 순서대로 모두 설치합니다.
+- 앰비언트 · Wi-Fi Driver · Wireless AutoPlay는 JMK 런처 메뉴 3.7.3 이상이 먼저 설치되어 있어야 합니다. HUD · 계기판 길안내는 Wireless AutoPlay 2.0.6 이상과 JMK 런처 메뉴 3.9.3 이상이 필요합니다. USB 설치 파일은 위 순서대로 모두 설치합니다.
 
 ## 5. USB 빼고 동글 꽂기
 USB 메모리를 빼고 Wi-Fi 동글을 꽂습니다. AX900급 동글도 시동을 켠 뒤에 꽂아 재부팅 없이 바로 사용할 수 있습니다(Wi-Fi Driver 3.0.0부터).
